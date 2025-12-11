@@ -1,0 +1,180 @@
+doc_id,original_text,total_entities,CONDITION,MEDICATION,PROCEDURE,SYMPTOM,MEASUREMENT,PERSON,ORGANIZATION,OTHER
+1,Dr.Naveen Polavarapu,2,0,0,0,0,0,2,0,0
+2,Dr. Naveen Polavarapu,2,0,0,0,0,0,2,0,0
+3,DR.NAVEEN POLAVARAPU,2,0,0,0,0,0,2,0,0
+4,DR.W.P.BAKER,2,0,0,0,0,0,2,0,0
+5,DR.WP.BAKER,2,0,0,0,0,0,2,0,0
+6,DR. W. P. BAKER,2,0,0,0,0,0,2,0,0
+7,Name of Consultant,1,0,0,0,0,0,1,0,0
+8,Name cf Consultant,1,0,0,0,0,0,1,0,0
+9,Sir Ganga Ram Hospital,2,0,0,0,0,0,0,2,0
+10,Dr.Raj Kamal Agarwal,2,0,0,0,0,0,2,0,0
+11,"Sir Ganga Ram Hospital MargRajinder Nagar,",3,0,0,0,0,0,0,3,0
+12,Medical Superintendent (Offg.,1,0,0,0,0,0,0,1,0
+13,Pain & Per Operative Medicine,1,0,0,0,1,0,0,0,0
+14,ital7-BPusa Road,1,0,0,0,0,1,0,0,0
+15,HYDRDXYCHLORDQUINE,1,0,0,0,0,0,1,0,0
+16,DR.RAJ KAMALAGARWAL,2,0,0,0,0,0,2,0,0
+17,PERIQPERATIVE MEDICINE &PAIN,1,0,0,0,1,0,0,0,0
+18,SIR GANGARAMHOSPITAL,1,0,0,0,0,0,0,1,0
+19,Sir Ganga Ram Hospital MargRajinder Nagar,3,0,0,0,0,0,0,3,0
+20,Medical Superintendent (Offg.),1,0,0,0,0,0,0,1,0
+21,HYDROXY CHLORDQUINE,1,0,0,0,0,0,1,0,0
+22,DR.RAJ KAMAL AGARWAL,2,0,0,0,0,0,2,0,0
+23,PERIOPERATIVE MEDICINE &PAIN,1,0,0,0,1,0,0,0,0
+24,SIR GANGARAM HOSPITAL,2,0,0,0,0,0,0,2,0
+25,7-BPusa Road,1,0,0,0,0,1,0,0,0
+26,# .TAB CETR!ZNE 10mg 0nce alay,1,0,1,0,0,0,0,0,0
+27,PERIOPERATIVE MEDICINE&PAIN,1,0,0,0,1,0,0,0,0
+28,SIR GANGARAM.HOSPITAL,2,0,0,0,0,0,0,2,0
+29,Dr.Sanjeev Kumar Sharma,2,0,0,0,0,0,2,0,0
+30,Dr.Bharat Kumar Sharma,2,0,0,0,0,0,2,0,0
+31,flybrate.comg7007359086,1,0,1,0,0,0,0,0,0
+32,Dr. Sanjeev Kumar Sharma.,2,0,0,0,0,0,2,0,0
+33,Dr. Bharat Kumar Sharma,2,0,0,0,0,0,2,0,0
+34,RT a fay lybrate.com 4t log ant r ato7007359086 u aia at!,2,1,0,0,0,0,0,0,1
+35,AmetilAuss. 1d5mg,1,0,1,0,0,0,0,0,0
+36,Address Kageng,1,0,0,0,0,0,1,0,0
+37,AptusMedicalArts,1,0,0,0,0,0,0,1,0
+38,Name:HarryHiypertensiveM,2,0,0,0,0,0,1,0,1
+39,Aptus MedicalArts,1,0,0,0,0,0,0,1,0
+40,Name:HarryHypertensiveM,2,0,0,0,0,0,1,0,1
+41,AptusMedicalArts.,1,0,0,0,0,0,0,1,0
+42,Dr.Shalina Ray,2,0,0,0,0,0,2,0,0
+43,t Manipal Health Systems Pvt.Ltd.www.manipalhospital.com,2,0,0,0,0,0,1,1,0
+44,Manipal Hospital,2,0,0,0,0,0,0,2,0
+45,Dr. $halina Ray,2,0,0,0,0,0,2,0,0
+46,t Manipal Health Systems Pvt. Ltd.,1,0,0,0,0,0,1,0,0
+47,Dr.N.APOORVA REDDY,3,0,0,0,0,0,3,0,0
+48,Kamineni Hospitals.L.B.Naga.Hyd-68,2,0,0,0,0,1,0,1,0
+49,fatent named Ma Uday Luno,1,0,0,0,0,0,0,0,1
+50,Name of insulin:,2,0,1,0,0,0,1,0,0
+51,Print name:,1,0,0,0,0,0,1,0,0
+52,CIALITYHOSPITAL,1,0,0,0,0,0,0,1,0
+53,DR.G.R.COMBS,1,0,0,0,0,0,1,0,0
+54,DR.G.RCOMBS,2,0,0,0,0,0,2,0,0
+55,NETAJI SUBHAS CHANDRA BOSE,1,0,0,0,0,0,1,0,0
+56,CANCER HOSPITAL,2,1,0,0,0,0,0,1,0
+57,A Unit of Himadri Memorial Cancer Welfare Trust),2,2,0,0,0,0,0,0,0
+58,Doctor Prescription,1,0,0,0,0,0,1,0,0
+59,Patient Name :,2,0,0,0,0,0,2,0,0
+60,Consultant Name:,1,0,0,0,0,0,1,0,0
+61,Height/Weight :,2,0,0,0,0,2,0,0,0
+62,BP/Pulse/Oxygen:,2,0,0,0,0,2,0,0,0
+63,AUnit of Himadri MemorialCancer Welfare Trust,2,1,0,0,0,0,1,0,0
+64,Patient Name:,2,0,0,0,0,0,2,0,0
+65,Height/Weight:,2,0,0,0,0,2,0,0,0
+66,BP/Pulse/Oxygen,2,0,0,0,0,2,0,0,0
+67,(A Uoit of Hirnadri Memona) Cancer Welfarc Trust),5,2,0,0,0,0,3,0,0
+68,Patient Yame :,1,0,0,0,0,0,1,0,0
+69,C'onsultant Name :,1,0,0,0,0,0,1,0,0
+70,Height Weight :,2,0,0,0,0,2,0,0,0
+71,BP / Pulse / Oxygen :,2,0,0,0,0,2,0,0,0
+72,Dr.Talat Azig,2,0,0,0,0,0,2,0,0
+73,CLINIC1430QasimjanStreetBallimaranDelhi-110006 Tel:23928493,3,0,0,0,0,0,0,3,0
+74,Dr.TALATAZIZ,2,0,0,0,0,0,2,0,0
+75,VACCINATION NEBULISER LAB COLLECTION CENTER EAR & NOSE PIERCING,2,0,0,1,0,0,0,1,0
+76,Dr.TALAT AZIZ,4,1,0,0,0,0,3,0,0
+77,"DR.BABA SAHEBAMBEDKAR HOSPITAL, ROHINI",4,0,0,0,0,0,3,1,0
+78,Fathers/Husbands Name:,1,0,0,0,0,0,1,0,0
+79,Address: PITAMPURA,1,0,0,0,0,0,1,0,0
+80,Category:General/BPL/EWS/DGEHS/Sr Citizen/Others,1,0,0,1,0,0,0,0,0
+81,H/O DRUG Allergy:,1,1,0,0,0,0,0,0,0
+82,Signature & Desgination of the Doctor,1,0,0,0,0,0,1,0,0
+83,H/O DRUG Allergy,1,1,0,0,0,0,0,0,0
+84,"Dr. baba sahebamgedkar hospital, rohini",4,0,2,0,0,0,1,1,0
+85,PATIENT'SNAME,1,0,0,0,0,0,1,0,0
+86,PATIENT'S NAME,3,1,0,0,0,0,2,0,0
+87,DR.Ajay Sahdev,2,0,0,0,0,0,2,0,0
+88,DR.AJAY SAHDEV,2,0,0,0,0,0,2,0,0
+89,DR.Ajey Sahdev,2,0,0,0,0,0,2,0,0
+90,Walk-In Clinic,1,0,0,0,0,0,0,1,0
+91,R YMethoaonetomg,1,0,1,0,0,0,0,0,0
+92,"m,Fc""0<Yv2Ol+Eb!;XudCBA@?>=<;:9876543210NMLKJIHGFEDCBA@?>=<;:9876543210NMLKJIHGFEC$1`>}[9xV4sQnL-:iG(5dB#0_=|Z8wU3rP >mK,9hF5dB#0_=|Z8wU3rP >mK,9hF'4c...",1,0,1,0,0,0,0,0,0
+93,T.Paraclamsl so0mg,1,0,0,0,0,0,1,0,0
+94,Dr.Raja Nag,2,0,0,0,0,0,2,0,0
+95,Dr. Raja Nag,2,0,0,0,0,0,2,0,0
+96,Super Speciality Hospital,1,0,0,0,0,0,0,1,0
+97,Dr.Amol Anandrao Patil;ENT,2,0,0,0,0,0,2,0,0
+98,"Dr.Balabhai Nanavati Hospital,S.V. Road, Vile Parle W)",5,0,0,0,0,0,4,1,0
+99,Managed by Radiant Life Care,1,0,0,0,0,0,0,0,1
+100,Dr.Amol Anandrao PatilENT,3,0,0,0,0,0,3,0,0
+101,"Dr.Balabhai Nanavati Hospital,S.V.Road, Vile Parle W)",5,0,0,0,0,0,4,1,0
+102,Dr.Basbha Nanaati HoptaS.VBodVe Par W,2,0,0,0,0,0,2,0,0
+103,"FOR Full name,address,& phone numberlf under 12.give age)",2,0,0,0,0,0,2,0,0
+104,MEDICAL FACILITY,1,0,0,0,0,0,0,1,0
+105,LCDR.mD.USnR,1,0,0,0,1,0,0,0,0
+106,"FOR Ful name.address,& phone number)lf under 12.give age)",2,0,0,0,0,0,2,0,0
+107,LCDR.MD.USMR,2,0,0,0,0,0,2,0,0
+108,"FOR(Fu# name, addross, & phone nwmber} (lf under 12, glve age)",2,0,0,0,0,0,2,0,0
+109,MEDICAL FACLITY,1,0,0,0,0,0,0,1,0
+110,P.D.HINDUJA HOSPITAL,2,0,0,0,0,0,0,2,0
+111,& MEDICAL RESEARCH CENTRE,1,0,0,0,0,0,0,1,0
+112,"Veer Savarkar Marg,Mahim.Mumbai-400 016.www.hindujahospital.com",4,0,0,0,0,0,0,4,0
+113,&MEDICAL RESEARCH CENTRE,1,0,0,0,0,0,0,1,0
+114,"Veer Savarkar Marg,Mahim.Mumbai-400016.www.hindujahospital.com",5,0,0,0,0,0,0,5,0
+115,P. D. HINDUJA HOSPITAL,2,0,0,0,0,0,0,2,0
+116,& meDiCAL rESeARCh CenTRE,1,0,0,0,0,0,0,1,0
+117,"Veer Savarkar Marg, Mahim, Mumbai - 400 016. - www.hindujahospital.com",4,0,0,0,0,0,0,4,0
+118,orvices inctude: iaboratory sample collection. nursing care. pnysiotherapy & doctor s,1,0,0,0,0,0,1,0,0
+119,Dr.Ravindra Kumar,2,0,0,0,0,0,2,0,0
+120,Consultant Physican Heart&Diabefes Speciist,1,0,0,0,0,0,0,0,1
+121,Dr. Ravindra Kumar,2,0,0,0,0,0,2,0,0
+122,Dr. Ravindra Kuma,2,0,0,0,0,0,2,0,0
+123,TAKETHIS TO CAMERON'S DRUG STORE,1,1,0,0,0,0,0,0,0
+124,(A Unit of Himadri Memorial Cancer Welfare Trust),3,2,0,0,0,0,1,0,0
+125,Doctor Name:,2,0,0,0,0,0,2,0,0
+126,Dr.Soumen Das,2,0,0,0,0,0,2,0,0
+127,A Unit of Himadri Memoria Cancer Welfare Trust,3,2,0,0,0,0,1,0,0
+128,Paticnt Name:,1,0,0,0,0,0,1,0,0
+129,(A 1n1 of I[imadri MerxiaJ Cecer Welfrr Trout),3,0,0,0,0,0,3,0,0
+130,Dr.HARI KISHAN BOORUGU,4,1,0,0,0,0,3,0,0
+131,MD.DNB (nt.Medicine CMC Vellore,2,1,0,0,0,0,0,0,1
+132,YASHODA HOSPITALS,1,0,0,0,0,0,0,1,0
+133,yashodamal.com/www.yashodahospitals.com,3,0,0,0,0,0,0,3,0
+134,MD.DNB (nt. Medicine CMC Vellore),3,1,0,0,0,0,0,0,2
+135,yashodamal.comwww.yashodahospitals.com,3,0,0,0,1,0,0,2,0
+136,Dr.HARIKISHAN BOORUGU,3,0,0,0,0,0,3,0,0
+137,Medical prescription by,1,0,0,0,0,0,0,1,0
+138,Klippa Medical Center,3,0,0,0,0,0,0,3,0
+139,Patient name:,2,0,0,0,0,0,2,0,0
+140,Patient age:,2,0,0,0,0,0,2,0,0
+141,Or. Bill Andrew Balmer,1,0,0,0,0,0,1,0,0
+142,"&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98g",1,0,1,0,0,0,0,0,0
+143,nonths.of age),1,0,0,0,0,0,1,0,0
+144,V.DTP.HibPCVRV,2,0,0,0,0,1,0,0,1
+145,"V.DTP.HibPCVRV,",2,0,0,0,0,1,0,0,1
+146,nonths of age),1,0,0,0,0,0,1,0,0
+147,V.DTP.HibPCV.RV,2,0,0,0,0,0,0,0,2
+148,months of age,1,0,0,0,0,0,1,0,0
+149,V.DTPHibPCVRV,2,0,0,0,0,0,0,0,2
+150,AG hospital,2,0,0,0,0,0,1,1,0
+151,Dr'saukeeth,3,0,0,0,0,0,3,0,0
+152,AM7 AhmbiSOme 30mg-120,1,0,1,0,0,0,0,0,0
+153,MANILA DOCTORS HOSPITAL,2,0,0,1,0,0,0,1,0
+154,rojosonmadclinic@gmail.comrjoson2001@yahoo.com,1,0,0,0,0,0,1,0,0
+155,Tonds mlla tins Connttee,1,0,0,0,0,0,0,0,1
+156,Tonds mla tins Coninttee,1,0,0,0,0,0,0,0,1
+157,Dr.Mahesh Kumar Revoori,2,0,0,0,0,0,2,0,0
+158,Krishna institute of Medical Sciences Limited,2,0,0,0,0,0,0,2,0
+159,Secunderabad | Kondapur | Nellore 1 Rojohmundry Srikakul,5,0,0,0,0,0,5,0,0
+160,Dr.Mahesh Kumar Revoorl,2,0,0,0,0,0,2,0,0
+161,Krishna Institute of Medical Sciences Limited,2,0,0,0,0,0,0,2,0
+162,Dr.Mahosh Kumar Ravoor,2,0,0,0,0,0,2,0,0
+163,Krsnna Institute of Medical Stlences Limited,2,0,0,0,0,0,0,2,0
+164,Fortis Fit.Lt.Rajan Dhall Hospital,3,0,0,0,0,0,0,3,0
+165,Website:www.fortishealthcare.com,2,0,0,0,0,0,0,0,2
+166,Patient Name,2,0,0,0,0,0,2,0,0
+167,Age...S..Ww.sex..,1,0,0,0,0,0,1,0,0
+168,Dr.Dhananjay Gupta,2,0,0,0,0,0,2,0,0
+169,dhananjay.gupta@fortishealthcare.com,1,0,0,0,0,0,0,0,1
+170,Signature of Doctor,1,0,0,0,0,0,1,0,0
+171,FortiS SPECIALITY Hospital,2,0,0,0,0,0,0,2,0
+172,Fortis Fit.Lt. Rajan Dhall Hospital,3,0,0,0,0,0,0,3,0
+173,"ector BPocket 1, Aruna Asaf All Marg",2,0,0,1,0,1,0,0,0
+174,Patient Name.,2,0,0,0,0,0,2,0,0
+175,Consulting Doctor.,1,0,0,0,0,0,1,0,0
+176,Fortis SPECIALITY Hospital,2,0,0,0,0,0,0,2,0
+177,Fortis Ft. Lt. Rajan Dha Hospital,4,0,0,0,0,0,0,4,0
+178,Consulting Doctor,1,0,0,0,0,0,1,0,0
+179,Slgnature of Doctor,1,0,0,0,0,0,1,0,0

@@ -1,0 +1,515 @@
+doc_id,text_preview,total_entities,medical_entities,confidence_score,CONDITION,MEDICATION,PROCEDURE,SYMPTOM,MEASUREMENT,PERSON,ORGANIZATION,OTHER
+1,Dr.Sudip Roy,1,0,0.9,0,0,0,0,0,1,0,0
+2,Dr.Soumen Das,1,0,0.9,0,0,0,0,0,1,0,0
+3,"Dispense 5 mg/mL so/ution, 30 mL",7,6,0.839,2,4,0,0,0,0,0,1
+4,Clinical Examination:,2,0,0.95,0,0,0,0,0,0,2,0
+5,MD.DNB (nt.Medicine CMC Vellore,5,2,0.85,2,0,0,0,0,0,0,3
+6,E-mol:inloplrcivi.com/prashanthhospital2005gnall.com Web:www.pirclvt.com,7,6,0.749,3,1,1,1,0,0,1,0
+7,PERIOPERATIVE MEDICINE PAIN,5,4,0.968,3,0,0,1,0,0,0,1
+8,DR.AJAY SAHDEV,1,0,0.9,0,0,0,0,0,1,0,0
+9,Email:drharikishangmail.com,1,0,0.9,0,0,0,0,0,1,0,0
+10,infoaighospitals.com www.aighospitals.c,5,2,0.754,2,0,0,0,0,0,1,2
+11,Medicine Prescribed :Pbu-,1,0,0.724,0,0,0,0,0,0,0,1
+12,Medicines Prescribed:,0,0,0.0,0,0,0,0,0,0,0,0
+13,"(No safe drinking alcohol,it is harmful in any way)",1,0,0.9,0,0,0,0,0,1,0,0
+14,Age......Height,2,0,0.722,0,0,0,0,1,1,0,0
+15,Dr.JAYPRAZACH,1,0,0.9,0,0,0,0,0,1,0,0
+16,OUTPATIENT,2,0,0.844,0,0,0,0,0,1,0,1
+17,(A Unit of Himadri Memorial Cancer Welfare Trust),2,1,0.9,1,0,0,0,0,1,0,0
+18,Clinical Examination :,2,0,0.95,0,0,0,0,0,0,2,0
+19,"Dr.Balabhai Nanavati Hospital,S.V.Road, Vile Parle W)",4,0,0.922,0,0,0,0,0,1,2,1
+20,"Veer Savarkar Marg,Mahim.Mumbai-400 016.www.hindujahospital.com",1,0,0.9,0,0,0,0,0,0,1,0
+21,https://sites.googie.com/site/rojosonmedicalclinic,6,2,0.634,1,0,1,0,0,1,2,1
+22,ZYu)(UTSRQ/ /_BA/pon:9uDvuDfyxGF/e4lk:9843hg%RxwFcb10VySRQLKk:_zI /eml:9e4ecxSQ(tw nQYOjEmVfsd ljIp,17,2,0.828,1,1,0,0,0,0,0,15
+23,Dr.Shalina Ray,2,1,0.789,0,0,1,0,0,1,0,0
+24,Signature Desgination of the Doctor,3,0,0.703,0,0,0,0,0,1,0,2
+25,AptusMedicalArts.,1,0,0.9,0,0,0,0,0,0,1,0
+26,Consulting Doctor,2,0,0.771,0,0,0,0,0,1,0,1
+27,ADDRESS162 Example SN,3,0,0.913,0,0,0,0,0,2,0,1
+28,ADDRESS 16Z ExampleStN7,3,0,0.78,0,0,0,0,0,2,0,1
+29,Yew I ollow up Date :,2,0,0.66,0,0,0,0,0,0,0,2
+30,Patient Yame :,1,0,0.9,0,0,0,0,0,1,0,0
+31,Qwhi20y/F Date 26,2,0,0.544,0,0,0,0,0,0,0,2
+32,Name of Consultant,2,0,0.818,0,0,0,0,0,2,0,0
+33,Date:Dec12,1,0,0.997,0,0,0,0,0,0,0,1
+34,SIR GANGARAMHOSPITAL,3,1,0.649,1,0,0,0,0,0,2,0
+35,HYDROXY CHLORDQUINE,2,0,0.918,0,0,0,0,0,2,0,0
+36,Bp-13ogomH,2,0,0.974,0,0,0,0,1,0,0,1
+37,BL Medical oenal daseaye,5,1,0.801,1,0,0,0,0,1,1,2
+38,DR.G.RCOMBS,2,1,0.72,1,0,0,0,0,1,0,0
+39,Dr. Khawar Siddique Bhatti,1,0,0.9,0,0,0,0,0,1,0,0
+40,Dr.N.APOORVA REDDY,1,0,0.9,0,0,0,0,0,1,0,0
+41,DR.NAVEEN POLAVARAPU,3,1,0.575,1,0,0,0,0,1,0,1
+42,00Q0nMLKJiHGFEdCBA_Z9876U4321PNmL,7,1,0.907,0,1,0,0,0,0,0,6
+43,Address: PITAMPURA,2,1,0.666,0,0,0,1,0,1,0,0
+44,Dr.HARI KISHAN BOORUGU,1,0,0.9,0,0,0,0,0,1,0,0
+45,ea2 or 3 doses 1 month,4,3,0.85,1,2,0,0,0,0,0,1
+46,Consultant Physician (Head of Medicine),2,0,0.918,0,0,0,0,0,2,0,0
+47,Patients Name. ..r...,2,0,0.9,0,0,0,0,0,2,0,0
+48,AptusMedicalArts,3,0,0.915,0,0,0,0,0,0,2,1
+49,1000 UniversityDrive,2,0,0.941,0,0,0,0,0,2,0,0
+50,eStart date Frequency,1,0,0.672,0,0,0,0,0,0,0,1
+51,"No safe drinking alcohot, it ie h.",3,1,0.654,1,0,0,0,0,2,0,0
+52,ital7-BPusa Road,3,0,0.806,0,0,0,0,2,0,0,1
+53,"003Pm,Fc0Yv2Ol+EbXudCBA:9876543210NMLKJIHGFEDCBA:9876543210NMLKJIHGFEC19xV4sQnL-:iG(5dB0_Z8wU3rP mK,...",12,1,0.911,1,0,0,0,0,0,0,11
+54,Fathers/Husbands Name:,3,0,0.857,0,0,0,0,0,2,0,1
+55,YASHODA HOSPITALS,3,0,0.773,0,0,0,0,0,0,2,1
+56,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwFZYu)(U...",12,5,0.784,3,2,0,0,0,0,0,7
+57,Pldr rtscy,3,1,0.802,0,0,1,0,0,1,0,1
+58,dhananjay.guptafortishealthcare.com,3,0,0.893,0,0,0,0,2,0,1,0
+59,"m,Fc0Yv2Ol+EbXudCBA:9876543210NMLKJIHGFEDCBA:9876543210NMLKJIHGFEC19xV4sQnL-:iG(5dB0_Z8wU3rP mK,9hF5...",17,2,0.874,2,0,0,0,0,0,0,15
+60,T.Paretaml,1,0,0.725,0,0,0,0,0,0,0,1
+61,Memorial Hospital,2,0,0.928,0,0,0,0,0,0,2,0
+62,DR.G.R.COMBS,1,0,0.9,0,0,0,0,0,1,0,0
+63,Address PITAMPURA,1,0,0.9,0,0,0,0,0,1,0,0
+64,Need above medicine please help me ifyou,1,0,0.622,0,0,0,0,0,0,0,1
+65,Fortis Fit.Lt.Rajan Dhall Hospital,1,0,0.9,0,0,0,0,0,0,1,0
+66,"Dr. baba sahebamgedkar hospital, rohini",5,1,0.766,0,1,0,0,0,1,1,2
+67,Dr. Sachin Kumar SG,2,0,0.716,0,0,0,0,0,1,0,1
+68,Dr.Sanjeev Kumar Sharma,1,0,0.9,0,0,0,0,0,1,0,0
+69,Medicine Prexcribed :,1,0,0.994,0,0,0,0,0,0,0,1
+70,LCDR.mD.USnR,1,0,0.9,0,0,0,0,0,1,0,0
+71,For any Emergency9811891183Emaildrravindra13gmail.com,5,2,0.633,2,0,0,0,0,1,0,2
+72,(A Uoit of Hirnadri Memona) Cancer Welfarc Trust),2,1,0.9,1,0,0,0,0,1,0,0
+73,Name:HarryHiypertensiveM,2,0,0.946,0,0,0,0,0,1,0,1
+74,Dr.Ramesh S,1,0,0.9,0,0,0,0,0,1,0,0
+75,Order Date,0,0,0.0,0,0,0,0,0,0,0,0
+76,0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwF,8,2,0.749,2,0,0,0,1,0,0,5
+77,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwFZYu)(U...",10,4,0.806,3,1,0,0,0,0,0,6
+78,Date: (it.0,1,0,0.799,0,0,0,0,0,0,0,1
+79,Date8-8-1cD,2,0,0.498,0,0,0,0,0,0,0,2
+80,Dr. halina Ray,1,0,0.9,0,0,0,0,0,1,0,0
+81,Address: wert Rentc,1,0,0.9,0,0,0,0,0,1,0,0
+82,Doctor Name:,2,0,0.9,0,0,0,0,0,2,0,0
+83,myn mgio pyt,4,2,0.893,1,1,0,0,0,0,0,2
+84,CHUJS Centre hospitalier universitaire de Sherbrooke,3,0,0.711,0,0,0,0,0,0,2,1
+85,HYDRDXYCHLORDQUINE,4,1,0.941,0,1,0,0,0,1,0,2
+86,FZYu)(UTSRQ/ /_BA/pon:9uDvuDfyxGF/e4lk:9843hg%RxwFcb10VySRQLKk:_zI /eml:9e4ecxSQ(tw nQYOjEmVfsd lj,20,4,0.861,2,2,0,0,0,0,0,16
+87,Drug Prescription,2,0,0.854,0,0,0,0,0,2,0,0
+88,Date: Dec I,1,0,0.997,0,0,0,0,0,0,0,1
+89,"000000Q0nMLKJiHGFEdCBA_Z9876U4321PNmLKJIhGFEDcBA:Y8765T320_Z8wU3rP mK,9hF4cAY7vT2qO lJ+8gE30003Pm,Fc...",17,1,0.903,1,0,0,0,0,0,0,16
+90,Dr.SteveJolnson,1,0,0.9,0,0,0,0,0,1,0,0
+91,hiuosh2smg,5,5,0.718,1,3,0,1,0,0,0,0
+92,Dr.Mahesh Kumar Revoorl,1,0,0.9,0,0,0,0,0,1,0,0
+93,Date:Cpil10.2010,1,0,0.956,0,0,0,0,0,0,0,1
+94,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA",10,4,0.886,3,1,0,0,1,0,0,5
+95,Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8,4,2,0.939,1,1,0,0,0,0,0,2
+96,Next follow up date :,0,0,0.0,0,0,0,0,0,0,0,0
+97,DrRaj KamalAgarwa,1,0,0.9,0,0,0,0,0,1,0,0
+98,Gastroenteroiogist Associate Professor of Medicine,5,0,0.915,0,0,0,0,2,1,0,2
+99,"Date/TimeJuly 18,20219:19:11 AM IST",3,0,0.909,0,0,0,0,0,0,0,3
+100,Thanisandra Main,2,0,0.722,0,0,0,0,0,1,0,1
+101,Patient Name,3,0,0.835,0,0,0,0,0,3,0,0
+102,ioomg iv fi 4 day,6,4,0.924,3,1,0,0,0,1,0,1
+103,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/",9,3,0.851,2,1,0,0,1,0,0,5
+104,Medical Superintendent (Offg.,2,0,0.763,0,0,0,0,0,0,2,0
+105,PRESCRIPTION STORE,0,0,0.0,0,0,0,0,0,0,0,0
+106,Dr.Talha Kholid,1,0,0.9,0,0,0,0,0,1,0,0
+107,Page 1 of1,1,0,0.9,0,0,0,0,0,1,0,0
+108,Pain Per Operative Medicine,4,2,0.896,1,0,0,1,0,0,0,2
+109,DOD PRESCRIPTION,1,0,0.955,0,0,0,0,0,0,0,1
+110,Wn medrcNdioci,1,0,0.9,0,0,0,0,0,1,0,0
+111,Managed by Radiant Life Care,2,0,0.943,0,0,0,0,0,1,0,1
+112,Name cf Consultant,2,0,0.9,0,0,0,0,0,2,0,0
+113,wjn modreendrlatci,2,0,0.687,0,0,0,0,0,1,0,1
+114,SIRGANGARAM HOSPITAL,2,0,0.848,0,0,0,0,0,0,2,0
+115,MANILA DOCTORS HOSPITAL,3,0,0.926,0,0,0,0,0,2,1,0
+116,Dr.Bharat Kumar Sharma,1,0,0.9,0,0,0,0,0,1,0,0
+117,.TAB CETRZNE 10mg 0nce alay,3,2,0.956,0,2,0,0,0,0,0,1
+118,/pon:9uDvuDfyxGF/e4lk:9843hg%RxwFcb10VySRQLKk:_zI /eml:9e4ecxSQ(tw nQYOjEmVfsd ljIp Io_eBgEoWPdmEX W...,25,3,0.856,2,1,0,0,0,0,0,22
+119,Dr. Jayaprakash Hebbar,1,0,0.9,0,0,0,0,0,1,0,0
+120,Dr.HARIKISHAN BOORUGU,1,0,0.9,0,0,0,0,0,1,0,0
+121,Name of insulin:,2,1,0.9,0,1,0,0,0,1,0,0
+122,Print name:,2,0,0.772,0,0,0,0,0,1,0,1
+123,"Dispense s mg/mL so/ution, 30 mL",5,4,0.877,1,3,0,0,0,0,0,1
+124,Walk-In Clinic,3,1,0.766,1,0,0,0,0,0,1,1
+125,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwFZYu)(U...",13,4,0.763,2,2,0,0,0,0,0,9
+126,BP / Pulse / Oxygen :,3,1,0.944,0,0,1,0,2,0,0,0
+127,D.lLposcmmghotnnb,8,7,0.972,5,1,1,0,0,0,0,1
+128,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwFZYu)(U...",29,6,0.796,4,2,0,0,0,2,0,21
+129,Latest Techniques,2,2,0.938,0,0,2,0,0,0,0,0
+130,orvices inctude: iaboratory sample collection. nursing care. pnysiotherapy doctor s,3,1,0.909,0,0,1,0,0,1,0,1
+131,Doctor Prescription,1,0,0.997,0,0,0,0,0,1,0,0
+132,nonths of age),2,0,0.936,0,0,0,0,0,1,0,1
+133,AmetilAuss. 1d5mg,4,2,0.787,0,2,0,0,0,0,0,2
+134,NameHanmolan,3,0,0.919,0,0,0,0,0,1,0,2
+135,"000000Q0nMLKJiHGFEdCBA_Z9876U4321PNmLKJIhGFEDcBA:Y8765T320_Z8wU3rP mK,9hF4cAY7vT2qO lJ+8gE30",13,0,0.814,0,0,0,0,0,0,0,13
+136,CHUS Centre hospitalier universitaire de Sherbrooke,3,0,0.828,0,0,0,0,0,0,2,1
+137,Next follow up date:,0,0,0.0,0,0,0,0,0,0,0,0
+138,PETUALSUCCOUR HOSPITAL,2,0,0.894,0,0,0,0,0,0,2,0
+139,PRESCRIPTION SLIP,1,0,0.428,0,0,0,0,0,0,0,1
+140,Age...S..Ww.sex..,1,0,0.9,0,0,0,0,0,1,0,0
+141,wim anedrchduotcis,5,3,0.859,2,1,0,0,0,1,0,1
+142,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uD",12,4,0.911,3,1,0,0,1,0,0,7
+143,PrescriptonGeneratedOn10/01/202015:14OPDSUNSHINE,5,2,0.876,1,0,1,0,0,0,0,3
+144,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwFZYu)(U...",30,7,0.808,4,2,1,0,0,2,0,21
+145,Drug Prescription :,1,0,0.9,0,0,0,0,0,1,0,0
+146,uDCutCexwFZYu)(UTSRQ/ /_BA/pon:9uDvuDfyxGF/e4lk:9843hg%RxwFcb10VySRQLKk:_zI /eml:9e4ecxSQ(tw,16,4,0.859,2,2,0,0,0,0,0,12
+147,Fortis SPECIALITY Hospital,2,0,0.912,0,0,0,0,0,0,2,0
+148,Name cf the ocior :,1,0,0.9,0,0,0,0,0,1,0,0
+149,Address Kageng,3,1,0.74,0,1,0,0,0,2,0,0
+150,Dr. Raja Nag,1,0,0.9,0,0,0,0,0,1,0,0
+151,wn modrcendlatci,2,0,0.679,0,0,0,0,0,1,0,1
+152,Dr.Steve Jolnson,2,0,0.702,0,0,0,0,0,1,0,1
+153,Bonnisadrps,4,0,0.7,0,0,0,0,0,2,0,2
+154,Dr. Ravindra Kuma,2,1,0.712,1,0,0,0,0,1,0,0
+155,HealthCare Global Enterprises Ltd.,3,0,0.929,0,0,0,0,2,0,1,0
+156,"Veer Savarkar Marg, Mahim, Mumbai - 400 016. - www.hindujahospital.com",1,0,0.9,0,0,0,0,0,0,1,0
+157,Medicine Preseribed :,1,0,0.556,0,0,0,0,0,0,0,1
+158,Date.18-0-202D,1,0,0.995,0,0,0,0,0,0,0,1
+159,Ferrous Sulfate 4 mL PO TID,6,4,0.672,3,1,0,0,0,0,0,2
+160,yashodamal.com/www.yashodahospitals.com,3,0,0.909,0,0,0,0,0,0,1,2
+161,Name:Omcinde,2,1,0.67,1,0,0,0,0,1,0,0
+162,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQL",9,3,0.877,2,1,0,0,1,0,0,5
+163,DR.W.P.BAKER,1,0,0.9,0,0,0,0,0,1,0,0
+164,Category : General/ BPL/ EwS/ DGEHS/ Sr Citizen/Others,4,0,0.861,0,0,0,0,1,0,0,3
+165,000000Q0nMLKJiHGFEdCBA_Z9876U4321PNmLKJIhGFEDc,9,0,0.805,0,0,0,0,0,0,0,9
+166,Doctors Name.,2,0,0.9,0,0,0,0,0,2,0,0
+167,piraten prmonia.tuh need ieil y,2,0,0.729,0,0,0,0,0,0,0,2
+168,AddressKageng,3,0,0.76,0,0,0,0,0,3,0,0
+169,Clinical Examination,2,0,0.95,0,0,0,0,0,0,2,0
+170,Pvt.Ltd.Laboratory,1,0,0.9,0,0,0,0,0,0,1,0
+171,Berdi 20mg,3,3,0.795,1,2,0,0,0,0,0,0
+172,fatent named Ma Uday Luno,2,1,0.709,1,0,0,0,0,1,0,0
+173,4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TS,5,1,0.908,0,1,0,0,1,0,0,3
+174,dropsoll or any other iquid in the ear wthouhe doctors,9,4,0.762,4,0,0,0,0,4,0,1
+175,MD(General Medicine),0,0,0.0,0,0,0,0,0,0,0,0
+176,Tonds mlla tins Connttee,2,0,0.7,0,0,0,0,0,0,0,2
+177,t Manipal Health Systems Pvt.Ltd.www.manipalhospital.com,3,0,0.9,0,0,0,0,1,1,1,0
+178,drops.oh ar any other kguid n ba,4,1,0.929,1,0,0,0,0,1,0,2
+179,Appointment Date :,0,0,0.0,0,0,0,0,0,0,0,0
+180,CANCER HOSPITAL,3,2,0.926,2,0,0,0,0,0,1,0
+181,Krishna Institute of Medical Sciences Limited,4,0,0.624,0,0,0,0,0,0,2,2
+182,Eosldrlalaseo,3,1,0.719,1,0,0,0,0,2,0,0
+183,DATE 09-//-1Z,1,0,0.579,0,0,0,0,0,0,0,1
+184,DR.Ajey Sahdev,1,0,0.9,0,0,0,0,0,1,0,0
+185,BL Medical oenal dasease,5,1,0.882,1,0,0,0,0,1,1,2
+186,0Q0nMLKJiHGFEdCBA_Z9876U4321PNmLKJIhGFEDcBA:Y8765T320_Z8wU3rP,10,0,0.783,0,0,0,0,0,0,0,10
+187,Patient Name:.,2,0,0.9,0,0,0,0,0,2,0,0
+188,DR.Ajay Sahdev,1,0,0.9,0,0,0,0,0,1,0,0
+189,AhmbisomeJomg-120,5,3,0.893,1,2,0,0,0,0,0,2
+190,Z1NC 5O mg,2,2,0.888,0,2,0,0,0,0,0,0
+191,Dr.Mahosh Kumar Ravoor,1,0,0.9,0,0,0,0,0,1,0,0
+192,Tonds mla tins Coninttee,2,1,0.751,0,1,0,0,0,0,0,1
+193,ea2or 3 doses 1 month,4,2,0.919,0,2,0,0,0,0,0,2
+194,Aptus MedicalArts,3,0,0.947,0,0,0,0,0,0,2,1
+195,A Unit of Himadri Memoria Cancer Welfare Trust,2,1,0.9,1,0,0,0,0,1,0,0
+196,NAME_Johs Smitl,3,1,0.747,1,0,0,0,0,1,0,1
+197,"MBBS,MD (USA),FCPS (Medicine)",0,0,0.0,0,0,0,0,0,0,0,0
+198,"(No safe drinking atcokol, It fs har .",1,0,0.9,0,0,0,0,0,1,0,0
+199,Manipal Hospital,2,0,0.943,0,0,0,0,0,0,2,0
+200,Dr.Dhananjay Gupta,1,0,0.9,0,0,0,0,0,1,0,0
+201,Dr Naveen Polavarapu,2,1,0.7,1,0,0,0,0,1,0,0
+202,Address: qqg jold Wins Rd,2,1,0.738,1,0,0,0,0,1,0,0
+203,Clinical Diagnosis,2,0,0.948,0,0,0,0,0,0,2,0
+204,Krsnna Institute of Medical Stlences Limited,2,0,0.794,0,0,0,0,0,0,2,0
+205,Paase correlate clinicaly,2,0,0.862,0,0,0,0,0,0,1,1
+206,Clinical Findings :,1,0,0.9,0,0,0,0,0,0,1,0
+207,yashodamal.comwww.yashodahospitals.com,5,0,0.773,0,0,0,0,0,0,1,4
+208,00Q0nMLKJiHGFEdCBA_Z9876U4321PN,7,1,0.908,0,1,0,0,0,0,0,6
+209,Medicines Reconcillation (circle),1,0,0.892,0,0,0,0,0,0,0,1
+210,Joint Reconstruction Replacement/ Splne/Arthroscopy /Sports Medicine/Trauma,9,6,0.885,5,0,1,0,0,0,0,3
+211,ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwFZYu)(UTSRQ/ /,7,4,0.765,1,3,0,0,0,0,0,3
+212,1000 University Drive.,2,0,0.915,0,0,0,0,0,1,0,1
+213,V.DTPHibPCVRV,3,0,0.727,0,0,0,0,1,0,0,2
+214,KTABCETRIZINE IOMg OnC a lay,4,2,0.893,0,2,0,0,0,0,0,2
+215,"mBBS, mD (usa), FCps (medicine)",0,0,0.0,0,0,0,0,0,0,0,0
+216,Child Dental Health,2,0,0.848,0,0,0,0,2,0,0,0
+217,ADDRESS 162 ExaMple SY,3,1,0.898,1,0,0,0,0,2,0,0
+218,Bandra.Mumbai-400050,1,0,0.9,0,0,0,0,0,1,0,0
+219,Name:mcnde,2,0,0.845,0,0,0,0,0,1,0,1
+220,o0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCex,7,2,0.725,1,1,0,0,1,0,0,4
+221,Height Weight :,2,0,0.92,0,0,0,0,2,0,0,0
+222,Manipal Health Enterprises Pvt Ltd,2,0,0.751,0,0,0,0,2,0,0,0
+223,VACCINATION NEBULISER LAB COLLECTION CENTER EAR NOSE PIERCING,5,3,0.937,1,0,2,0,0,0,1,1
+224,Signature:of the Doctorc,1,0,0.416,0,0,0,0,0,1,0,0
+225,Height/Weight:,2,0,0.924,0,0,0,0,2,0,0,0
+226,e-mail: azizclinichotmail.com,2,0,0.65,0,0,0,0,0,0,1,1
+227,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/pon",10,4,0.901,3,1,0,0,1,0,0,5
+228,Dr.MVENKATESWARA RAO,1,0,0.9,0,0,0,0,0,1,0,0
+229,e-mail azizclinichotmail.com,2,0,0.659,0,0,0,0,0,0,1,1
+230,000Q0nMLKJiHGFEd,3,0,0.906,0,0,0,0,0,0,0,3
+231,PRESCRIPTION,1,0,0.704,0,0,0,0,0,0,0,1
+232,PERIOPERATIVE MEDICINEPAIN,6,4,0.906,3,0,0,1,0,0,0,2
+233,DR. W. P. BAKER,1,0,0.9,0,0,0,0,0,1,0,0
+234,al7-BPusa Road,3,0,0.783,0,0,0,0,2,0,0,1
+235,ManipalHospitals,2,0,0.95,0,0,0,0,0,0,2,0
+236,MLC/MLCNO :,1,1,0.77,0,1,0,0,0,0,0,0
+237,Super Speciality Hospital,3,0,0.874,0,0,0,0,0,0,2,1
+238,"3hg%RxwFcb10VySRQLKk:_zI /eml:9e4ecxSQ(tw nQYOjEmVfsd ljIp Io_eBgEoWPdmEX W9KQeB 1/,x6mE:7,hNJ1tD 19...",31,5,0.765,3,1,1,0,0,2,0,24
+239,"e4lk:9843hg%RxwFcb10VySRQLKk:_zI /eml:9e4ecxSQ(tw nQYOjEmVfsd ljIp Io_eBgEoWPdmEX W9KQeB 1/,x6mE:7,h...",26,4,0.775,3,0,1,0,0,2,0,20
+240,T.Paraclamsl so0mg,7,5,0.692,1,4,0,0,0,2,0,0
+241,"FOR(Fu name, addross, phone nwmber (lf under 12, glve age)",4,0,0.921,0,0,0,0,0,3,0,1
+242,Height/Weight :,2,0,0.924,0,0,0,0,2,0,0,0
+243,Dr.TALATAZIZ,1,0,0.9,0,0,0,0,0,1,0,0
+244,Hosp.No.RHOD88OAge3sex,4,3,0.969,1,0,1,1,0,1,0,0
+245,Please correlate clinically,3,1,0.789,1,0,0,0,1,0,1,0
+246,Dr. Sudip Roy,1,0,0.9,0,0,0,0,0,1,0,0
+247,"Consulfant Physician, Heart Diabefes Specidist",3,1,0.899,1,0,0,0,0,1,0,1
+248,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwFZYu)(U...",13,6,0.752,4,2,0,0,1,0,0,6
+249,HAMEED LATIF HOSPITAL,1,0,0.925,0,0,0,0,0,0,1,0
+250,enjrAlmbisome Jomg-120,5,3,0.731,1,2,0,0,0,0,0,2
+251,Dr. Sanjeev Kumar Sharma.,1,0,0.9,0,0,0,0,0,1,0,0
+252,PATIENTSNAME,3,0,0.887,0,0,0,0,0,3,0,0
+253,MEDICAL RESEARCH CENTRE,2,0,0.724,0,0,0,0,0,0,2,0
+254,Onnwraetaypp aomg,5,4,0.667,3,1,0,0,0,0,0,1
+255,Patient:...,1,0,0.9,0,0,0,0,0,1,0,0
+256,w patient.,1,0,0.9,0,0,0,0,0,1,0,0
+257,Paticnt Name:,1,0,0.9,0,0,0,0,0,1,0,0
+258,Dr.Ravindra Kumar,1,0,0.9,0,0,0,0,0,1,0,0
+259,AG hospital,1,0,0.984,0,0,0,0,0,0,1,0
+260,Medicines Reconciliation (circle,2,0,0.725,0,0,0,0,0,0,0,2
+261,Name:HarryHypertensiveM,2,0,0.902,0,0,0,0,0,1,0,1
+262,SIR GANGARAM HOSPITAL,1,0,0.538,0,0,0,0,0,0,1,0
+263,"Sir Ganga Ram Hospital Marg Rajinder Nagar,",2,0,0.725,0,0,0,0,0,0,2,0
+264,A Unit of Himadri Memorial Cancer Welfare Trust),2,1,0.9,1,0,0,0,0,1,0,0
+265,(A 1n1 of Iimadri MerxiaJ Cecer Welfrr Trout),2,0,0.95,0,0,0,0,0,1,0,1
+266,Aupiraten preumenia).t futhu need iespirl y,2,1,0.662,1,0,0,0,0,0,0,1
+267,Dr. Ramesh S.,1,0,0.9,0,0,0,0,0,1,0,0
+268,Shiuoeshzsmg,5,3,0.697,1,2,0,0,0,0,0,2
+269,Date:12-d3 -90,1,0,0.866,0,0,0,0,0,0,0,1
+270,138ssoDate...ococ,1,1,0.942,1,0,0,0,0,0,0,0
+271,"No safe drinking alcohol,it is harmful in any way)",1,0,0.9,0,0,0,0,0,1,0,0
+272,TABCETRIZINE IOMg OnCe a lay,6,4,0.888,2,2,0,0,0,0,0,2
+273,months of age,2,0,0.948,0,0,0,0,0,2,0,0
+274,Consultant Physican HeartDiabefes Speciist,4,1,0.709,0,0,1,0,0,2,0,1
+275,Date:12-X-S,1,0,0.905,0,0,0,0,0,0,0,1
+276,Clinical Diagnosis Management Plan,4,1,0.908,0,0,1,0,0,1,2,0
+277,Consultant Name,2,0,0.748,0,0,0,0,0,2,0,0
+278,Drsaukeeth,3,1,0.753,1,0,0,0,0,1,0,1
+279,CHUSCentre hospitalier universitaire de Sherbrooke,3,0,0.603,0,0,0,0,0,0,1,2
+280,CIALITYHOSPITAL,2,0,0.88,0,0,0,0,0,0,1,1
+281,Clinical Diagnosls Management Plan,4,1,0.936,0,0,1,0,0,1,2,0
+282,Medical Superintendent (Offg.),1,0,0.9,0,0,0,0,0,0,1,0
+283,MBBS.FCPS (Medicine),0,0,0.0,0,0,0,0,0,0,0,0
+284,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98",6,1,0.873,1,0,0,0,0,0,0,5
+285,000000Q0nMLKJiHGFEdCBA_Z9876U4321PNmLKJIhGFEDcBA:Y876,6,0,0.831,0,0,0,0,0,0,0,6
+286,40Dmg D.x2.,2,2,0.946,0,2,0,0,0,0,0,0
+287,blood Group,1,0,0.897,0,0,0,0,0,0,0,1
+288,V.DTP.HibPCVRV,5,1,0.589,1,0,0,0,1,0,0,3
+289,FortiS SPECIALITY Hospital,2,0,0.912,0,0,0,0,0,0,2,0
+290,Doctors Urgent Care,3,0,0.796,0,0,0,0,0,1,1,1
+291,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwFZYu)(U...",15,5,0.775,3,2,0,0,0,0,0,10
+292,AM7 AhmbiSOme 30mg-120,4,3,0.893,0,3,0,0,0,0,0,1
+293,"Date/Time:July 18,20219:19:11 AM IST",2,0,0.884,0,0,0,0,0,0,0,2
+294,SHADRORICHLORDOUINE,5,1,0.905,1,0,0,0,0,1,0,3
+295,Address: wt Rimto,2,1,0.688,1,0,0,0,0,1,0,0
+296,Dr. Montgomery,2,0,0.904,0,0,0,0,0,1,0,1
+297,Dr.Bathl Reddy,1,0,0.9,0,0,0,0,0,1,0,0
+298,Dr.Raja Nag,1,0,0.9,0,0,0,0,0,1,0,0
+299,Loomg iv Day l,5,4,0.861,2,2,0,0,0,0,0,1
+300,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwFZYu)(U...",27,7,0.822,5,2,0,0,0,2,0,18
+301,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwFZYu)(U...",22,5,0.794,3,2,0,0,0,0,0,17
+302,Azithromycin 200 mg/5mL.,4,4,0.87,0,4,0,0,0,0,0,0
+303,Start date:,0,0,0.0,0,0,0,0,0,0,0,0
+304,Age....Height.,2,0,0.9,0,0,0,0,1,1,0,0
+305,Gastroenterologist Associate Professor of Medicine,5,1,0.696,1,0,0,0,1,2,0,1
+306,Follow up Date-T.DQxa4)-BD D2-y,0,0,0.0,0,0,0,0,0,0,0,0
+307,Patient age:,2,0,0.9,0,0,0,0,0,2,0,0
+308,- ndose - lt mitdh much.,4,4,0.794,0,2,1,1,0,0,0,0
+309,meDiCAL rESeARCh CenTRE,2,0,0.724,0,0,0,0,0,0,2,0
+310,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+",10,5,0.902,3,2,0,0,0,0,0,5
+311,Kamineni Hospitals.L.B.Naga.Hyd-68,1,0,0.9,0,0,0,0,0,0,1,0
+312,LCDR.MD.USMR,4,1,0.845,1,0,0,0,0,2,0,1
+313,AUnit of Himadri MemorialCancer Welfare Trust,3,1,0.737,1,0,0,0,0,1,0,1
+314,Next Follow up Date:,0,0,0.0,0,0,0,0,0,0,0,0
+315,000000Q0nMLKJiHGFEdCBA_Z9876U4321PNmLKJIhGFEDcBA:Y8,7,0,0.811,0,0,0,0,0,0,0,7
+316,"fyxGF/e4lk:9843hg%RxwFcb10VySRQLKk:_zI /eml:9e4ecxSQ(tw nQYOjEmVfsd ljIp Io_eBgEoWPdmEX W9KQeB 1/,x6...",19,2,0.87,1,1,0,0,0,2,0,15
+317,Dr.JayapraRash Hebbar,3,1,0.746,0,0,0,1,0,1,0,1
+318,Dr.Naveen Polavarapu,3,1,0.575,1,0,0,0,0,1,0,1
+319,Next Follow up Date,1,0,0.856,0,0,0,0,0,0,0,1
+320,"Date/Time : July 18,2021 9:19:11 AM IST",2,0,0.892,0,0,0,0,0,0,0,2
+321,A Unit of Indraprastha Cancer Society,4,1,0.819,1,0,0,0,1,1,0,1
+322,Ferrous Suifate y mL PO TID,5,4,0.904,3,1,0,0,0,0,0,1
+323,NAME JoLn SmitL,3,1,0.802,1,0,0,0,0,1,0,1
+324,Start date,1,0,0.501,0,0,0,0,0,0,0,1
+325,Dr.HIKA r1,2,0,0.863,0,0,0,0,0,1,0,1
+326,Sir Ganga Ram Hospital MargRajinder Nagar,3,0,0.795,0,0,0,0,0,0,2,1
+327,rojosonmadclinicgmail.comrjoson2001yahoo.com,7,2,0.752,2,0,0,0,0,1,1,3
+328,Fortis Ft. Lt. Rajan Dha Hospital,1,0,0.847,0,0,0,0,0,0,1,0
+329,Agefs - ss 71,3,1,0.841,1,0,0,0,0,2,0,0
+330,Medicine Prescribed:,0,0,0.0,0,0,0,0,0,0,0,0
+331,moxirillin tomg,5,3,0.882,2,1,0,0,0,0,0,2
+332,Date18-8-1,1,0,0.794,0,0,0,0,0,0,0,1
+333,%Is4zIv:4.a_Bo0ZT7gm(ml:9,4,2,0.975,1,1,0,0,0,0,0,2
+334,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQ",9,3,0.921,2,1,0,0,1,0,0,5
+335,000Q0nMLKJiHGFEdCBA_Z98,6,1,0.894,0,1,0,0,0,0,0,5
+336,Address:PITAMPURA,2,1,0.666,0,0,0,1,0,1,0,0
+337,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwF",14,6,0.85,4,2,0,0,1,0,0,7
+338,V.DTP.HibPCV.RV,1,0,0.9,0,0,0,0,1,0,0,0
+339,Max dose in24 hrs,3,1,0.751,0,1,0,0,0,0,0,2
+340,NAME JoLSmitL,2,0,0.68,0,0,0,0,0,1,0,1
+341,Appointment Date:,0,0,0.0,0,0,0,0,0,0,0,0
+342,H/O DRUG Allergy,3,1,0.693,1,0,0,0,0,2,0,0
+343,200mg STAT,2,2,0.943,0,2,0,0,0,0,0,0
+344,CutCexwFZYu)(UTSRQ/ /_BA/pon:9uDvuDfyxGF/e4lk:9843hg%RxwFcb10VySRQLKk:_zI /eml:9e4ecxSQ(tw n,19,4,0.801,3,1,0,0,0,0,0,15
+345,P. D. HINDUJA HOSPITAL,1,0,0.933,0,0,0,0,0,0,1,0
+346,DR.WP.BAKER,2,1,0.7,1,0,0,0,0,1,0,0
+347,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98",11,4,0.907,3,1,0,0,1,0,0,6
+348,flybrate.comg7007359086,4,1,0.755,0,1,0,0,0,0,0,3
+349,"Sir Ganga Ram Hospital MargRajinder Nagar,",3,0,0.772,0,0,0,0,0,0,2,1
+350,Address: qqq goid nine Rd,3,0,0.695,0,0,0,0,1,1,0,1
+351,Dr.Talat Azig,1,0,0.9,0,0,0,0,0,1,0,0
+352,"FOR Full name,address, phone numberlf under 12.give age)",4,0,0.895,0,0,0,0,0,3,0,1
+353,LCDR.mD.USE,2,0,0.927,0,0,0,0,0,1,0,1
+354,infoaighospitals.comwww.aighospitals.c,5,3,0.78,3,0,0,0,0,0,1,1
+355,"Dispense 5 mg/mL solution, 30 mL",6,5,0.9,1,4,0,0,0,0,0,1
+356,mllypl uomeng,5,5,0.895,2,1,2,0,0,0,0,0
+357,RT a fay lybrate.com 4t log ant r ato7007359086 u aia at,9,3,0.683,2,1,0,0,0,0,0,6
+358,"Veer Savarkar Marg,Mahim.Mumbai-400016.www.hindujahospital.com",1,0,0.9,0,0,0,0,0,0,1,0
+359,Wim modrcerdioAcir,2,0,0.682,0,0,0,0,0,2,0,0
+360,00Q0nMLKJiHGFEdCBA_Z9876U4321PNmLKJIhGFED,7,1,0.829,0,1,0,0,0,0,0,6
+361,Pain Peri Operative Medicine,4,3,0.841,2,0,0,1,0,0,0,1
+362,R YMethoaonetomg,5,4,0.716,1,3,0,0,0,0,0,1
+363,CLINIC1430QasimjanStreetBallimaranDelhi-110006 Tel:23928493,5,1,0.783,1,0,0,0,0,0,2,2
+364,Patient name:,2,0,0.9,0,0,0,0,0,2,0,0
+365,000000Q0nMLKJiHGFEdCBA_Z,5,0,0.972,0,0,0,0,0,0,0,5
+366,BP/Pulse/Oxygen:,3,1,0.944,0,0,1,0,2,0,0,0
+367,wm amedrcndsotcis,6,4,0.713,2,2,0,0,0,1,0,1
+368,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexw",14,6,0.854,4,2,0,0,1,0,0,7
+369,Krishna institute of Medical Sciences Limited,4,0,0.624,0,0,0,0,0,0,2,2
+370,DR RAHUL THAKUN,1,0,0.9,0,0,0,0,0,1,0,0
+371,qute Start date Frequancy,1,0,0.414,0,0,0,0,0,0,0,1
+372,Clinic : 2642 2767,1,0,0.993,0,0,0,0,0,0,1,0
+373,Category:General/BPL/EWS/DGEHS/Sr Citizen/Others,4,0,0.861,0,0,0,0,1,0,0,3
+374,ZYXWVUVNMLKJHGFEDCD:96543210 /(% 9j1I wvx_sr)oonqpUQkhJceHGqXWVjiPRPN7fKF DuDCXAlo7Q5M -/+).l)%%e61z...,27,5,0.838,5,0,0,0,0,1,0,21
+375,Clinical Findings:,1,0,0.9,0,0,0,0,0,0,1,0
+376,Dorzolamidun 1O mg-+aL BID,6,4,0.869,2,2,0,0,0,0,0,2
+377,DREWPYBAKER,2,0,0.719,0,0,0,0,0,2,0,0
+378,Day i: 15 mL,2,1,0.797,0,1,0,0,0,0,0,1
+379,MEDICAL FACLITY,2,0,0.726,0,0,0,0,0,0,2,0
+380,7-BPusa Road,1,0,0.552,0,0,0,0,1,0,0,0
+381,Dr. Bharat Kumar Sharma,1,0,0.9,0,0,0,0,0,1,0,0
+382,Age gq sex,3,0,0.68,0,0,0,0,0,1,0,2
+383,Dr. Naveen Polavarapu,3,1,0.575,1,0,0,0,0,1,0,1
+384,Fortis Fit.Lt. Rajan Dhall Hospital,1,0,0.9,0,0,0,0,0,0,1,0
+385,Dr.Amol Anandrao PatilENT,1,0,0.9,0,0,0,0,0,1,0,0
+386,SIR GANGARAM.HOSPITAL,1,0,0.759,0,0,0,0,0,0,1,0
+387,Secunderabad Kondapur Nellore 1 Rojohmundry Srikakul,3,0,0.675,0,0,0,0,0,1,0,2
+388,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwFZYu)(U...",26,6,0.834,4,2,0,0,0,2,0,18
+389,No safe drinking alcohol it is harmful in any way),3,0,0.741,0,0,0,0,0,2,0,1
+390,Joint Reconstruction Replacement/Spine /Arthroscopy/Sports Medicine/Trauma,9,5,0.931,4,0,1,0,0,0,0,4
+391,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA",10,5,0.919,3,2,0,0,0,0,0,5
+392,Patient Name.,2,0,0.9,0,0,0,0,0,2,0,0
+393,Dr.Ramesh S.,1,0,0.9,0,0,0,0,0,1,0,0
+394,(CHILDREN SPECIALIST NEONATALOGIST),2,0,0.9,0,0,0,0,0,2,0,0
+395,.PETUAL SUCCOUR HOSPITAL,2,0,0.886,0,0,0,0,0,0,2,0
+396,OLTPATIENT,4,2,0.769,2,0,0,0,0,1,0,1
+397,MLC/MLCNO:,1,1,0.77,0,1,0,0,0,0,0,0
+398,A nit of ndraprastha nceSenet,3,0,0.928,0,0,0,0,2,1,0,0
+399,00Q0nMLKJiHGFEdCBA_Z9876U4321PNmLKJIhGFEDcB,6,1,0.806,0,1,0,0,0,0,0,5
+400,1xourdR.t0,3,0,0.936,0,0,0,0,0,2,0,1
+401,Slgnature of Doctor,2,0,0.789,0,0,0,0,0,1,0,1
+402,History/Clinical.,1,0,0.9,0,0,0,0,0,0,1,0
+403,"DR.BABA SAHEBAMBEDKAR HOSPITAL, ROHINI",3,0,0.841,0,0,0,0,0,1,1,1
+404,(CHILDREN SPECIALISTNEONATALOGIST),3,0,0.903,0,0,0,0,0,2,0,1
+405,Website:www.fortishealthcare.com,2,0,0.9,0,0,0,0,1,0,1,0
+406,Dorzolamidum 10 mg-1+aL BD,6,5,0.898,2,3,0,0,0,0,0,1
+407,Oxprelo 50mg -1 +a5 QD,5,3,0.812,0,3,0,0,0,0,0,2
+408,BP/Pulse/Oxygen,3,1,0.907,0,0,1,0,2,0,0,0
+409,200mg/1-1-1,2,2,0.834,0,2,0,0,0,0,0,0
+410,Dr.Khawar Siddique Bhatti,1,0,0.9,0,0,0,0,0,1,0,0
+411,History/Clinical,3,0,0.796,0,0,0,0,0,0,2,1
+412,"9876U4321PNmLKJIhGFEDcBA:Y8765T320_Z8wU3rP mK,9hF4cAY7vT2qO lJ+8gE300",7,1,0.94,0,1,0,0,0,0,0,6
+413,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwFZYu)(U...",36,10,0.745,4,4,2,0,0,2,0,24
+414,Penrinnt eympromg,3,2,0.924,0,2,0,0,0,0,0,1
+415,Patient Name:,2,0,0.9,0,0,0,0,0,2,0,0
+416,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCex",14,6,0.836,4,2,0,0,1,0,0,7
+417,wi patient.,1,0,0.9,0,0,0,0,0,1,0,0
+418,Hosp.No.OD8OAge.SexM,2,0,0.946,0,0,0,0,0,1,0,1
+419,ZYXWVUVNMLKJHGFEDCD:96543210 /(% 9j1I wvx_sr)oonqpUQkhJceHGqXWVjiPRPN7fKF DuDCXAlo,16,4,0.822,4,0,0,0,0,0,0,12
+420,Patient Name :,2,0,0.9,0,0,0,0,0,2,0,0
+421,Consultant Name:,2,0,0.9,0,0,0,0,0,2,0,0
+422,DRNAVEEN POLAVARAPU,2,1,0.657,1,0,0,0,0,1,0,0
+423,Clinic:26422767,1,0,0.991,0,0,0,0,0,0,1,0
+424,Medicines Reconciliation (circle),1,0,0.454,0,0,0,0,0,0,0,1
+425,Qwehi2yE Date 26,2,0,0.609,0,0,0,0,0,0,0,2
+426,Or. Bill Andrew Balmer,2,0,0.687,0,0,0,0,0,1,0,1
+427,Dorzolamidvm 1O mg - 1 +a5 BID,6,2,0.857,0,2,0,0,0,0,0,4
+428,Dr. Ravindra Kumar,1,0,0.9,0,0,0,0,0,1,0,0
+429,DATE09-11-12,1,0,0.739,0,0,0,0,0,0,0,1
+430,Patients Name.rs.eenai,2,0,0.9,0,0,0,0,0,2,0,0
+431,Muomgois mferatto,3,2,0.659,1,1,0,0,0,0,0,1
+432,Signature of Doctor,1,0,0.843,0,0,0,0,0,1,0,0
+433,"FOR Ful name.address, phone number)lf under 12.give age)",3,0,0.9,0,0,0,0,0,3,0,0
+434,Date: Cigil10.2010,0,0,0.0,0,0,0,0,0,0,0,0
+435,Date:12-0390,0,0,0.0,0,0,0,0,0,0,0,0
+436,Dr.Mahesh Kumar Revoori,1,0,0.9,0,0,0,0,0,1,0,0
+437,Age Gender1Y 2M 30DF,4,0,0.871,0,0,0,0,0,1,0,3
+438,20mgp.0:g6hr,2,1,0.971,0,1,0,0,0,0,0,1
+439,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)",7,3,0.897,2,1,0,0,0,0,0,4
+440,Dr.Raj Kamal Agarwal,1,0,0.9,0,0,0,0,0,1,0,0
+441,MSBS.FCPSMedicine,2,0,0.64,0,0,0,0,0,1,0,1
+442,Day 2: 7.5 mL,2,1,0.76,0,1,0,0,0,0,0,1
+443,for blood prese control,1,0,0.997,0,0,0,0,0,0,0,1
+444,Company Name,1,0,0.9,0,0,0,0,0,1,0,0
+445,Dr. Steve Johason,1,0,0.9,0,0,0,0,0,1,0,0
+446,Doctors Name,2,0,0.9,0,0,0,0,0,2,0,0
+447,Sir Ganga Ram Hospital,2,0,0.802,0,0,0,0,0,0,2,0
+448,Penrnnt cympromg,5,4,0.821,1,2,0,1,0,0,0,1
+449,0Q0nMLKJiHGFEdCBA_Z9876U4321PNmLKJIhGFEDcBA:Y8765T320_,11,0,0.803,0,0,0,0,0,0,0,11
+450,Consulting Doctor.,2,0,0.944,0,0,0,0,0,1,0,1
+451,-macontctsforshealthcare.com,5,3,0.724,1,0,0,2,1,0,1,0
+452,Momgois feratto,1,1,0.9,0,1,0,0,0,0,0,0
+453,Dr.TALAT AZIZ,1,0,0.9,0,0,0,0,0,1,0,0
+454,TAKE THIS TO CAMERONS DRUG STORE,3,0,0.914,0,0,0,0,0,2,0,1
+455,MD.DNB (nt. Medicine CMC Vellore),0,0,0.0,0,0,0,0,0,0,0,0
+456,"MBBS, MD (USA), FCPS (Medicine)",0,0,0.0,0,0,0,0,0,0,0,0
+457,Oxprelol 50mg-1+a5 QD,5,3,0.863,0,3,0,0,0,0,0,2
+458,PERIQPERATIVE MEDICINE PAIN,5,3,0.919,2,0,0,1,0,0,0,2
+459,Tuis patient,1,0,0.9,0,0,0,0,0,1,0,0
+460,Patiens Nameeenii,3,0,0.678,0,0,0,0,0,2,0,1
+461,t Manipal Health Systems Pvt. Ltd.,3,0,0.865,0,0,0,0,1,2,0,0
+462,"000000Q0nMLKJiHGFEdCBA_Z9876U4321PNmLKJIhGFEDcBA:Y8765T320_Z8wU3rP mK,9hF4cAY7vT2qO lJ+8gE30003P",14,0,0.846,0,0,0,0,0,0,0,14
+463,Klippa Medical Center,2,0,0.774,0,0,0,0,0,0,2,0
+464,Need above medicine please help me if you,1,0,0.892,0,0,0,0,0,0,0,1
+465,Dr. Raja Yasser Shahbaz,1,0,0.9,0,0,0,0,0,1,0,0
+466,P.D.HINDUJA HOSPITAL,1,0,0.933,0,0,0,0,0,0,1,0
+467,"Dr.Balabhai Nanavati Hospital,S.V. Road, Vile Parle W)",4,0,0.922,0,0,0,0,0,1,2,1
+468,DR.RAJ KAMALAGARWAL,1,0,0.9,0,0,0,0,0,1,0,0
+469,H/O DRUG Allergy:,2,1,0.9,1,0,0,0,0,1,0,0
+470,drops.oll or any other iquid in the ear withou he doctors a,6,2,0.862,2,0,0,0,0,4,0,0
+471,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwFZYu)(U...",10,5,0.781,3,2,0,0,1,0,0,4
+472,Dr.Talha Khalid,1,0,0.9,0,0,0,0,0,1,0,0
+473,nonths.of age),1,0,0.9,0,0,0,0,0,1,0,0
+474,Take one by mouth drily in the morning,6,2,0.613,2,0,0,0,0,1,0,3
+475,MEDICAL FACILITY,2,0,0.906,0,0,0,0,0,0,2,0
+476,"PKLQLKFHGDCDCB:86767620 +,)(%Is4zIv:4.a_Bo0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutCexwFZYu)(U...",10,3,0.793,2,1,0,0,0,0,0,7
+477,AgeGender)1Y 2M 30DF,2,0,0.944,0,0,0,0,0,1,0,1
+478,Medical prescription by,2,0,0.938,0,0,0,0,0,1,1,0
+479,PATIENTS NAME,3,0,0.743,0,0,0,0,0,3,0,0
+480,DR.SAMPURNA GHOSH,2,1,0.656,1,0,0,0,0,1,0,0
+481,1000 University Drive,2,0,0.883,0,0,0,0,0,2,0,0
+482,%Is4zIv:4.a_Bo0ZT7gm(ml:98g,6,2,0.878,1,1,0,0,0,0,0,4
+483,PrescriptionGeneratedOn10/01/202015:14 OPDSUNSHINE,5,2,0.862,1,0,1,0,0,0,0,3
+484,Manipal Hospital HAL Airport Road,4,0,0.644,0,0,0,0,0,0,2,2
+485,Consultant Name :,2,0,0.9,0,0,0,0,0,2,0,0
+486,Azithromycin 200 mg/5mL,5,5,0.897,0,5,0,0,0,0,0,0
+487,DR.RAJ KAMAL AGARWAL,1,0,0.9,0,0,0,0,0,1,0,0
+488,wFZYu)(UTSRQ/ /_BA/pon:9uDvuDfyxGF/e4lk:9843hg%RxwFcb10VySRQLKk:_zI /eml:9e4ecxSQ(tw nQYOjEmVfsd,19,3,0.814,2,1,0,0,0,0,0,16
+489,Azithromycin 200 mg/smL.,3,3,0.964,0,3,0,0,0,0,0,0
+490,"V.DTP.HibPCVRV,",1,0,0.9,0,0,0,0,1,0,0,0
+491,Medicine Prescribed :,0,0,0.0,0,0,0,0,0,0,0,0
+492,NameHanhola,2,0,0.725,0,0,0,0,0,1,0,1
+493,Name of the Doctor,2,0,0.9,0,0,0,0,0,2,0,0
+494,NETAJI SUBHAS CHANDRA BOSE,3,0,0.836,0,0,0,0,0,2,0,1
+495,Category :General/ BPL/EWS/DGEHS/Sr Citizen/Others,4,0,0.861,0,0,0,0,1,0,0,3
+496,Thanisandre Mein,1,0,0.9,0,0,0,0,0,1,0,0
+497,TAKETHIS TO CAMERONS DRUG STORE,3,0,0.795,0,0,0,0,0,2,0,1
+498,o0ZT7gm(ml:98gfed3eA+)(ji8(TSRQLKBA/ponm:98uDCutC,6,1,0.891,1,0,0,0,1,0,0,4
+499,Dr. Abhishek,1,0,0.9,0,0,0,0,0,1,0,0
+500,meningitHe is w wageut,2,0,0.685,0,0,0,0,0,1,0,1
+501,uais agep q2days,4,0,0.868,0,0,0,0,0,2,0,2
+502,Bnmexaetcysp 1aomg,6,2,0.659,1,1,0,0,0,0,0,4
+503,MEDICAL CENTER HOSPITAL,3,0,0.925,0,0,0,0,0,0,3,0
+504,Dr.Sachin Kumar SG,2,0,0.716,0,0,0,0,0,1,0,1
+505,Dr.Basbha Nanaati HoptaS.VBodVe Par W,3,2,0.593,2,0,0,0,0,1,0,0
+506,Date.18-0-2020,0,0,0.0,0,0,0,0,0,0,0,0
+507,RIVERSIDE MEDICAL CENTRE,2,0,0.85,0,0,0,0,0,0,2,0
+508,"cxSQ(tw nQYOjEmVfsd ljIp Io_eBgEoWPdmEX W9KQeB 1/,x6mE:7,hNJ1tD 19fvdt8r%dh,1UMnKdRbsNboRm9FVDPyLaL:...",33,3,0.737,1,1,1,0,1,2,0,27
+509,Day 1: 15 mL,2,1,0.717,0,1,0,0,0,0,0,1
+510,000Q0nMLKJ,1,0,0.998,0,0,0,0,0,0,0,1
+511,"Bandra,Mumbai-400050.",1,0,0.9,0,0,0,0,0,1,0,0
+512,Address: qqq goldnine Rd,4,1,0.767,1,0,0,0,0,1,0,2
+513,Signature:of the Doctor,1,0,0.9,0,0,0,0,0,1,0,0
+514,"ector BPocket 1, Aruna Asaf All Marg",6,1,0.796,1,0,0,0,2,0,0,3

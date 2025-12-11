@@ -1,0 +1,2 @@
+total_images,processed_images,total_texts,medical_texts,non_medical_texts,garbage_filtered,avg_confidence,avg_medical_score
+15,14,468,245,223,223,0.8672564378024167,0.24262820512820513

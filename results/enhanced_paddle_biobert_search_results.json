@@ -1,0 +1,291 @@
+{
+  "diabetes medication": [
+    {
+      "image_name": "14.jpg",
+      "document_text": "YOURGP Compassion.Care.Cure DR.Ajay Sahdev ww.Xourgp.in aidyourap.in +91-9810225050 HORDLCAL E-Batdar Jong Hoapical Es-ApoLla-Honpisal 24|421 MR. hy SeTHI 62/M ccCoUID+We Adw9y REMDEC 200 nq STAT Shy Actemta 40Dng D.x2 woih agopq 2days DR.AJAY SAHDEV M.B.B.SD.FM.(R.C.G.P)(U.K.) Fellowship in Diabetes (Royal Liverpool Academy.U.K.) DMC-5814 Consultant Family Physician & Diabetologist www.yourgp.in E-37 A #15Rajouri Garden New Delhi-110027",
+      "score": 0.504,
+      "entity_similarity": 0.5,
+      "text_similarity": 0.02,
+      "common_entities": [
+        "diabetes"
+      ],
+      "medical_entity_count": 27,
+      "total_entity_count": 49
+    },
+    {
+      "image_name": "14.jpg",
+      "document_text": "YOURGP Compassion.Care.Cure DR.Ajay Sahdev ww.Xourgp.in aidyourap.in +91-9810225050 HORDLCAL E-Batdar Jong Hoapical Es-ApoLla-Honpisal 24|421 MR. hy SeTHI 62/M ccCoUID+We Adw9y REMDEC 200 nq STAT Shy Actemta 40Dng D.x2 woih agopq 2days DR.AJAY SAHDEV M.B.B.SD.FM.(R.C.G.P)(U.K.) Fellowship in Diabetes (Royal Liverpool Academy.U.K.) DMC-5814 Consultant Family Physician & Diabetologist www.yourgp.in E-37 A #15Rajouri Garden New Delhi-110027",
+      "score": 0.504,
+      "entity_similarity": 0.5,
+      "text_similarity": 0.02,
+      "common_entities": [
+        "diabetes"
+      ],
+      "medical_entity_count": 27,
+      "total_entity_count": 49
+    },
+    {
+      "image_name": "31.jpg",
+      "document_text": "Dr.Alfred Sauls 151212 S.High Rd.,Chicago,IL 23875 954-555-1300 Name:Alan Johnson 92 Ibis Lane rythromycinethylsuccinate Rx: 400p Disp: 100mL Sig: tsp.g.i.d,untilall medication is taken. Dr.Alfred Sauls Dispense as written May substitute",
+      "score": 0.4074,
+      "entity_similarity": 0.5,
+      "text_similarity": 0.037,
+      "common_entities": [
+        "medication"
+      ],
+      "medical_entity_count": 5,
+      "total_entity_count": 21
+    }
+  ],
+  "heart disease blood pressure": [
+    {
+      "image_name": "91.jpg",
+      "document_text": "Tonsils fqi Salivari Glands Cranial Nerves Neok 20 Thyroid Lympth Nodes RE Thorax Breasts Heart 4494 Lungs Abdomen Liver belon.H seuaton b Spleen Kidney ailfg4i Gonitalia yrrerrify Prostate MRI Dogohmoorsome Inguinal rings HT4 Rectum siTuit -Reuis Repol Pelvis erarg Extremities aifyyi Joints Cest Arteries   Leg veins MuC Spine afaad Reflexes QM Impression 6.03.2020 Signature   Physical Examination",
+      "score": 0.2036,
+      "entity_similarity": 0.0,
+      "text_similarity": 0.0179,
+      "common_entities": [],
+      "medical_entity_count": 32,
+      "total_entity_count": 58
+    },
+    {
+      "image_name": "91.jpg",
+      "document_text": "Tonsils fqi Salivari Glands Cranial Nerves Neok 20 Thyroid Lympth Nodes RE Thorax Breasts Heart 4494 Lungs Abdomen Liver belon.H seuaton b Spleen Kidney ailfg4i Gonitalia yrrerrify Prostate MRI Dogohmoorsome Inguinal rings HT4 Rectum siTuit -Reuis Repol Pelvis erarg Extremities aifyyi Joints Cest Arteries   Leg veins MuC Spine afaad Reflexes QM Impression 6.03.2020 Signature   Physical Examination",
+      "score": 0.2036,
+      "entity_similarity": 0.0,
+      "text_similarity": 0.0179,
+      "common_entities": [],
+      "medical_entity_count": 32,
+      "total_entity_count": 58
+    },
+    {
+      "image_name": "36.jpg",
+      "document_text": "SumDra Dr.Ravindra Kumar MBBS.PGDCC.FNIC CLI C Consultant Physican Heart & Diabefes Specidist Ex-Fos HospidDe ydyMachley peu colp Ex-Medanta-The Medicity Hospital, Gurgoon F/0 Cagme S-A h yo strtre u8 gBr Clytpen far A cBc p-Dxy-1yBo CKICKMB 7rp-1 h-16yno PRO-nP SORAn Icf+ s vfcswB1 Rponemy zaerto GB 6P nTOCARLyO oOs Enassn GD OTECAOn (8h))  coupcl asifu sdys usfh euuf A oull Facititie For Appointment 9717040423 Plot No.5 &6.Girdharpur Road.Near BSNL Tower.Chhapraula Gautam Budh Nagar",
+      "score": 0.2028,
+      "entity_similarity": 0.0,
+      "text_similarity": 0.0141,
+      "common_entities": [],
+      "medical_entity_count": 53,
+      "total_entity_count": 88
+    }
+  ],
+  "fever cough pneumonia": [
+    {
+      "image_name": "45.jpg",
+      "document_text": "419,01996-302002 9.0026.308.30 M.B.B.S.M.D.PAED keviy MemberIAP.MPS,MA.AMA Name, RMC10434/16105 Wt... tion Scedule Vitamin-K BHB immediately at Birth ral Polio.IPVinjectable Polio Diptheria,Tetanus,Pertussis Dwixm ligible pain.fever.cry &swelling) hp nza) nococcal Conj.Vacc. neumoniaEar Infections ea2 or 3 doses 1 month nonths.of age) V.DTP.HibPCVRV V.DTPHibPCVRV al. both Cough & Cold and routinely for 6 months till 5 yrs month apart & then 1 per yr atics &.high risks) TYPHOID (Varicella), es.Mumps.Rubella Typhoid.PCV -AHA 6-12 months gap V.DTwP/DTaP-B.Hib-B P-BTyphoidMMR GERS &ADULTS: hicken Pox Tdap VCervical Cancer10-45yrs",
+      "score": 0.6027,
+      "entity_similarity": 0.6667,
+      "text_similarity": 0.0133,
+      "common_entities": [
+        "fever",
+        "cough"
+      ],
+      "medical_entity_count": 28,
+      "total_entity_count": 66
+    },
+    {
+      "image_name": "45.jpg",
+      "document_text": "419,01996-302002 9.0026.308.30 M.B.B.S.M.D.PAED keviy MemberIAP.MPS,MA.AMA Name, RMC10434/16105 Wt... tion Scedule Vitamin-K BHB immediately at Birth ral Polio.IPVinjectable Polio Diptheria,Tetanus,Pertussis Dwixm ligible pain.fever.cry &swelling) hp nza) nococcal Conj.Vacc. neumoniaEar Infections ea2 or 3 doses 1 month nonths.of age) V.DTP.HibPCVRV V.DTPHibPCVRV al. both Cough & Cold and routinely for 6 months till 5 yrs month apart & then 1 per yr atics &.high risks) TYPHOID (Varicella), es.Mumps.Rubella Typhoid.PCV -AHA 6-12 months gap V.DTwP/DTaP-B.Hib-B P-BTyphoidMMR GERS &ADULTS: hicken Pox Tdap VCervical Cancer10-45yrs",
+      "score": 0.6027,
+      "entity_similarity": 0.6667,
+      "text_similarity": 0.0133,
+      "common_entities": [
+        "fever",
+        "cough"
+      ],
+      "medical_entity_count": 28,
+      "total_entity_count": 66
+    },
+    {
+      "image_name": "10.jpg",
+      "document_text": "Dr.Naveen Polavarapu Apollo GASTROENTEROLOGY Regd.No.46206 P040-23607777.Extn4005/1142 Email:docpolav@gmail.com 2418/1 6dyr/male piraton pnmenia).t tutu need iepital y enfom and Kidly dote needful. Thaukiy you. D.NAVEEN POLAVARAPU CP LRCPEMRCPCCSTGas Consutant.c Regd.No:46206 ApolloHositsJubiee HsHyd-96 OPPO A52",
+      "score": 0.2,
+      "entity_similarity": 0.0,
+      "text_similarity": 0.0,
+      "common_entities": [],
+      "medical_entity_count": 22,
+      "total_entity_count": 36
+    }
+  ],
+  "cholesterol test report": [
+    {
+      "image_name": "10.jpg",
+      "document_text": "Dr.Naveen Polavarapu Apollo GASTROENTEROLOGY Regd.No.46206 P040-23607777.Extn4005/1142 Email:docpolav@gmail.com 2418/1 6dyr/male piraton pnmenia).t tutu need iepital y enfom and Kidly dote needful. Thaukiy you. D.NAVEEN POLAVARAPU CP LRCPEMRCPCCSTGas Consutant.c Regd.No:46206 ApolloHositsJubiee HsHyd-96 OPPO A52",
+      "score": 0.2,
+      "entity_similarity": 0.0,
+      "text_similarity": 0.0,
+      "common_entities": [],
+      "medical_entity_count": 22,
+      "total_entity_count": 36
+    },
+    {
+      "image_name": "105.jpg",
+      "document_text": "Sir Ganga Ram Hospital Dr.Raj Kamal Agarwal Sir Ganga Ram Hospital MargRajinder Nagar, New Delhi-110060,INDIA Tel+91-11-42254000 Sr.Consultant Deptt. of Anaesthesiology Medical Superintendent (Offg. Pain & Peri Operative Medicine NewDehi-110005.Tel+91-11-45099999D45099980 tal.7-8Pusa Road Mobile+91 98101 52201 E-mail : kamalagarwal300@gmall.com TOWHOM ITMAY CONCERN As per IcMR gnidelinethe contacli Covid tveCaoes slould be put on foME 1SOLATioN even mnith Mild Symptoue It io adisd that evesybody takee hese SOCIALDISTANCINGHAND HYGIENE& WEARING MASK once aweele TAB HYDRDXY CHLORDQUINE TAB TAB Incaoef Aeve OS DR.RAJ KAMALAGARWAL MB8S.DA DMG N4537 DEPTT.OFANAESTHSIOLOGY PERIOPERATIVE MEDICINE &PAIN Residence: SIR GANGARAM HOSPITAL",
+      "score": 0.2,
+      "entity_similarity": 0.0,
+      "text_similarity": 0.0,
+      "common_entities": [],
+      "medical_entity_count": 47,
+      "total_entity_count": 102
+    },
+    {
+      "image_name": "108.jpg",
+      "document_text": "ra.DelhiH0034Govt.Of NCT of Dehi ACCIDENT &EMERGENCY REGISTRATIONCARD Sex: Date &Time 13/7/2021 Name:LAXMI Age:52Y/0 Mnt Emr No 84169 Female Time11:48:34AM SDWef SH MLC/NON MLC: MLC NO. UID NO Ref.from ROOM Deptt. Provisional Diagnosis ICD-10 Code EMERGENCYICASUALTY REGISTRATION CARD ACCIDENT & EMERGENCY REGISTRATION CARD Age:52Y/0 No.: LAXMI Sex:Female 84169 \\ame Mnt/0 Day Date:13/7/2021 MLC/NON MLC: SDWof SH MLC NO: Time11:48:34AM Marital: Address: PITAMPURA Religion : Occupation s: Married 9891596832 Contact No. ROOM NO Deptt.: Rel.from Kyo ICD-10 Code: Provisional NTH Diagnosis co-paiiw abdonero wrp-7h diclo lap  yat PR84 ajfoutaelaup wnstat do wmomy 102' Rsin 1Lwate 23|32021 m T.DabD T.Rantacitab onBR emmajen cholelthanc Print back wuco|pety pyorele pwm 1307/20211",
+      "score": 0.2,
+      "entity_similarity": 0.0,
+      "text_similarity": 0.0,
+      "common_entities": [],
+      "medical_entity_count": 44,
+      "total_entity_count": 104
+    }
+  ],
+  "patient doctor consultation": [
+    {
+      "image_name": "53.jpg",
+      "document_text": "Fortis OPD CONSULTATION Fortis Fit.Lt.Rajan Dhall Hospital Vasant Kunj.New Delhi-110 070 ector B,Pocket 1,Aruna Asaf Ali Marg FLT.LT.RAJAN DHALL Tel:91-11-4277-6222 HOSPITAL Fortis Institute of Advanced Orthopaedics Fax91-11-4277-6221 Joint Reconstruction & Replacement/Spine /Arthroscopy/Sports Medicine/Trauma Website:www.fortishealthcare.com E-mailcont CHIAAGCRWAL.UHID. Patient Name Age...S..W.sex. Consulting Docto Clinical Diagnosis Dr.Dhananjay Gupta H.4 MCHDNB.OrthoD.OrthoMNAMSAO FellowFIHSA Advice Director Orthopaedics,Spine Surgery & Joint Replacement DMC NO.4492 H4C7.2 XRoSSP 9810289777 dhananjay.gupta@fortishealthcare.com LBA- 2. -883 5k 30h Sfu3 58425 BLSRG 3.SscHgce 35 SPuFSON HHP-ABDCO -S For Appoirtment Call Quolshh MobileNo:+91 8800010740 Screening for nutritional Need OPD Time Signature of Doctor Fortis SPECIALITY Hospital C. UCHr",
+      "score": 0.6572,
+      "entity_similarity": 0.75,
+      "text_similarity": 0.0361,
+      "common_entities": [
+        "patient",
+        "doctor",
+        "consultation"
+      ],
+      "medical_entity_count": 28,
+      "total_entity_count": 51
+    },
+    {
+      "image_name": "53.jpg",
+      "document_text": "Fortis OPD CONSULTATION Fortis Fit.Lt.Rajan Dhall Hospital Vasant Kunj.New Delhi-110 070 ector B,Pocket 1,Aruna Asaf Ali Marg FLT.LT.RAJAN DHALL Tel:91-11-4277-6222 HOSPITAL Fortis Institute of Advanced Orthopaedics Fax91-11-4277-6221 Joint Reconstruction & Replacement/Spine /Arthroscopy/Sports Medicine/Trauma Website:www.fortishealthcare.com E-mailcont CHIAAGCRWAL.UHID. Patient Name Age...S..W.sex. Consulting Docto Clinical Diagnosis Dr.Dhananjay Gupta H.4 MCHDNB.OrthoD.OrthoMNAMSAO FellowFIHSA Advice Director Orthopaedics,Spine Surgery & Joint Replacement DMC NO.4492 H4C7.2 XRoSSP 9810289777 dhananjay.gupta@fortishealthcare.com LBA- 2. -883 5k 30h Sfu3 58425 BLSRG 3.SscHgce 35 SPuFSON HHP-ABDCO -S For Appoirtment Call Quolshh MobileNo:+91 8800010740 Screening for nutritional Need OPD Time Signature of Doctor Fortis SPECIALITY Hospital C. UCHr",
+      "score": 0.6572,
+      "entity_similarity": 0.75,
+      "text_similarity": 0.0361,
+      "common_entities": [
+        "patient",
+        "doctor",
+        "consultation"
+      ],
+      "medical_entity_count": 28,
+      "total_entity_count": 51
+    },
+    {
+      "image_name": "60.jpg",
+      "document_text": "HCG HealthCare Global Enterprises Ltd. Bangale-560027Tele+918040206109Fax+918022485962 Patient Name Corporate M.R.D.No.: Company Name Consultant Name R AmPHoTERIcINB LIPoSoMAL INJ. 4W8 OR. gropx -NyAMPHOERICL-B. 70$ma OR. INJISAVUCONALOLE 1-1-1b xQweeks Name of the Docton on CapSne ISAvUConALOLE Signature:of the Doctor Need above medicine please help me if you know any way..",
+      "score": 0.5093,
+      "entity_similarity": 0.5,
+      "text_similarity": 0.0465,
+      "common_entities": [
+        "patient",
+        "doctor"
+      ],
+      "medical_entity_count": 14,
+      "total_entity_count": 43
+    }
+  ],
+  "blood test results": [
+    {
+      "image_name": "66.jpg",
+      "document_text": "DR.BABA SAHEBAMBEDKAR HOSPITAL, ROHINI EMERGENCY REGISTRATION CARD MLC/MLCNO: Date/TimeJuly 18,20219:19:11 AM IST Emr Regn No.DBSAH.10603 Age NameLAXMI 52 SexFemale Brought By  Fathers/Husbands Name Y/OM/OD Category:General/BPL/EwS/DGEHS/Sr Citizen/Others Address: PITAMPURA Department: EMERGENCY/CASUALTY Contact No: Date Investigations Findings 12080 Pulse..O./min B.P Time of Examination: MM OF hg Investigations Tempreture: ComplainsHisory /o-fcnjm cbdom Hematology Hb,TLC,DLC,ESR PLATLETS NO#0TDMHTV BT,CT,PT HbsAg Urine-Exam. NCO- ALB,SUGAR MICRO CIThinumy CV8 Biochemistry H/O DRUG Allergy Examination SGOT (ALT) CNIS ehonfcels  SGPT(AST ALK PHOS 8A hmwkmr?mb SR.BILIRUBIN BL,UREA ehebdochoelrnrouny BL.SUGARFast/P.P/Rand blood Group Provisional Diagnosis: w'n amedrcrdlatcis X-Ray 'ECG Treatment/Instruction: cy ertrahpcehn cud jntrei USG nenanicbilid Munmpcunorame.pen'porte, pyeelcoelcir porrcnoclidoeney ympnnasi-metutahe. Signature &Desgination of the Doctor Im DclbAnee 9smy/N stt mtumbdamyt G35A hur sergr SR No safe drinking alcohol,it is harmful in any way) Print  back Chn JAceu",
+      "score": 0.2016,
+      "entity_similarity": 0.0,
+      "text_similarity": 0.0082,
+      "common_entities": [],
+      "medical_entity_count": 47,
+      "total_entity_count": 113
+    },
+    {
+      "image_name": "66.jpg",
+      "document_text": "DR.BABA SAHEBAMBEDKAR HOSPITAL, ROHINI EMERGENCY REGISTRATION CARD MLC/MLCNO: Date/TimeJuly 18,20219:19:11 AM IST Emr Regn No.DBSAH.10603 Age NameLAXMI 52 SexFemale Brought By  Fathers/Husbands Name Y/OM/OD Category:General/BPL/EwS/DGEHS/Sr Citizen/Others Address: PITAMPURA Department: EMERGENCY/CASUALTY Contact No: Date Investigations Findings 12080 Pulse..O./min B.P Time of Examination: MM OF hg Investigations Tempreture: ComplainsHisory /o-fcnjm cbdom Hematology Hb,TLC,DLC,ESR PLATLETS NO#0TDMHTV BT,CT,PT HbsAg Urine-Exam. NCO- ALB,SUGAR MICRO CIThinumy CV8 Biochemistry H/O DRUG Allergy Examination SGOT (ALT) CNIS ehonfcels  SGPT(AST ALK PHOS 8A hmwkmr?mb SR.BILIRUBIN BL,UREA ehebdochoelrnrouny BL.SUGARFast/P.P/Rand blood Group Provisional Diagnosis: w'n amedrcrdlatcis X-Ray 'ECG Treatment/Instruction: cy ertrahpcehn cud jntrei USG nenanicbilid Munmpcunorame.pen'porte, pyeelcoelcir porrcnoclidoeney ympnnasi-metutahe. Signature &Desgination of the Doctor Im DclbAnee 9smy/N stt mtumbdamyt G35A hur sergr SR No safe drinking alcohol,it is harmful in any way) Print  back Chn JAceu",
+      "score": 0.2016,
+      "entity_similarity": 0.0,
+      "text_similarity": 0.0082,
+      "common_entities": [],
+      "medical_entity_count": 47,
+      "total_entity_count": 113
+    },
+    {
+      "image_name": "128.jpg",
+      "document_text": "DR. BABA SAHEBAMBEDKAR HOSPITAL, ROHINI EMERGENCY REGISTRATION CARD MLC/MLCNO: Dalc/Timc:July 18,2021 9:19:11 AM IST Emr Regn No.:DBSAH.106031 Age Name: LAXMI 52 Sex.Female Brought By Fathers/Husbands Name: Y/OM/OD Category : General/ BPL/ EWS/DGEHS/ Sr Citizen/Others Address: PITAMPURA Department: EMERGENCY/CASUALTY Contact No: History/Clinical Treatment/Instructions Date Investigations Findings 120/80 Pulse:../min B.P :. MM OF hg Time of Examination: Investigations Tempreture: Hematology Hb.TLC,DLC,ESR ienuny PLATLETS BTCT.PT NO|#0 T2Dm/HTIV HbsAg Urine-Exam. N/C/O- ALB,SUGAR MICRO C/Ttindmy CVe Biochemistry  H/O DRUG Allergy: SGOT (ALT) Examination ehounfcwl wn SGPT(AST) WONL ALKPHOS PA SR.BILIRUBIN BL.UREA ehebdochoclrnbury BL.SUGAR:Fast/P.P/Rand blood Group Provisional Diagnosis: Wy'n amedrcendlotci X-Ray cy, ertrahncenn cud jntrer ECG Treatment/Instruction: USG hei cnicbilide Mwlnnpcunorome.por'nortee pye elcoelcir perrcnoclidweney ympn nasi-metutthe. Signature & Desgination of the Doctor mDiclbAnee 9sny/Ny stt 1miMcnten qeury inst hur SergrSiR (No safe drinking alcohol,it is harmful in any way) Print back",
+      "score": 0.2015,
+      "entity_similarity": 0.0,
+      "text_similarity": 0.0076,
+      "common_entities": [],
+      "medical_entity_count": 37,
+      "total_entity_count": 96
+    }
+  ],
+  "blood pressure high": [
+    {
+      "image_name": "31.jpg",
+      "document_text": "Dr.Alfred Sauls 151212 S.High Rd.,Chicago,IL 23875 954-555-1300 Name:Alan Johnson 92 Ibis Lane rythromycinethylsuccinate Rx: 400p Disp: 100mL Sig: tsp.g.i.d,untilall medication is taken. Dr.Alfred Sauls Dispense as written May substitute",
+      "score": 0.4,
+      "entity_similarity": 0.5,
+      "text_similarity": 0.0,
+      "common_entities": [
+        "high"
+      ],
+      "medical_entity_count": 5,
+      "total_entity_count": 21
+    },
+    {
+      "image_name": "31.jpg",
+      "document_text": "Dr.Alfred Sauls 151212 S.High Rd.,Chicago,IL 23875 954-555-1300 Name:Alan Johnson 92 Ibis Lane rythromycinethylsuccinate Rx: 400p Disp: 100mL Sig: tsp.g.i.d,untilall medication is taken. Dr.Alfred Sauls Dispense as written May substitute",
+      "score": 0.4,
+      "entity_similarity": 0.5,
+      "text_similarity": 0.0,
+      "common_entities": [
+        "high"
+      ],
+      "medical_entity_count": 5,
+      "total_entity_count": 21
+    },
+    {
+      "image_name": "66.jpg",
+      "document_text": "DR.BABA SAHEBAMBEDKAR HOSPITAL, ROHINI EMERGENCY REGISTRATION CARD MLC/MLCNO: Date/TimeJuly 18,20219:19:11 AM IST Emr Regn No.DBSAH.10603 Age NameLAXMI 52 SexFemale Brought By  Fathers/Husbands Name Y/OM/OD Category:General/BPL/EwS/DGEHS/Sr Citizen/Others Address: PITAMPURA Department: EMERGENCY/CASUALTY Contact No: Date Investigations Findings 12080 Pulse..O./min B.P Time of Examination: MM OF hg Investigations Tempreture: ComplainsHisory /o-fcnjm cbdom Hematology Hb,TLC,DLC,ESR PLATLETS NO#0TDMHTV BT,CT,PT HbsAg Urine-Exam. NCO- ALB,SUGAR MICRO CIThinumy CV8 Biochemistry H/O DRUG Allergy Examination SGOT (ALT) CNIS ehonfcels  SGPT(AST ALK PHOS 8A hmwkmr?mb SR.BILIRUBIN BL,UREA ehebdochoelrnrouny BL.SUGARFast/P.P/Rand blood Group Provisional Diagnosis: w'n amedrcrdlatcis X-Ray 'ECG Treatment/Instruction: cy ertrahpcehn cud jntrei USG nenanicbilid Munmpcunorame.pen'porte, pyeelcoelcir porrcnoclidoeney ympnnasi-metutahe. Signature &Desgination of the Doctor Im DclbAnee 9smy/N stt mtumbdamyt G35A hur sergr SR No safe drinking alcohol,it is harmful in any way) Print  back Chn JAceu",
+      "score": 0.2016,
+      "entity_similarity": 0.0,
+      "text_similarity": 0.0082,
+      "common_entities": [],
+      "medical_entity_count": 47,
+      "total_entity_count": 113
+    }
+  ],
+  "chest pain heart": [
+    {
+      "image_name": "23.jpg",
+      "document_text": "Gasbil's x Iwuk Pain Abolomen I'sd on ford itahce 36 Headache X 3 da BX T.Parncelamol 500m TDS5",
+      "score": 0.3618,
+      "entity_similarity": 0.25,
+      "text_similarity": 0.0588,
+      "common_entities": [
+        "pain"
+      ],
+      "medical_entity_count": 12,
+      "total_entity_count": 18
+    },
+    {
+      "image_name": "23.jpg",
+      "document_text": "Gasbil's x Iwuk Pain Abolomen I'sd on ford itahce 36 Headache X 3 da BX T.Parncelamol 500m TDS5",
+      "score": 0.3618,
+      "entity_similarity": 0.25,
+      "text_similarity": 0.0588,
+      "common_entities": [
+        "pain"
+      ],
+      "medical_entity_count": 12,
+      "total_entity_count": 18
+    },
+    {
+      "image_name": "91.jpg",
+      "document_text": "Tonsils fqi Salivari Glands Cranial Nerves Neok 20 Thyroid Lympth Nodes RE Thorax Breasts Heart 4494 Lungs Abdomen Liver belon.H seuaton b Spleen Kidney ailfg4i Gonitalia yrrerrify Prostate MRI Dogohmoorsome Inguinal rings HT4 Rectum siTuit -Reuis Repol Pelvis erarg Extremities aifyyi Joints Cest Arteries   Leg veins MuC Spine afaad Reflexes QM Impression 6.03.2020 Signature   Physical Examination",
+      "score": 0.3536,
+      "entity_similarity": 0.25,
+      "text_similarity": 0.0179,
+      "common_entities": [
+        "heart"
+      ],
+      "medical_entity_count": 32,
+      "total_entity_count": 58
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+doc_id,original_text,total_entities,CONDITION,MEDICATION,PROCEDURE,SYMPTOM,MEASUREMENT,PERSON,ORGANIZATION,OTHER
+1,piraten prmonia.tuh need ieil y,3,1,0,0,0,0,0,0,2
+2,Dr. Naveen Polavarapu,2,0,0,0,0,0,2,0,0
+3,TAKE THIS TO CAMERON'S DRUG STORE,3,0,3,0,0,0,0,0,0
+4,Medicines Prescribed:,1,0,1,0,0,0,0,0,0
+5,Sir Ganga Ram Hospital,2,0,0,0,0,0,0,2,0
+6,"Sir Ganga Ram Hospital MargRajinder Nagar,",3,0,0,0,0,0,0,3,0
+7,Medical Superintendent (Offg.,2,0,0,0,0,0,0,2,0
+8,Pain & Per Operative Medicine,5,2,2,0,1,0,0,0,0
+9,PERIQPERATIVE MEDICINE &PAIN,6,2,2,0,2,0,0,0,0
+10,Sir Ganga Ram Hospital MargRajinder Nagar,3,0,0,0,0,0,0,3,0
+11,Medical Superintendent (Offg.),1,0,0,0,0,0,0,1,0
+12,TABCETRIZINE IOMg OnCe a lay,5,1,4,0,0,0,0,0,0
+13,PERIOPERATIVE MEDICINE &PAIN,6,3,2,0,1,0,0,0,0
+14,SIR GANGARAM HOSPITAL,1,0,0,0,0,0,0,1,0
+15,# .TAB CETR!ZNE 10mg 0nce alay,6,1,4,0,0,1,0,0,0
+16,PERIOPERATIVE MEDICINE&PAIN,6,3,2,0,1,0,0,0,0
+17,SIR GANGARAM.HOSPITAL,1,0,0,0,0,0,0,1,0
+18,]ZYXWVUVNMLKJHGFEDCD?=<;:96543210 /('&%$ 9j}~1{I wvx_sr)o?onqpUQkhJceH`]GqXWVjiPRPN7fKF DuDCXA@l>o'7Q5{M  -/+).l&)%#$%e}6{~1zw^vutsZ.=*lX'(7k#NOeL4`dH...,24,2,1,1,0,0,0,0,20
+19,eStart date Frequency,1,0,0,0,0,0,0,0,1
+20,Medicines Reconciliation (circle,3,0,1,0,0,0,0,0,2
+21,qute Start date Frequancy,1,0,0,0,0,0,0,0,1
+22,Dr.Sanjeev Kumar Sharma,0,0,0,0,0,0,0,0,0
+23,Dr.Bharat Kumar Sharma,0,0,0,0,0,0,0,0,0
+24,flybrate.comg7007359086,4,0,4,0,0,0,0,0,0
+25,Dr. Sanjeev Kumar Sharma.,0,0,0,0,0,0,0,0,0
+26,Dr. Bharat Kumar Sharma,0,0,0,0,0,0,0,0,0
+27,RT a fay lybrate.com 4t log ant r ato7007359086 u aia at!,10,1,2,0,0,0,0,0,7
+28,Name:HarryHiypertensiveM,2,0,0,0,0,0,1,0,1
+29,Address: qqq goid nine Rd,2,0,0,0,0,0,2,0,0
+30,for blood prese control,1,0,0,0,0,0,0,0,1
+31,Name:HarryHypertensiveM,2,0,0,0,0,0,1,0,1
+32,Address: qqq goldnine Rd,3,0,0,0,0,0,3,0,0
+33,Address: qqg jold Wins Rd,1,0,0,0,0,0,1,0,0
+34,Take one by mouth drily in the morning,6,1,5,0,0,0,0,0,0
+35,t Manipal Health Systems Pvt.Ltd.www.manipalhospital.com,0,0,0,0,0,0,0,0,0
+36,t Manipal Health Systems Pvt. Ltd.,1,0,0,0,0,0,1,0,0
+37,meningitHe is w wageut,1,0,0,0,0,0,0,0,1
+38,Kamineni Hospitals.L.B.Naga.Hyd-68,1,0,0,0,0,0,0,1,0
+39,fatent named Ma Uday Luno,2,1,0,0,0,0,0,0,1
+40,E-mol:inlo@plrcivi.com/prashanthhospital2005@gnall.com Web:www.pirclvt.com,3,2,1,0,0,0,0,0,0
+41,NETAJI SUBHAS CHANDRA BOSE,2,1,0,0,0,0,1,0,0
+42,A Unit of Himadri Memorial Cancer Welfare Trust),1,1,0,0,0,0,0,0,0
+43,Clinical Examination :,1,0,0,0,0,0,0,1,0
+44,Medicine Prescribed :Pbu!-,2,0,2,0,0,0,0,0,0
+45,Follow up Date-T.DQxa4)-BD D2-y,0,0,0,0,0,0,0,0,0
+46,AUnit of Himadri MemorialCancer Welfare Trust,1,0,0,0,0,0,1,0,0
+47,Medicine Prescribed :,1,0,1,0,0,0,0,0,0
+48,(A Uoit of Hirnadri Memona) Cancer Welfarc Trust),1,1,0,0,0,0,0,0,0
+49,BP / Pulse / Oxygen :,3,0,0,0,0,3,0,0,0
+50,Medicine Preseribed :,1,0,1,0,0,0,0,0,0
+51,CLINIC1430QasimjanStreetBallimaranDelhi-110006 Tel:23928493,7,0,0,0,0,0,0,7,0
+52,e-mail: azizclinic@hotmail.com,1,0,0,0,0,0,0,1,0
+53,VACCINATION  NEBULISER LAB COLLECTION CENTER  EAR & NOSE PIERCING,7,2,1,3,0,0,0,1,0
+54,e-mail azizclinic@hotmail.com,5,0,0,0,0,0,0,5,0
+55,"DR.BABA SAHEBAMBEDKAR HOSPITAL, ROHINI",2,0,0,0,0,0,1,1,0
+56,"Date/Time : July 18,2021 9:19:11 AM IST",3,0,0,0,0,0,0,0,3
+57,Fathers/Husbands Name:,3,0,0,0,0,0,2,0,1
+58,Category:General/BPL/EWS/DGEHS/Sr Citizen/Others,4,0,0,0,0,1,0,0,3
+59,Signature & Desgination of the Doctor,3,0,0,2,0,0,1,0,0
+60,"(No safe drinking alcohol,it is harmful in any way)",0,0,0,0,0,0,0,0,0
+61,"Date/Time:July 18,20219:19:11 AM IST",3,0,0,0,0,0,0,0,3
+62,"No safe drinking alcohol,it is harmful in any way)",0,0,0,0,0,0,0,0,0
+63,"Dr. baba sahebamgedkar hospital, rohini",3,0,2,0,0,0,0,1,0
+64,Category : General/ BPL/ EwS/ DGEHS/ Sr Citizen/Others,4,0,0,0,0,1,0,0,3
+65,"(No safe drinking atcokol, It fs har? ?!.",0,0,0,0,0,0,0,0,0
+66,Medicines Reconciliation (circle),1,0,1,0,0,0,0,0,0
+67,Medicines Reconcillation (circle),1,0,1,0,0,0,0,0,0
+68,]ZYXWVUVNMLKJHGFEDCD?=<;:96543210 /('&%$ 9j}~1{I wvx_sr)o?onqpUQkhJceH`]GqXWVjiPRPN7fKF DuDCXA@l>o,17,2,1,0,0,0,0,0,14
+69,"000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&30003P",15,0,2,0,0,0,0,0,13
+70,"m,Fc""0<Yv2Ol+Eb!;XudCBA@?>=<;:9876543210NMLKJIHGFEDCBA@?>=<;:9876543210NMLKJIHGFEC$1`>}[9xV4sQnL-:iG(5dB#0_=|Z8wU3rP >mK,9hF5dB#0_=|Z8wU3rP >mK,9hF'4c...",15,3,2,0,1,0,0,0,9
+71,000Q0nMLKJiHGFEdCBA@_>=<;Z98,6,0,1,0,0,0,0,0,5
+72,"000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&30003Pm,Fc""0<Yv2Ol+Eb!;XudCBA@?>=<;:98...",14,0,2,0,0,0,0,0,12
+73,Super Speciality Hospital,3,0,0,0,0,0,0,3,0
+74,Dr.Amol Anandrao Patil;ENT,1,1,0,0,0,0,0,0,0
+75,"Dr.Balabhai Nanavati Hospital,S.V. Road, Vile Parle W)",2,0,0,0,0,0,1,1,0
+76,Managed by Radiant Life Care,1,0,0,0,0,0,0,0,1
+77,Dr.Amol Anandrao PatilENT,1,0,0,0,0,0,1,0,0
+78,"Dr.Balabhai Nanavati Hospital,S.V.Road, Vile Parle W)",2,0,0,0,0,0,1,1,0
+79,Dr.Basbha Nanaati HoptaS.VBodVe Par W,2,1,0,0,0,0,1,0,0
+80,"FOR Full name,address,& phone numberlf under 12.give age)",3,0,0,0,0,0,3,0,0
+81,"FOR Ful name.address,& phone number)lf under 12.give age)",2,0,0,0,0,0,2,0,0
+82,"FOR(Fu# name, addross, & phone nwmber} (lf under 12, glve age)",2,0,0,0,0,0,2,0,0
+83,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcB,10,0,2,0,0,0,0,0,8
+84,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFED,8,0,1,0,0,0,0,0,7
+85,000000Q0nMLKJiHGFEdCBA@_>=<;Z,6,0,1,0,0,0,0,0,5
+86,000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8,7,0,1,0,0,0,0,0,6
+87,0Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP,7,0,2,0,0,0,0,0,5
+88,"9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&300",14,0,1,1,0,0,0,0,12
+89,000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDc,10,0,2,0,0,0,0,0,8
+90,0Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|,4,0,2,0,0,0,0,0,2
+91,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmL,7,0,1,0,0,0,0,0,6
+92,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PN,7,0,1,0,0,0,0,0,6
+93,000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y876,8,0,1,0,0,0,0,0,7
+94,"000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&30",17,0,2,1,0,0,0,0,14
+95,"003Pm,Fc""0<Yv2Ol+Eb!;XudCBA@?>=<;:9876543210NMLKJIHGFEDCBA@?>=<;:9876543210NMLKJIHGFEC$1`>}[9xV4sQnL-:iG(5dB#0_=|Z8wU3rP >mK,9hF5dB#0_=|Z8wU3rP >m",13,1,2,0,0,0,0,0,10
+96,& MEDICAL RESEARCH CENTRE,3,0,0,0,0,0,0,3,0
+97,"Veer Savarkar Marg,Mahim.Mumbai-400 016.www.hindujahospital.com",1,0,0,0,0,0,0,1,0
+98,&MEDICAL RESEARCH CENTRE,3,0,0,0,0,0,0,3,0
+99,"Veer Savarkar Marg,Mahim.Mumbai-400016.www.hindujahospital.com",1,0,0,0,0,0,0,1,0
+100,P. D. HINDUJA HOSPITAL,1,0,0,0,0,0,0,1,0
+101,& meDiCAL rESeARCh CenTRE,3,0,0,0,0,0,0,3,0
+102,"Veer Savarkar Marg, Mahim, Mumbai - 400 016. - www.hindujahospital.com",1,0,0,0,0,0,0,1,0
+103,orvices inctude: iaboratory sample collection. nursing care. pnysiotherapy & doctor s,4,0,0,3,0,0,1,0,0
+104,Consultant Physican Heart&Diabefes Speciist,5,0,0,0,0,0,0,0,5
+105,"Consulfant Physician, Heart & Diabefes Specidist",3,0,0,0,0,0,0,0,3
+106,For any Emergency98@11891183|Emaildrravindra13@gmail.com,4,0,0,0,0,0,4,0,0
+107,TAKETHIS TO CAMERON'S DRUG STORE,3,0,3,0,0,0,0,0,0
+108,TAKE THIS TO CAMERONS DRUG STORE,3,0,3,0,0,0,0,0,0
+109,(A Unit of Himadri Memorial Cancer Welfare Trust),1,1,0,0,0,0,0,0,0
+110,Clinical Examination:,1,0,0,0,0,0,0,1,0
+111,A Unit of Himadri Memoria Cancer Welfare Trust,1,1,0,0,0,0,0,0,0
+112,Clinical Examination;,1,0,0,0,0,0,0,1,0
+113,(A 1n1 of I[imadri MerxiaJ Cecer Welfrr Trout),1,0,0,0,0,0,1,0,0
+114,Medicine Prexcribed :,1,0,1,0,0,0,0,0,0
+115,Yew I ollow up Date :,2,0,0,0,0,0,0,0,2
+116,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA...",17,3,0,0,0,0,14,0,0
+117,Dr.HARI KISHAN BOORUGU,0,0,0,0,0,0,0,0,0
+118,MD.DNB (nt.Medicine CMC Vellore,6,1,2,0,0,0,0,0,3
+119,Email:drharikishan@gmail.com,1,0,0,0,0,0,1,0,0
+120,yashodamal.com/www.yashodahospitals.com,2,0,0,0,0,0,0,2,0
+121,MD.DNB (nt. Medicine CMC Vellore),1,0,1,0,0,0,0,0,0
+122,yashodamal.comwww.yashodahospitals.com,4,0,0,0,0,0,0,4,0
+123,Dr.HARIKISHAN BOORUGU,1,0,0,0,0,0,1,0,0
+124,Medical prescription by,2,0,1,0,0,0,0,1,0
+125,Klippa Medical Center,2,0,0,0,0,0,0,2,0
+126,Or. Bill Andrew Balmer,2,1,0,0,0,0,1,0,0
+127,"0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwF",9,3,0,0,0,0,0,0,6
+128,"&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98g",6,1,0,0,0,1,0,0,4
+129,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@",6,2,0,0,0,0,0,0,4
+130,"ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /",9,3,1,0,0,0,0,0,5
+131,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA",11,4,0,0,0,0,0,0,7
+132,"/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,...",17,1,0,0,0,0,0,0,16
+133,4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TS,5,0,0,0,0,0,0,0,5
+134,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA...",10,2,0,0,0,0,0,0,8
+135,ea2or 3 doses 1 month,3,0,3,0,0,0,0,0,0
+136,ea2 or 3 doses 1 month,3,1,2,0,0,0,0,0,0
+137,info@aighospitals.com|www.aighospitals.c,2,2,0,0,0,0,0,0,0
+138,enjrAlmbisome Jomg-120,6,1,5,0,0,0,0,0,0
+139,info@aighospitals.com |www.aighospitals.c,2,2,0,0,0,0,0,0,0
+140,AM7 AhmbiSOme 30mg-120,4,0,3,0,0,1,0,0,0
+141,"o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCex",8,2,0,0,0,0,0,0,6
+142,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/pon",7,3,0,0,0,0,0,0,4
+143,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?",8,2,1,0,0,0,0,0,5
+144,"fyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt...",14,0,0,0,0,0,14,0,0
+145,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA...",11,2,0,0,0,0,0,0,9
+146,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA...",16,2,0,0,0,0,14,0,0
+147,Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8,4,1,0,0,0,0,0,0,3
+148,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uD",7,3,0,0,0,0,0,0,4
+149,"3hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKd...",16,1,1,0,0,0,14,0,0
+150,"ZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp",5,0,0,0,0,0,0,0,5
+151,"CutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |n",7,1,0,0,0,0,0,0,6
+152,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA...",17,3,0,0,0,0,14,0,0
+153,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCex",10,3,0,0,0,0,0,0,7
+154,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwF",10,4,0,0,0,0,0,0,6
+155,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA...",10,2,0,0,0,0,0,0,8
+156,"wFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd?",7,1,0,0,0,0,0,0,6
+157,MANILA DOCTORS HOSPITAL,2,0,0,0,0,0,1,1,0
+158,rojosonmadclinic@gmail.comrjoson2001@yahoo.com,7,1,0,0,0,0,6,0,0
+159,https://sites.googie.com/site/rojosonmedicalclinic,6,2,1,1,0,0,0,2,0
+160,Tonds mlla tins Connttee,4,0,1,0,0,0,0,0,3
+161,Tonds mla tins Coninttee,2,0,1,0,0,0,0,0,1
+162,Dr.Mahesh Kumar Revoori,1,1,0,0,0,0,0,0,0
+163,Krishna institute of Medical Sciences Limited,4,0,0,0,0,0,0,4,0
+164,Secunderabad | Kondapur | Nellore 1 Rojohmundry  Srikakul,6,1,0,0,0,0,5,0,0
+165,Dr.Mahesh Kumar Revoorl,1,1,0,0,0,0,0,0,0
+166,Krishna Institute of Medical Sciences Limited,4,0,0,0,0,0,0,4,0
+167,Dr.Mahosh Kumar Ravoor,2,2,0,0,0,0,0,0,0
+168,- ndose - lt mitdh much'.,1,0,0,1,0,0,0,0,0
+169,Krsnna Institute of Medical Stlences Limited,2,0,0,0,0,0,0,2,0
+170,Fortis Fit.Lt.Rajan Dhall Hospital,1,0,0,0,0,0,0,1,0
+171,Joint Reconstruction & Replacement/Spine /Arthroscopy/Sports Medicine/Trauma,11,4,1,6,0,0,0,0,0
+172,Website:www.fortishealthcare.com,0,0,0,0,0,0,0,0,0
+173,dhananjay.gupta@fortishealthcare.com,2,0,0,0,0,0,0,2,0
+174,FortiS SPECIALITY Hospital,2,0,0,0,0,0,0,2,0
+175,Fortis Fit.Lt. Rajan Dhall Hospital,1,0,0,0,0,0,0,1,0
+176,"ector BPocket 1, Aruna Asaf All Marg",5,1,0,3,0,1,0,0,0
+177,Fortis SPECIALITY Hospital,2,0,0,0,0,0,0,2,0
+178,Fortis Ft. Lt. Rajan Dha Hospital,1,0,0,0,0,0,0,1,0
+179,-macontcts@forshealthcare.com,3,0,0,3,0,0,0,0,0
+180,Joint Reconstruction & Replacement/ Splne/Arthroscopy /Sports Medicine/Trauma,12,4,2,6,0,0,0,0,0
+181,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA...",10,3,0,0,0,0,0,0,7
+182,"FZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? lj",7,1,0,0,0,0,0,0,6
+183,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexw",7,3,0,0,0,0,0,0,4
+184,"uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw",8,1,0,0,0,1,0,0,6
+185,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98",7,3,0,0,0,0,0,0,4
+186,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA",6,2,0,0,0,0,0,0,4
+187,drops.oll or any other iquid in the ear withou he doctors a,4,2,0,0,0,0,2,0,0
+188,dropsoll or any other iquid in the ear wthouhe doctors,7,4,0,1,0,0,2,0,0
+189,drops.oh ar any other kguid n ba,3,1,0,0,0,0,2,0,0
+190,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA...",11,2,0,0,0,0,0,0,9
+191,"e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&...",16,1,2,0,0,0,13,0,0
+192,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA...",9,2,0,0,0,0,0,0,7
+193,"{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQT=x...",11,1,0,0,0,0,10,0,0
+194,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~",5,1,0,0,0,0,0,0,4
+195,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)",4,1,0,0,0,0,0,0,3
+196,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+",7,2,0,0,0,0,0,0,5
+197,"$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutC",7,2,0,0,0,0,0,0,5
+198,HealthCare Global Enterprises Ltd.,1,0,0,0,0,0,0,1,0
+199,Signature:of the Doctor,1,0,0,0,0,0,1,0,0
+200,Need above medicine please help me ifyou,2,0,2,0,0,0,0,0,0
+201,Signature:of the Doctorc,1,0,0,0,0,0,1,0,0
+202,Need above medicine please help me if you,2,0,2,0,0,0,0,0,0
+203,CHUSCentre hospitalier universitaire de Sherbrooke,4,0,0,0,0,0,0,4,0
+204,CHUS Centre hospitalier universitaire de Sherbrooke,2,0,0,0,0,0,0,2,0
+205,CHUJS Centre hospitalier universitaire de Sherbrooke,2,0,0,0,0,0,0,2,0
+206,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}L",5,1,0,0,0,0,0,0,4
+207,"'&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:9",4,1,0,0,0,0,0,0,3
+208,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98",6,1,0,0,0,0,0,0,5
+209,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/",5,2,0,0,0,0,0,0,3
+210,"Date/TimeJuly 18,20219:19:11 AM IST",4,0,0,0,0,0,0,0,4
+211,Category :General/ BPL/EWS/DGEHS/Sr Citizen/Others,4,0,0,0,0,1,0,0,3
+212,No safe drinking alcohol it is harmful in any way),2,0,0,0,0,0,2,0,0
+213,Wi'm modrcerdioA'cir!,1,0,0,0,0,0,1,0,0
+214,"No safe drinking alcohot, it ie h.",2,1,0,0,0,0,1,0,0
+215,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA...",14,3,1,0,0,0,10,0,0
+216,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA...",14,2,0,0,0,0,12,0,0
+217,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA...",13,2,0,0,0,0,0,0,11
+218,Next follow up date :,0,0,0,0,0,0,0,0,0
+219,Dr.JayapraRash Hebbar,1,0,0,0,0,0,1,0,0
+220,"Bandra,Mumbai-400050.",0,0,0,0,0,0,0,0,0
+221,Dr. Jayaprakash Hebbar,0,0,0,0,0,0,0,0,0
+222,PETUALSUCCOUR HOSPITAL,2,0,0,0,0,0,0,2,0
+223,.PETUAL SUCCOUR HOSPITAL,2,0,0,0,0,0,0,2,0
+224,(CHILDREN SPECIALIST&NEONATALOGIST),1,0,0,0,0,0,1,0,0
+225,(CHILDREN SPECIALIST &NEONATALOGIST),1,0,0,0,0,0,1,0,0
+226,(CHILDREN SPECIALIST & NEONATALOGIST),1,0,0,0,0,0,1,0,0
+227,Clinical Diagnosis & Management Plan,2,0,0,0,0,0,0,2,0
+228,Clinical Diagnosls & Management Plan,2,0,0,0,0,0,1,1,0
+229,Dr.Khawar Siddique Bhatti,0,0,0,0,0,0,0,0,0
+230,Dr. Raja Yasser Shahbaz,0,0,0,0,0,0,0,0,0
+231,"MBBS, MD (USA), FCPS (Medicine)",2,0,1,0,0,0,0,0,1
+232,Consultant Physician (Head of Medicine),2,0,1,0,0,0,0,0,1
+233,Gastroenterologist Associate Professor of Medicine,5,0,1,0,0,0,4,0,0
+234,HAMEED LATIF HOSPITAL,1,0,0,0,0,0,0,1,0
+235,"MBBS,MD (USA),FCPS (Medicine)",2,0,1,0,0,0,0,0,1
+236,Dr. Khawar Siddique Bhatti,0,0,0,0,0,0,0,0,0
+237,"mBBS, mD (usa), FCps (medicine)",2,0,1,0,0,0,0,0,1
+238,Gastroenteroiogist Associate Professor of Medicine,4,0,1,0,0,0,3,0,0
+239,A Unit of Indraprastha Cancer Society,2,1,0,0,0,0,1,0,0
+240,Patients Name.rs.eenai,1,0,0,0,0,0,1,0,0
+241,A nit of ndraprastha nceSenet,1,0,0,0,0,0,1,0,0
+242,Patient's Name. ..!r...,2,0,0,0,0,0,2,0,0
+243,BL Medical oenal dasease,4,0,1,0,0,0,0,3,0
+244,Please correlate clinically,2,1,0,0,0,0,0,1,0
+245,BL Medical oenal daseaye,4,0,1,0,0,0,0,3,0
+246,Paase correlate clinicaly,1,0,0,0,0,0,0,1,0
+247,MEDICAL CENTER HOSPITAL,3,0,0,0,0,0,0,3,0
+248,Azithromycin 200 mg/5mL,4,0,2,0,0,2,0,0,0
+249,"Dispense 5 mg/mL solution, 30 mL",4,0,2,0,0,2,0,0,0
+250,Azithromycin 200 mg/5mL.,4,0,2,0,0,2,0,0,0
+251,"Dispense 5 mg/mL so/ution, 30 mL",5,1,2,0,0,2,0,0,0
+252,Azithromycin 200 mg/smL.,3,0,2,0,0,1,0,0,0
+253,"Dispense s mg/mL so/ution, 30 mL",4,1,2,0,0,1,0,0,0
+254,PrescriptionGeneratedOn10/01/202015:14 OPDSUNSHINE,7,1,1,0,0,1,0,0,4
+255,PrescriptonGeneratedOn10/01/202015:14OPDSUNSHINE,9,1,1,1,0,0,0,0,6
+256,1000 University Drive,2,0,0,0,0,0,2,0,0
+257,Ferrous Sulfate 4 mL PO TID,6,3,1,0,0,1,0,0,1
+258,1000 University Drive.,2,0,0,0,0,0,2,0,0
+259,Ferrous Suifate y mL PO TID,5,3,1,0,0,0,0,0,1
+260,RIVERSIDE MEDICAL CENTRE,2,0,0,0,0,0,0,2,0
+261,ADDRESS162 Example SN,2,0,0,0,0,0,2,0,0
+262,Dorzolamidum 10 mg-1+aL BD,6,1,4,0,0,1,0,0,0
+263,Oxprelol 50mg-1+a5 QD,5,0,4,0,0,1,0,0,0
+264,ADDRESS 16Z ExampleStN7,2,0,0,0,0,0,2,0,0
+265,Dorzolamidun 1O mg-+aL BID,7,1,6,0,0,0,0,0,0
+266,ADDRESS 162 ExaMple SY,3,0,0,1,0,0,2,0,0
+267,Dorzolamidvm 1O mg - 1 +a5 BID,6,0,6,0,0,0,0,0,0
+268,Oxprelo! 50mg -1 +a5 QD,7,2,4,0,0,1,0,0,0
+269,Hosp.No.RHOD88OAge3sex,3,1,0,1,1,0,0,0,0
+270,Manipal Hospital HAL Airport Road,5,0,0,0,0,0,0,5,0
+271,Manipal Health Enterprises Pvt Ltd,1,0,0,0,0,0,0,0,1
+272,Aupiraten preumenia).t futhu need iespirl y,3,1,0,0,0,0,0,0,2
+273,Pain &Peri Operative Medicine,5,1,2,0,2,0,0,0,0
+274,KTABCETRIZINE IOMg OnC a lay,3,0,3,0,0,0,0,0,0
+275,"Sir Ganga Ram Hospital Marg Rajinder Nagar,",2,0,0,0,0,0,0,2,0

@@ -1,0 +1,57 @@
+doc_id,text_preview,total_entities,medical_entities,CONDITION,MEDICATION,PROCEDURE,SYMPTOM,MEASUREMENT,PERSON,ORGANIZATION,OTHER
+1,Sir Ganga Ram Hospital,1,0,0,0,0,0,0,0,1,0
+2,"Sir Ganga Ram Hospital MargRajinder Nagar,",1,0,0,0,0,0,0,0,1,0
+3,Medical Superintendent (Offg.,1,0,0,0,0,0,0,0,1,0
+4,Pain & Per Operative Medicine,2,2,1,0,0,1,0,0,0,0
+5,PERIQPERATIVE MEDICINE &PAIN,4,3,2,0,0,1,0,0,0,1
+6,Sir Ganga Ram Hospital MargRajinder Nagar,2,0,0,0,0,0,0,0,1,1
+7,Medical Superintendent (Offg.),1,0,0,0,0,0,0,0,1,0
+8,PERIOPERATIVE MEDICINE &PAIN,3,3,2,0,0,1,0,0,0,0
+9,SIR GANGARAM HOSPITAL,1,0,0,0,0,0,0,0,1,0
+10,PERIOPERATIVE MEDICINE&PAIN,3,3,2,0,0,1,0,0,0,0
+11,SIR GANGARAM.HOSPITAL,1,0,0,0,0,0,0,0,1,0
+12,Kamineni Hospitals.L.B.Naga.Hyd-68,0,0,0,0,0,0,0,0,0,0
+13,Signature & Desgination of the Doctor,1,0,0,0,0,0,0,1,0,0
+14,Super Speciality Hospital,2,0,0,0,0,0,0,0,1,1
+15,& MEDICAL RESEARCH CENTRE,1,0,0,0,0,0,0,0,1,0
+16,"Veer Savarkar Marg,Mahim.Mumbai-400 016.www.hindujahospital.com",0,0,0,0,0,0,0,0,0,0
+17,&MEDICAL RESEARCH CENTRE,1,0,0,0,0,0,0,0,1,0
+18,"Veer Savarkar Marg,Mahim.Mumbai-400016.www.hindujahospital.com",0,0,0,0,0,0,0,0,0,0
+19,& meDiCAL rESeARCh CenTRE,1,0,0,0,0,0,0,0,1,0
+20,"Veer Savarkar Marg, Mahim, Mumbai - 400 016. - www.hindujahospital.com",0,0,0,0,0,0,0,0,0,0
+21,orvices inctude: iaboratory sample collection. nursing care. pnysiotherapy & doctor s,2,0,0,0,0,0,0,1,0,1
+22,yashodamal.com/www.yashodahospitals.com,1,0,0,0,0,0,0,0,0,1
+23,yashodamal.comwww.yashodahospitals.com,1,0,0,0,0,0,0,0,0,1
+24,Medical prescription by,2,1,0,1,0,0,0,0,1,0
+25,Klippa Medical Center,1,0,0,0,0,0,0,0,1,0
+26,info@aighospitals.com|www.aighospitals.c,0,0,0,0,0,0,0,0,0,0
+27,info@aighospitals.com |www.aighospitals.c,0,0,0,0,0,0,0,0,0,0
+28,MANILA DOCTORS HOSPITAL,2,0,0,0,0,0,0,1,1,0
+29,https://sites.googie.com/site/rojosonmedicalclinic,0,0,0,0,0,0,0,0,0,0
+30,Krishna institute of Medical Sciences Limited,1,0,0,0,0,0,0,0,1,0
+31,Krishna Institute of Medical Sciences Limited,1,0,0,0,0,0,0,0,1,0
+32,Krsnna Institute of Medical Stlences Limited,1,0,0,0,0,0,0,0,1,0
+33,Fortis Fit.Lt.Rajan Dhall Hospital,1,0,0,0,0,0,0,0,1,0
+34,Joint Reconstruction & Replacement/Spine /Arthroscopy/Sports Medicine/Trauma,5,1,1,0,0,0,0,0,0,4
+35,FortiS SPECIALITY Hospital,2,0,0,0,0,0,0,0,2,0
+36,Fortis Fit.Lt. Rajan Dhall Hospital,1,0,0,0,0,0,0,0,1,0
+37,Fortis SPECIALITY Hospital,2,0,0,0,0,0,0,0,2,0
+38,Fortis Ft. Lt. Rajan Dha Hospital,1,0,0,0,0,0,0,0,1,0
+39,Joint Reconstruction & Replacement/ Splne/Arthroscopy /Sports Medicine/Trauma,4,1,1,0,0,0,0,0,0,3
+40,drops.oll or any other iquid in the ear withou he doctors a,2,1,1,0,0,0,0,1,0,0
+41,dropsoll or any other iquid in the ear wthouhe doctors,2,1,1,0,0,0,0,1,0,0
+42,Signature:of the Doctor,1,0,0,0,0,0,0,1,0,0
+43,Signature:of the Doctorc,0,0,0,0,0,0,0,0,0,0
+44,CHUSCentre hospitalier universitaire de Sherbrooke,0,0,0,0,0,0,0,0,0,0
+45,CHUS Centre hospitalier universitaire de Sherbrooke,1,0,0,0,0,0,0,0,0,1
+46,CHUJS Centre hospitalier universitaire de Sherbrooke,0,0,0,0,0,0,0,0,0,0
+47,PETUALSUCCOUR HOSPITAL,2,0,0,0,0,0,0,0,2,0
+48,.PETUAL SUCCOUR HOSPITAL,2,0,0,0,0,0,0,0,2,0
+49,HAMEED LATIF HOSPITAL,1,0,0,0,0,0,0,0,1,0
+50,Patients Name.rs.eenai,1,0,0,0,0,0,0,1,0,0
+51,Patient's Name. ..!r...,2,0,0,0,0,0,0,2,0,0
+52,MEDICAL CENTER HOSPITAL,3,0,0,0,0,0,0,0,3,0
+53,RIVERSIDE MEDICAL CENTRE,1,0,0,0,0,0,0,0,1,0
+54,Manipal Hospital HAL Airport Road,1,0,0,0,0,0,0,0,1,0
+55,Pain &Peri Operative Medicine,4,2,1,0,0,1,0,0,0,2
+56,"Sir Ganga Ram Hospital Marg Rajinder Nagar,",1,0,0,0,0,0,0,0,1,0

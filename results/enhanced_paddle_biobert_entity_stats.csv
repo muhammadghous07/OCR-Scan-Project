@@ -1,0 +1,10 @@
+entity_type,count
+Disease,118
+Drug,524
+Procedure,3008
+Symptom,182
+Anatomy,0
+Person,526
+Organization,156
+Measurement,66
+Other,4224

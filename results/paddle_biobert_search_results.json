@@ -1,0 +1,30 @@
+{
+  "diabetes medication": [],
+  "heart disease blood pressure": [],
+  "fever cough pneumonia": [],
+  "cholesterol test report": [],
+  "patient doctor consultation": [
+    {
+      "image_name": "53.jpg",
+      "document_text": "Fortis OPD CONSULTATION Fortis Fit.Lt.Rajan Dhall Hospital Vasant Kunj.New Delhi-110 070 ector B,Pocket 1,Aruna Asaf Ali Marg FLT.LT.RAJAN DHALL Tel:91-11-4277-6222 HOSPITAL Fortis Institute of Advanced Orthopaedics Fax91-11-4277-6221 Joint Reconstruction & Replacement/Spine /Arthroscopy/Sports Medicine/Trauma Website:www.fortishealthcare.com E-mailcont CHIAAGCRWAL.UHID. Patient Name Age...S..W.sex. Consulting Docto Clinical Diagnosis Dr.Dhananjay Gupta H.4 MCHDNB.OrthoD.OrthoMNAMSAO FellowFIHSA Advice Director Orthopaedics,Spine Surgery & Joint Replacement DMC NO.4492 H4C7.2 XRoSSP 9810289777 dhananjay.gupta@fortishealthcare.com LBA- 2. -883 5k 30h Sfu3 58425 BLSRG 3.SscHgce 35 SPuFSON HHP-ABDCO -S For Appoirtment Call Quolshh MobileNo:+91 8800010740 Screening for nutritional Need OPD Time Signature of Doctor Fortis SPECIALITY Hospital C. UCHr",
+      "score": 0.7108,
+      "entity_similarity": 1.0,
+      "text_similarity": 0.0361,
+      "common_entities": [
+        "consultation"
+      ],
+      "entity_count": 16
+    },
+    {
+      "image_name": "53.jpg",
+      "document_text": "Fortis OPD CONSULTATION Fortis Fit.Lt.Rajan Dhall Hospital Vasant Kunj.New Delhi-110 070 ector B,Pocket 1,Aruna Asaf Ali Marg FLT.LT.RAJAN DHALL Tel:91-11-4277-6222 HOSPITAL Fortis Institute of Advanced Orthopaedics Fax91-11-4277-6221 Joint Reconstruction & Replacement/Spine /Arthroscopy/Sports Medicine/Trauma Website:www.fortishealthcare.com E-mailcont CHIAAGCRWAL.UHID. Patient Name Age...S..W.sex. Consulting Docto Clinical Diagnosis Dr.Dhananjay Gupta H.4 MCHDNB.OrthoD.OrthoMNAMSAO FellowFIHSA Advice Director Orthopaedics,Spine Surgery & Joint Replacement DMC NO.4492 H4C7.2 XRoSSP 9810289777 dhananjay.gupta@fortishealthcare.com LBA- 2. -883 5k 30h Sfu3 58425 BLSRG 3.SscHgce 35 SPuFSON HHP-ABDCO -S For Appoirtment Call Quolshh MobileNo:+91 8800010740 Screening for nutritional Need OPD Time Signature of Doctor Fortis SPECIALITY Hospital C. UCHr",
+      "score": 0.7108,
+      "entity_similarity": 1.0,
+      "text_similarity": 0.0361,
+      "common_entities": [
+        "consultation"
+      ],
+      "entity_count": 16
+    }
+  ]
+}

@@ -1,0 +1,1186 @@
+image,text,confidence,engine,technique
+10.jpg,Dr.Naveen Polavarapu,0.9801128506660461,CPU,original
+10.jpg,piraten prmonia.tuh need ieil y,0.6547665596008301,CPU,original
+10.jpg,Dr. Naveen Polavarapu,0.9583715796470642,CPU,clahe
+10.jpg,DR.NAVEEN POLAVARAPU,0.9101293683052063,CPU,clahe
+10.jpg,Dr. Naveen Polavarapu,0.9959149956703186,CPU,threshold
+100.jpg,DR.W.P.BAKER,0.9524000287055969,CPU,original
+100.jpg,TAKE THIS TO CAMERON'S DRUG STORE,0.9406222701072693,CPU,original
+100.jpg,DR.WP.BAKER,0.9480523467063904,CPU,clahe
+100.jpg,TAKE THIS TO CAMERON'S DRUG STORE,0.9313023686408997,CPU,clahe
+100.jpg,DR. W. P. BAKER,0.9265314340591431,CPU,threshold
+100.jpg,TAKE THIS TO CAMERON'S DRUG STORE,0.9888986349105835,CPU,threshold
+101.jpg,Medicines Prescribed:,0.9844363927841187,CPU,original
+101.jpg,Medicine,0.9918692111968994,CPU,original
+101.jpg,Doctor:,0.9863308668136597,CPU,original
+101.jpg,Medicines Prescribed:,0.9674053192138672,CPU,clahe
+101.jpg,Medicine,0.9971208572387695,CPU,clahe
+101.jpg,Doctor:,0.9879935383796692,CPU,clahe
+101.jpg,Medicine,0.9789488315582275,CPU,threshold
+101.jpg,Doctor :,0.9997201561927795,CPU,threshold
+103.jpg,PRESCRIPTION STORE,0.9628582000732422,CPU,original
+103.jpg,PRESCRIPTION STORE,0.9751161932945251,CPU,clahe
+104.jpg,OUTPATIENT,0.9444931745529175,CPU,original
+104.jpg,Name of Consultant,0.9474784135818481,CPU,original
+104.jpg,OLTPATIENT,0.8642742037773132,CPU,clahe
+104.jpg,Name of Consultant,0.9282057881355286,CPU,clahe
+104.jpg,Name cf Consultant,0.6993274092674255,CPU,threshold
+105.jpg,Sir Ganga Ram Hospital,0.9686886072158813,CPU,original
+105.jpg,Dr.Raj Kamal Agarwal,0.9618120193481445,CPU,original
+105.jpg,"Sir Ganga Ram Hospital MargRajinder Nagar,",0.9488057494163513,CPU,original
+105.jpg,Medical Superintendent (Offg.,0.9450238347053528,CPU,original
+105.jpg,Pain & Per Operative Medicine,0.9467206001281738,CPU,original
+105.jpg,ital7-BPusa Road,0.9491771459579468,CPU,original
+105.jpg,HYDRDXYCHLORDQUINE,0.8899580836296082,CPU,original
+105.jpg,DR.RAJ KAMALAGARWAL,0.9479607939720154,CPU,original
+105.jpg,PERIQPERATIVE MEDICINE &PAIN,0.9538804292678833,CPU,original
+105.jpg,SIR GANGARAMHOSPITAL,0.9692875742912292,CPU,original
+105.jpg,Sir Ganga Ram Hospital,0.9696530699729919,CPU,clahe
+105.jpg,Dr.Raj Kamal Agarwal,0.9489706158638,CPU,clahe
+105.jpg,Sir Ganga Ram Hospital MargRajinder Nagar,0.9563489556312561,CPU,clahe
+105.jpg,Medical Superintendent (Offg.),0.9589009881019592,CPU,clahe
+105.jpg,ital7-BPusa Road,0.9436287879943848,CPU,clahe
+105.jpg,HYDROXY CHLORDQUINE,0.876528799533844,CPU,clahe
+105.jpg,TABCETRIZINE IOMg OnCe a lay,0.7176872491836548,CPU,clahe
+105.jpg,DR.RAJ KAMAL AGARWAL,0.9290595054626465,CPU,clahe
+105.jpg,DMG N532,0.733225405216217,CPU,clahe
+105.jpg,PERIOPERATIVE MEDICINE &PAIN,0.9618257284164429,CPU,clahe
+105.jpg,SIR GANGARAM HOSPITAL,0.9517612457275391,CPU,clahe
+105.jpg,Sir Ganga Ram Hospital,0.999562680721283,CPU,threshold
+105.jpg,Dr.RaKam,0.8073797225952148,CPU,threshold
+105.jpg,7-BPusa Road,0.8522067070007324,CPU,threshold
+105.jpg,Z1NC 5O mg,0.800789475440979,CPU,threshold
+105.jpg,6_D Mg,0.784217894077301,CPU,threshold
+105.jpg,# .TAB CETR!ZNE 10mg 0nce alay,0.8342167139053345,CPU,threshold
+105.jpg,PERIOPERATIVE MEDICINE&PAIN,0.9235621690750122,CPU,threshold
+105.jpg,SIR GANGARAM.HOSPITAL,0.923829197883606,CPU,threshold
+108.jpg,"]ZYXWVUVNMLKJHGFEDCD?=<;:96543210 /('&%$ 9j}~1{I wvx_sr)o?onqpUQkhJceH`]GqXWVjiPRPN7fKF DuDCXA@l>o'7Q5{M  -/+).l&)%#$%e}6{~1zw^vutsZ.=*lX'(7k#NOeL4`dHxwF\,DCVUmj;lO69dKaIGE [^-+)YWU(:Q67""|210bF C BoqY&('<k78!d73w b10v^5.7o+4p(1i%kj""tg_4b1)wk)tYXqVTxuPurMKLMolGEtFif@8nAc`;`]<S;6P53M50JQ \D8.K,;>2 EBO~}K}|DEvE96wD,52",8.738046646118164,GPU,original
+108.jpg,"]ZYXWVUVNMLKJHGFEDCD?=<;:96543210 /('&%$ 9j}~1{I wvx_sr)o?onqpUQkhJceH`]GqXWVjiPRPN7fKF DuDCXA@l>o'7Q5{M  -/+).l&)%#$%e}6{~1zw^vutsZ.=*lX'(7k#NOeL4`dHxwF\,DCVUmj;lO69dKaIGE [^-+)YWU(:Q67""|210bF C BoqY&('<k78!d73w b10v^5.7o+4p(1i%kj""tg_4b1)wk)tYXqVTxuPurMKLMolGEtFif@8nAc`;`]<S;6P53M50JQ \D8.K,;>2 EBO~}K}|DEvE96wD,52",8.738046646118164,GPU,clahe
+108.jpg,"]ZYXWVUVNMLKJHGFEDCD?=<;:96543210 /('&%$ 9j}~1{I wvx_sr)o?onqpUQkhJceH`]GqXWVjiPRPN7fKF DuDCXA@l>o'7Q5{M  -/+).l&)%#$%e}6{~1zw^vutsZ.=*lX'(7k#NOeL4`dHxwF\,DCVUmj;lO69dKaIGE [^-+)YWU(:Q67""|210bF C BoqY&('<k78!d73w b10v^5.7o+4p(1i%kj""tg_4b1)wk)tYXqVTxuPurMKLMolGEtFif@8nAc`;`]<S;6P53M50JQ \D8.K,;>2 EBO~}K}|DEvE96wD,52",8.738046646118164,GPU,threshold
+109.jpg,eStart date Frequency,0.9506007432937622,CPU,original
+109.jpg,Medicines Reconciliation (circle,0.9480411410331726,CPU,original
+109.jpg,dose,0.9920765161514282,CPU,original
+109.jpg,eStart date Frequency,0.9347658753395081,CPU,clahe
+109.jpg,Medicines Reconciliation (circle,0.9199529886245728,CPU,clahe
+109.jpg,dose,0.992671549320221,CPU,clahe
+109.jpg,qute Start date Frequancy,0.8503315448760986,CPU,threshold
+109.jpg,Inagessed,0.8756638169288635,CPU,threshold
+109.jpg,dose,0.9809147119522095,CPU,threshold
+11.jpg,Lmlh,0.4376705288887024,CPU,original
+11.jpg,9ml,0.46666470170021057,CPU,original
+11.jpg,yml L,0.45336514711380005,CPU,clahe
+11.jpg,9ml,0.5521495938301086,CPU,clahe
+111.jpg,Dr.Sanjeev Kumar Sharma,0.9720778465270996,CPU,original
+111.jpg,Dr.Bharat Kumar Sharma,0.9584288001060486,CPU,original
+111.jpg,Date,0.9949513673782349,CPU,original
+111.jpg,flybrate.comg7007359086,0.930743932723999,CPU,original
+111.jpg,Dr.Sanjeev Kumar Sharma,0.9429861307144165,CPU,clahe
+111.jpg,Dr.Bharat Kumar Sharma,0.9729477167129517,CPU,clahe
+111.jpg,Date,0.9947552680969238,CPU,clahe
+111.jpg,flybrate.comg7007359086,0.9392244219779968,CPU,clahe
+111.jpg,Dr. Sanjeev Kumar Sharma.,0.9736927151679993,CPU,threshold
+111.jpg,Dr. Bharat Kumar Sharma,0.9771503210067749,CPU,threshold
+111.jpg,Date,0.994438648223877,CPU,threshold
+111.jpg,RT a fay lybrate.com 4t log ant r ato7007359086 u aia at!,0.8302896022796631,CPU,threshold
+112.jpg,AGE7,0.7710743546485901,CPU,original
+112.jpg,NAME,0.7747386693954468,CPU,original
+112.jpg,AmetilAuss. 1d5mg,0.7979147434234619,CPU,original
+112.jpg,LABEL,0.9426579475402832,CPU,original
+112.jpg,AGE7,0.4235491156578064,CPU,clahe
+112.jpg,YLABEL,0.8716117739677429,CPU,clahe
+113.jpg,AddressKageng,0.8578024506568909,CPU,original
+113.jpg,Date,0.9959153532981873,CPU,original
+113.jpg,foomgtab,0.822796642780304,CPU,original
+113.jpg,Name,0.9910652041435242,CPU,clahe
+113.jpg,Address Kageng,0.8208599090576172,CPU,clahe
+113.jpg,Age gq sex,0.7129284143447876,CPU,clahe
+113.jpg,foomgtab,0.8540443181991577,CPU,clahe
+113.jpg,Name:.,0.8732848763465881,CPU,threshold
+113.jpg,Address.,0.8989467620849609,CPU,threshold
+113.jpg,Age:,0.8648037910461426,CPU,threshold
+114.jpg,Date: Cigil10.2010,0.7957994341850281,CPU,original
+114.jpg,AptusMedicalArts,0.9721155762672424,CPU,original
+114.jpg,Name:HarryHiypertensiveM,0.7897610664367676,CPU,original
+114.jpg,Age:59,0.910474956035614,CPU,original
+114.jpg,Address: qqq goid nine Rd,0.8059136867523193,CPU,original
+114.jpg,for blood prese control,0.9007747769355774,CPU,original
+114.jpg,Date:Cpil10.2010,0.850252628326416,CPU,clahe
+114.jpg,Aptus MedicalArts,0.9552937746047974,CPU,clahe
+114.jpg,Name:HarryHypertensiveM,0.7932790517807007,CPU,clahe
+114.jpg,Age:59,0.8738208413124084,CPU,clahe
+114.jpg,Address: qqq goldnine Rd,0.8206439018249512,CPU,clahe
+114.jpg,Date: (it.0,0.6949552893638611,CPU,threshold
+114.jpg,AptusMedicalArts.,0.939555823802948,CPU,threshold
+114.jpg,Name:,0.9860259890556335,CPU,threshold
+114.jpg,Age:_5,0.839165985584259,CPU,threshold
+114.jpg,Address: qqg jold Wins Rd,0.703705906867981,CPU,threshold
+114.jpg,Take one by mouth drily in the morning,0.9188806414604187,CPU,threshold
+115.jpg,Dr.Shalina Ray,0.9777669906616211,CPU,original
+115.jpg,t Manipal Health Systems Pvt.Ltd.www.manipalhospital.com,0.9582606554031372,CPU,original
+115.jpg,Manipal Hospital,0.9717422723770142,CPU,clahe
+115.jpg,Dr.Shalina Ray,0.981363832950592,CPU,clahe
+115.jpg,gomg,0.9688590168952942,CPU,clahe
+115.jpg,t Manipal Health Systems Pvt.Ltd.www.manipalhospital.com,0.9580243229866028,CPU,clahe
+115.jpg,Manipal Hospital,0.9630250334739685,CPU,threshold
+115.jpg,Dr. $halina Ray,0.9529793858528137,CPU,threshold
+115.jpg,t Manipal Health Systems Pvt. Ltd.,0.9073832035064697,CPU,threshold
+116.jpg,meningitHe is w wageut,0.7755443453788757,CPU,original
+116.jpg,Dr.N.APOORVA REDDY,0.968286395072937,CPU,original
+116.jpg,Kamineni Hospitals.L.B.Naga.Hyd-68,0.8783997297286987,CPU,original
+116.jpg,fatent named Ma Uday Luno,0.7799832820892334,CPU,clahe
+116.jpg,Dr.N.APOORVA REDDY,0.9649243950843811,CPU,clahe
+116.jpg,Dr.N.APOORVA REDDY,0.9192259311676025,CPU,threshold
+117.jpg,Name of insulin:,0.9569051861763,CPU,original
+117.jpg,Date:,0.9531315565109253,CPU,original
+117.jpg,Date:,0.9209924936294556,CPU,original
+117.jpg,Print name:,0.9165985584259033,CPU,original
+117.jpg,Start date:,0.9568502902984619,CPU,original
+117.jpg,Name of insulin:,0.9452534914016724,CPU,clahe
+117.jpg,Date:,0.9715284109115601,CPU,clahe
+117.jpg,Date:,0.9327089190483093,CPU,clahe
+117.jpg,Print name:,0.964576780796051,CPU,clahe
+117.jpg,Start date:,0.921882688999176,CPU,clahe
+117.jpg,Date:,0.9565019607543945,CPU,threshold
+117.jpg,Pldr rtscy,0.7465766668319702,CPU,threshold
+118.jpg,E-mol:inlo@plrcivi.com/prashanthhospital2005@gnall.com Web:www.pirclvt.com,0.8918030261993408,CPU,original
+118.jpg,CIALITYHOSPITAL,0.9963109493255615,CPU,original
+118.jpg,CIALITYHOSPITAL,0.9774839282035828,CPU,clahe
+118.jpg,HHOSPITAL,0.8078598976135254,CPU,threshold
+119.jpg,"]ZYXWVUVNMLKJHGFEDCD?=<;:96543210 /('&%$ 9j}~1{I wvx_sr)o?onqpUQkhJceH`]GqXWVjiPRPN7fKF DuDCXA@l>o'7Q5{M  -/+).l&)%#$%e}6{~1zw^vutsZ.=*lX'(7k#NOeL4`dHxwF\,DCVUmj;lO69dKaIGE [^-+)YWU(:Q67""|210bF C BoqY&('<k78!d73w b10v^5.7o+4p(1i%kj""tg_4b1)wk)tYXqVTxuPurMKLMolGEtFif@8nAc`;`]<S;6P53M50JQ \D8.K,;>2 EBO~}K}|DEvE96wD,52",8.738046646118164,GPU,original
+119.jpg,"]ZYXWVUVNMLKJHGFEDCD?=<;:96543210 /('&%$ 9j}~1{I wvx_sr)o?onqpUQkhJceH`]GqXWVjiPRPN7fKF DuDCXA@l>o'7Q5{M  -/+).l&)%#$%e}6{~1zw^vutsZ.=*lX'(7k#NOeL4`dHxwF\,DCVUmj;lO69dKaIGE [^-+)YWU(:Q67""|210bF C BoqY&('<k78!d73w b10v^5.7o+4p(1i%kj""tg_4b1)wk)tYXqVTxuPurMKLMolGEtFif@8nAc`;`]<S;6P53M50JQ \D8.K,;>2 EBO~}K}|DEvE96wD,52",8.738046646118164,GPU,clahe
+119.jpg,"]ZYXWVUVNMLKJHGFEDCD?=<;:96543210 /('&%$ 9j}~1{I wvx_sr)o?onqpUQkhJceH`]GqXWVjiPRPN7fKF DuDCXA@l>o'7Q5{M  -/+).l&)%#$%e}6{~1zw^vutsZ.=*lX'(7k#NOeL4`dHxwF\,DCVUmj;lO69dKaIGE [^-+)YWU(:Q67""|210bF C BoqY&('<k78!d73w b10v^5.7o+4p(1i%kj""tg_4b1)wk)tYXqVTxuPurMKLMolGEtFif@8nAc`;`]<S;6P53M50JQ \D8.K,;>2 EBO~}K}|DEvE96wD,52",8.738046646118164,GPU,threshold
+123.jpg,DR.G.R.COMBS,0.9340355396270752,CPU,original
+123.jpg,DR.G.RCOMBS,0.9440183043479919,CPU,clahe
+124.jpg,NETAJI SUBHAS CHANDRA BOSE,0.9706121683120728,CPU,original
+124.jpg,CANCER HOSPITAL,0.9850395321846008,CPU,original
+124.jpg,A Unit of Himadri Memorial Cancer Welfare Trust),0.9127561450004578,CPU,original
+124.jpg,Doctor Prescription,0.9834915995597839,CPU,original
+124.jpg,Patient Name :,0.916658878326416,CPU,original
+124.jpg,Consultant Name:,0.9828709363937378,CPU,original
+124.jpg,Appointment Date:,0.97812819480896,CPU,original
+124.jpg,Height/Weight :,0.9675800204277039,CPU,original
+124.jpg,BP/Pulse/Oxygen:,0.9522462487220764,CPU,original
+124.jpg,Clinical Examination :,0.9980409741401672,CPU,original
+124.jpg,Medicine Prescribed :Pbu!-,0.9089799523353577,CPU,original
+124.jpg,Follow up Date-T.DQxa4)-BD D2-y,0.7952094078063965,CPU,original
+124.jpg,NETAJI SUBHAS CHANDRA BOSE,0.9580608010292053,CPU,clahe
+124.jpg,CANCER HOSPITAL,0.9834326505661011,CPU,clahe
+124.jpg,AUnit of Himadri MemorialCancer Welfare Trust,0.8475120663642883,CPU,clahe
+124.jpg,Doctor Prescription,0.983966052532196,CPU,clahe
+124.jpg,Patient Name:,0.9486150741577148,CPU,clahe
+124.jpg,Consultant Name:,0.9813075661659241,CPU,clahe
+124.jpg,Appointment Date:,0.9612970948219299,CPU,clahe
+124.jpg,Height/Weight:,0.9898145794868469,CPU,clahe
+124.jpg,BP/Pulse/Oxygen,0.9815202951431274,CPU,clahe
+124.jpg,Clinical Examination,0.9896919131278992,CPU,clahe
+124.jpg,Medicine Prescribed :,0.9457250237464905,CPU,clahe
+124.jpg,NETAJI SUBHAS CHANDRA BOSE,0.9973509311676025,CPU,threshold
+124.jpg,CANCER HOSPITAL,0.959991455078125,CPU,threshold
+124.jpg,(A Uoit of Hirnadri Memona) Cancer Welfarc Trust),0.9136404991149902,CPU,threshold
+124.jpg,Emlinf,0.6683871150016785,CPU,threshold
+124.jpg,Doctor Prescription,0.9948756694793701,CPU,threshold
+124.jpg,Patient Yame :,0.9323579668998718,CPU,threshold
+124.jpg,C'onsultant Name :,0.9339237213134766,CPU,threshold
+124.jpg,Appointment Date :,0.9717472791671753,CPU,threshold
+124.jpg,Height Weight :,0.933782696723938,CPU,threshold
+124.jpg,BP / Pulse / Oxygen :,0.8227825164794922,CPU,threshold
+124.jpg,Medicine Preseribed :,0.9495934247970581,CPU,threshold
+125.jpg,Dr.Talat Azig,0.91853266954422,CPU,original
+125.jpg,CLINIC1430QasimjanStreetBallimaranDelhi-110006 Tel:23928493,0.9469452500343323,CPU,original
+125.jpg,e-mail: azizclinic@hotmail.com,0.9687768816947937,CPU,original
+125.jpg,Date8-8-1cD,0.8353953957557678,CPU,original
+125.jpg,Dr.TALATAZIZ,0.9222202301025391,CPU,original
+125.jpg,VACCINATION  NEBULISER LAB COLLECTION CENTER  EAR & NOSE PIERCING,0.9292635917663574,CPU,original
+125.jpg,Dr.Talat Azig,0.8905497789382935,CPU,clahe
+125.jpg,e-mail azizclinic@hotmail.com,0.9540479183197021,CPU,clahe
+125.jpg,Date18-8-1,0.8354183435440063,CPU,clahe
+125.jpg,Dr.TALAT AZIZ,0.9418798685073853,CPU,clahe
+125.jpg,Dr.Talat Azig,0.95644211769104,CPU,threshold
+125.jpg,Dr.A.A,0.7862240672111511,CPU,threshold
+126.jpg,Name,0.9991520047187805,CPU,original
+126.jpg,Daten,0.8470183610916138,CPU,original
+126.jpg,Address,0.9720892310142517,CPU,original
+126.jpg,Name,0.9986142516136169,CPU,clahe
+126.jpg,Dateon,0.8122327923774719,CPU,clahe
+126.jpg,Address,0.9815970659255981,CPU,clahe
+126.jpg,Name,0.8221131563186646,CPU,threshold
+126.jpg,Date e,0.7291290760040283,CPU,threshold
+128.jpg,"DR.BABA SAHEBAMBEDKAR HOSPITAL, ROHINI",0.9520242810249329,CPU,original
+128.jpg,MLC/MLCNO:,0.9545390009880066,CPU,original
+128.jpg,"Date/Time : July 18,2021 9:19:11 AM IST",0.9110917448997498,CPU,original
+128.jpg,Age,0.9993178248405457,CPU,original
+128.jpg,Name:,0.9213973879814148,CPU,original
+128.jpg,Fathers/Husbands Name:,0.9724354147911072,CPU,original
+128.jpg,Address: PITAMPURA,0.9510474801063538,CPU,original
+128.jpg,Category:General/BPL/EWS/DGEHS/Sr Citizen/Others,0.9705538749694824,CPU,original
+128.jpg,History/Clinical,0.9979455471038818,CPU,original
+128.jpg,Date,0.9958796501159668,CPU,original
+128.jpg,H/O DRUG Allergy:,0.941314160823822,CPU,original
+128.jpg,blood Group,0.9727334380149841,CPU,original
+128.jpg,wi'm anedrchduot'cis,0.5875946283340454,CPU,original
+128.jpg,Signature & Desgination of the Doctor,0.958938717842102,CPU,original
+128.jpg,"(No safe drinking alcohol,it is harmful in any way)",0.9584823250770569,CPU,original
+128.jpg,"DR.BABA SAHEBAMBEDKAR HOSPITAL, ROHINI",0.9512293934822083,CPU,clahe
+128.jpg,MLC/MLCNO:,0.9509723782539368,CPU,clahe
+128.jpg,"Date/Time:July 18,20219:19:11 AM IST",0.8868458271026611,CPU,clahe
+128.jpg,Age,0.9993211627006531,CPU,clahe
+128.jpg,Name:,0.9651929140090942,CPU,clahe
+128.jpg,Fathers/Husbands Name:,0.9615816473960876,CPU,clahe
+128.jpg,Address: PITAMPURA,0.9094210863113403,CPU,clahe
+128.jpg,Category:General/BPL/EWS/DGEHS/Sr Citizen/Others,0.9714472889900208,CPU,clahe
+128.jpg,History/Clinical,0.9954981803894043,CPU,clahe
+128.jpg,Date,0.9966771602630615,CPU,clahe
+128.jpg,H/O DRUG Allergy,0.9288825988769531,CPU,clahe
+128.jpg,blood Group,0.9498035311698914,CPU,clahe
+128.jpg,wm amedrcndsotcis,0.6772688627243042,CPU,clahe
+128.jpg,Signature & Desgination of the Doctor,0.9610783457756042,CPU,clahe
+128.jpg,"No safe drinking alcohol,it is harmful in any way)",0.9521227478981018,CPU,clahe
+128.jpg,"Dr. baba sahebamgedkar hospital, rohini",0.8515822291374207,CPU,threshold
+128.jpg,MLC/MLCNO :,0.968600869178772,CPU,threshold
+128.jpg,Age,0.9156946539878845,CPU,threshold
+128.jpg,Name,0.9292609095573425,CPU,threshold
+128.jpg,Address: PITAMPURA,0.9098438620567322,CPU,threshold
+128.jpg,Category : General/ BPL/ EwS/ DGEHS/ Sr Citizen/Others,0.9582489728927612,CPU,threshold
+128.jpg,History/Clinical.,0.9729397892951965,CPU,threshold
+128.jpg,H/O DRUG Allergy:,0.9849562048912048,CPU,threshold
+128.jpg,W'n medrcNdio#ci,0.6029430627822876,CPU,threshold
+128.jpg,Signature & Desgination of the Doctor,0.9850157499313354,CPU,threshold
+128.jpg,"(No safe drinking atcokol, It fs har? ?!.",0.8464610576629639,CPU,threshold
+13.jpg,PATIENT'SNAME,0.9871644973754883,CPU,original
+13.jpg,ADDRESS,0.9981780648231506,CPU,original
+13.jpg,DATE,0.9981487989425659,CPU,original
+13.jpg,PATIENT'S NAME,0.953436017036438,CPU,clahe
+13.jpg,ADDRESS,0.9969190955162048,CPU,clahe
+13.jpg,DATE,0.9979605674743652,CPU,clahe
+13.jpg,PATIENT'S NAME,0.9916564226150513,CPU,threshold
+13.jpg,ADDRESS,0.9978181719779968,CPU,threshold
+14.jpg,DR.Ajay Sahdev,0.9379436373710632,CPU,original
+14.jpg,40Dmg D.x2.,0.6841366291046143,CPU,original
+14.jpg,uais agep q2days,0.6511724591255188,CPU,original
+14.jpg,DR.AJAY SAHDEV,0.9516152143478394,CPU,original
+14.jpg,DR.Ajay Sahdev,0.9334906339645386,CPU,clahe
+14.jpg,200mg STAT,0.71391761302948,CPU,clahe
+14.jpg,DR.AJAY SAHDEV,0.9501424431800842,CPU,clahe
+14.jpg,DR.Ajey Sahdev,0.9555098414421082,CPU,threshold
+14.jpg,1xourdR.t0,0.5038903951644897,CPU,threshold
+15.jpg,Doctors Urgent Care,0.9773598909378052,CPU,original
+15.jpg,Walk-In Clinic,0.9607625603675842,CPU,original
+15.jpg,Age,0.9995190501213074,CPU,original
+15.jpg,Address,0.9980074167251587,CPU,original
+15.jpg,Date,0.9948863983154297,CPU,original
+15.jpg,Doctors Urgent Care,0.9738541841506958,CPU,clahe
+15.jpg,Walk-In Clinic,0.9518072009086609,CPU,clahe
+15.jpg,Age,0.9994331002235413,CPU,clahe
+15.jpg,Address,0.9982032775878906,CPU,clahe
+15.jpg,Date,0.9932489991188049,CPU,clahe
+15.jpg,R YMethoaonetomg,0.6217653751373291,CPU,clahe
+15.jpg,Doctors Urgent Care,0.9981502890586853,CPU,threshold
+15.jpg,Walk-In Clinic,0.9925670623779297,CPU,threshold
+15.jpg,Age,0.653641402721405,CPU,threshold
+15.jpg,Address,0.9906341433525085,CPU,threshold
+15.jpg,Date,0.9873517751693726,CPU,threshold
+16.jpg,Medicine,0.9601626992225647,CPU,original
+16.jpg,Dose,0.9993023872375488,CPU,original
+16.jpg,Start date,0.99480801820755,CPU,original
+16.jpg,Medicines Reconciliation (circle),0.9226455092430115,CPU,original
+16.jpg,Dose,0.9984326362609863,CPU,clahe
+16.jpg,Start date,0.9812038540840149,CPU,clahe
+16.jpg,Max dose in24 hrs,0.9092509746551514,CPU,clahe
+16.jpg,Medicines Reconcillation (circle),0.9535875916481018,CPU,clahe
+16.jpg,Dose,0.9776870608329773,CPU,threshold
+16.jpg,Start date,0.9511905908584595,CPU,threshold
+17.jpg,Massage,0.8007631897926331,CPU,original
+17.jpg,PanDLomg,0.7656067609786987,CPU,clahe
+17.jpg,massage,0.8323225378990173,CPU,clahe
+18.jpg,Name,0.9969749450683594,CPU,original
+18.jpg,Date,0.9344967603683472,CPU,original
+18.jpg,Address,0.9634301066398621,CPU,original
+18.jpg,Name,0.9976739883422852,CPU,clahe
+18.jpg,Date,0.8186062574386597,CPU,clahe
+18.jpg,Address,0.9751954674720764,CPU,clahe
+18.jpg,LABEI,0.8615714907646179,CPU,clahe
+18.jpg,Name,0.9519558548927307,CPU,threshold
+18.jpg,Address,0.9278396368026733,CPU,threshold
+19.jpg,Patient:,0.9259774684906006,CPU,original
+19.jpg,Address:,0.9862996935844421,CPU,original
+19.jpg,Patient:,0.9400308132171631,CPU,clahe
+19.jpg,Address:,0.9684170484542847,CPU,clahe
+19.jpg,Address:,0.9273379445075989,CPU,threshold
+2.jpg,]ZYXWVUVNMLKJHGFEDCD?=<;:96543210 /('&%$ 9j}~1{I wvx_sr)o?onqpUQkhJceH`]GqXWVjiPRPN7fKF DuDCXA@l>o,10.22920036315918,GPU,original
+2.jpg,]ZYXWVUVNMLKJHGFEDCD?=<;:96543210 /('&%$ 9j}~1{I wvx_sr)o?onqpUQkhJceH`]GqXWVjiPRPN7fKF DuDCXA@l>o,10.22920036315918,GPU,clahe
+2.jpg,]ZYXWVUVNMLKJHGFEDCD?=<;:96543210 /('&%$ 9j}~1{I wvx_sr)o?onqpUQkhJceH`]GqXWVjiPRPN7fKF DuDCXA@l>o,10.22920036315918,GPU,threshold
+20.jpg,Shiuoeshzsmg,0.5998110175132751,CPU,original
+20.jpg,hiuosh2smg,0.5793657302856445,CPU,clahe
+21.jpg,"000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&30003P",38.94758605957031,GPU,original
+21.jpg,"m,Fc""0<Yv2Ol+Eb!;XudCBA@?>=<;:9876543210NMLKJIHGFEDCBA@?>=<;:9876543210NMLKJIHGFEC$1`>}[9xV4sQnL-:iG(5dB#0_=|Z8wU3rP >mK,9hF5dB#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8g'cA""0^<{Y7vT2qO lJ+gE&b@!];zX6uS1pN/kI*wE&3b@!",11.205636978149414,GPU,original
+21.jpg,"000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&30003P",38.94758605957031,GPU,clahe
+21.jpg,"m,Fc""0<Yv2Ol+Eb!;XudCBA@?>=<;:9876543210NMLKJIHGFEDCBA@?>=<;:9876543210NMLKJIHGFEC$1`>}[9xV4sQnL-:iG(5dB#0_=|Z8wU3rP >mK,9hF5dB#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8g'cA""0^<{Y7vT2qO lJ+gE&b@!];zX6uS1pN/kI*wE&3b@!",11.205636978149414,GPU,clahe
+21.jpg,"000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&30003P",38.94758605957031,GPU,threshold
+21.jpg,"m,Fc""0<Yv2Ol+Eb!;XudCBA@?>=<;:9876543210NMLKJIHGFEDCBA@?>=<;:9876543210NMLKJIHGFEC$1`>}[9xV4sQnL-:iG(5dB#0_=|Z8wU3rP >mK,9hF5dB#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8g'cA""0^<{Y7vT2qO lJ+gE&b@!];zX6uS1pN/kI*wE&3b@!",11.205636978149414,GPU,threshold
+22.jpg,000Q0nMLKJ,49.345436096191406,GPU,original
+22.jpg,000Q0nMLKJ,49.345436096191406,GPU,clahe
+22.jpg,000Q0nMLKJ,49.345436096191406,GPU,threshold
+23.jpg,T.Paraclamsl so0mg,0.6903494596481323,CPU,clahe
+23.jpg,T.Paretaml,0.7370725274085999,CPU,threshold
+24.jpg,Dr.Raja Nag,0.9751198291778564,CPU,original
+24.jpg,Dr. Raja Nag,0.928264319896698,CPU,clahe
+24.jpg,Dr. Raja Nag,0.9740860462188721,CPU,threshold
+25.jpg,000Q0nMLKJiHGFEdCBA@_>=<;Z98,62.940616607666016,GPU,original
+25.jpg,000Q0nMLKJiHGFEdCBA@_>=<;Z98,62.940616607666016,GPU,clahe
+25.jpg,000Q0nMLKJiHGFEdCBA@_>=<;Z98,62.940616607666016,GPU,threshold
+27.jpg,000Q0nMLKJiHGFEd,57.27595520019531,GPU,original
+27.jpg,"000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&30003Pm,Fc""0<Yv2Ol+Eb!;XudCBA@?>=<;:9876543210NMLKJIHGFEDCBA@?>=<;:9876543210NMLKJIHGFEC$1`>}[9xV4sQnL-",26.842042922973633,GPU,original
+27.jpg,000Q0nMLKJiHGFEd,57.27595520019531,GPU,clahe
+27.jpg,"000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&30003Pm,Fc""0<Yv2Ol+Eb!;XudCBA@?>=<;:9876543210NMLKJIHGFEDCBA@?>=<;:9876543210NMLKJIHGFEC$1`>}[9xV4sQnL-",26.842042922973633,GPU,clahe
+27.jpg,000Q0nMLKJiHGFEd,57.27595520019531,GPU,threshold
+27.jpg,"000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&30003Pm,Fc""0<Yv2Ol+Eb!;XudCBA@?>=<;:9876543210NMLKJIHGFEDCBA@?>=<;:9876543210NMLKJIHGFEC$1`>}[9xV4sQnL-",26.842042922973633,GPU,threshold
+28.jpg,Super Speciality Hospital,0.9771625995635986,CPU,original
+28.jpg,Date b/20,0.6743463277816772,CPU,original
+28.jpg,Dr.Amol Anandrao Patil;ENT,0.9091812968254089,CPU,original
+28.jpg,"Dr.Balabhai Nanavati Hospital,S.V. Road, Vile Parle W)",0.9319215416908264,CPU,original
+28.jpg,Managed by Radiant Life Care,0.9360535740852356,CPU,original
+28.jpg,Super Speciality Hospital,0.9765252470970154,CPU,clahe
+28.jpg,Dr.Amol Anandrao PatilENT,0.9145233631134033,CPU,clahe
+28.jpg,"Dr.Balabhai Nanavati Hospital,S.V.Road, Vile Parle W)",0.9108632206916809,CPU,clahe
+28.jpg,Managed by Radiant Life Care,0.9576873779296875,CPU,clahe
+28.jpg,Dr.Basbha Nanaati HoptaS.VBodVe Par W,0.7352625131607056,CPU,threshold
+29.jpg,DOD PRESCRIPTION,0.9684991836547852,CPU,original
+29.jpg,"FOR Full name,address,& phone numberlf under 12.give age)",0.9162739515304565,CPU,original
+29.jpg,MEDICAL FACILITY,0.9424151182174683,CPU,original
+29.jpg,DATE,0.9980972409248352,CPU,original
+29.jpg,gm or ml.,0.9259757995605469,CPU,original
+29.jpg,EXP DATE:,0.8840301036834717,CPU,original
+29.jpg,LCDR.mD.USnR,0.7802808284759521,CPU,original
+29.jpg,DOD PRESCRIPTION,0.9636284112930298,CPU,clahe
+29.jpg,"FOR Ful name.address,& phone number)lf under 12.give age)",0.8953500986099243,CPU,clahe
+29.jpg,MEDICAL FACILITY,0.9519380927085876,CPU,clahe
+29.jpg,DATE,0.9979843497276306,CPU,clahe
+29.jpg,gmor ml.,0.9320595860481262,CPU,clahe
+29.jpg,EXP DATE:,0.8858893513679504,CPU,clahe
+29.jpg,LCDR.MD.USMR,0.8036902546882629,CPU,clahe
+29.jpg,DOD PRESCRIPTION,0.9620323181152344,CPU,threshold
+29.jpg,"FOR(Fu# name, addross, & phone nwmber} (lf under 12, glve age)",0.8811596035957336,CPU,threshold
+29.jpg,MEDICAL FACLITY,0.9103694558143616,CPU,threshold
+29.jpg,DATE,0.9910256266593933,CPU,threshold
+29.jpg,gm or ml.,0.9597644805908203,CPU,threshold
+29.jpg,LCDR.mD.USE,0.740373432636261,CPU,threshold
+30.jpg,BP2 2000N,0.6743659973144531,CPU,original
+30.jpg,BP22000N,0.7329959869384766,CPU,clahe
+31.jpg,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcB,67.5562515258789,GPU,original
+31.jpg,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFED,67.42854309082031,GPU,original
+31.jpg,000000Q0nMLKJiHGFEdCBA@_>=<;Z,55.908634185791016,GPU,original
+31.jpg,000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8,63.6715202331543,GPU,original
+31.jpg,0Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP,59.133026123046875,GPU,original
+31.jpg,"9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&300",34.57648849487305,GPU,original
+31.jpg,000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDc,62.20012283325195,GPU,original
+31.jpg,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcB,67.5562515258789,GPU,clahe
+31.jpg,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFED,67.42854309082031,GPU,clahe
+31.jpg,000000Q0nMLKJiHGFEdCBA@_>=<;Z,55.908634185791016,GPU,clahe
+31.jpg,000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8,63.6715202331543,GPU,clahe
+31.jpg,0Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP,59.133026123046875,GPU,clahe
+31.jpg,"9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&300",34.57648849487305,GPU,clahe
+31.jpg,000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDc,62.20012283325195,GPU,clahe
+31.jpg,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcB,67.5562515258789,GPU,threshold
+31.jpg,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFED,67.42854309082031,GPU,threshold
+31.jpg,000000Q0nMLKJiHGFEdCBA@_>=<;Z,55.908634185791016,GPU,threshold
+31.jpg,000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8,63.6715202331543,GPU,threshold
+31.jpg,0Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP,59.133026123046875,GPU,threshold
+31.jpg,"9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&300",34.57648849487305,GPU,threshold
+31.jpg,000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDc,62.20012283325195,GPU,threshold
+32.jpg,0Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|,64.61992645263672,GPU,original
+32.jpg,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmL,66.78329467773438,GPU,original
+32.jpg,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PN,66.57717895507812,GPU,original
+32.jpg,000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y876,63.88471221923828,GPU,original
+32.jpg,"000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&30",40.30638122558594,GPU,original
+32.jpg,"003Pm,Fc""0<Yv2Ol+Eb!;XudCBA@?>=<;:9876543210NMLKJIHGFEDCBA@?>=<;:9876543210NMLKJIHGFEC$1`>}[9xV4sQnL-:iG(5dB#0_=|Z8wU3rP >mK,9hF5dB#0_=|Z8wU3rP >m",13.186161041259766,GPU,original
+32.jpg,0Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|,64.61992645263672,GPU,clahe
+32.jpg,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmL,66.78329467773438,GPU,clahe
+32.jpg,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PN,66.57717895507812,GPU,clahe
+32.jpg,000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y876,63.88471221923828,GPU,clahe
+32.jpg,"000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&30",40.30638122558594,GPU,clahe
+32.jpg,"003Pm,Fc""0<Yv2Ol+Eb!;XudCBA@?>=<;:9876543210NMLKJIHGFEDCBA@?>=<;:9876543210NMLKJIHGFEC$1`>}[9xV4sQnL-:iG(5dB#0_=|Z8wU3rP >mK,9hF5dB#0_=|Z8wU3rP >m",13.186161041259766,GPU,clahe
+32.jpg,0Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|,64.61992645263672,GPU,threshold
+32.jpg,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmL,66.78329467773438,GPU,threshold
+32.jpg,00Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PN,66.57717895507812,GPU,threshold
+32.jpg,000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y876,63.88471221923828,GPU,threshold
+32.jpg,"000000Q0nMLKJiHGFEdCBA@_>=<;Z9876U4321PNmLKJIhGFEDcBA@?^=<;:Y8765T32#0_=|Z8wU3rP >mK,9hF'4cA""^<{Y7vT2qO =lJ+8gE&30",40.30638122558594,GPU,threshold
+32.jpg,"003Pm,Fc""0<Yv2Ol+Eb!;XudCBA@?>=<;:9876543210NMLKJIHGFEDCBA@?>=<;:9876543210NMLKJIHGFEC$1`>}[9xV4sQnL-:iG(5dB#0_=|Z8wU3rP >mK,9hF5dB#0_=|Z8wU3rP >m",13.186161041259766,GPU,threshold
+33.jpg,P.D.HINDUJA HOSPITAL,0.9681985974311829,CPU,original
+33.jpg,& MEDICAL RESEARCH CENTRE,0.9409853219985962,CPU,original
+33.jpg,"Veer Savarkar Marg,Mahim.Mumbai-400 016.www.hindujahospital.com",0.9479377865791321,CPU,original
+33.jpg,Name.Rah,0.7927930355072021,CPU,original
+33.jpg,P.D.HINDUJA HOSPITAL,0.9664090275764465,CPU,clahe
+33.jpg,&MEDICAL RESEARCH CENTRE,0.9604959487915039,CPU,clahe
+33.jpg,"Veer Savarkar Marg,Mahim.Mumbai-400016.www.hindujahospital.com",0.9522040486335754,CPU,clahe
+33.jpg,Name.Rahl,0.8350695371627808,CPU,clahe
+33.jpg,P. D. HINDUJA HOSPITAL,0.8772541284561157,CPU,threshold
+33.jpg,& meDiCAL rESeARCh CenTRE,0.704262375831604,CPU,threshold
+33.jpg,"Veer Savarkar Marg, Mahim, Mumbai - 400 016. - www.hindujahospital.com",0.9862324595451355,CPU,threshold
+33.jpg,orvices inctude: iaboratory sample collection. nursing care. pnysiotherapy & doctor s,0.9431936740875244,CPU,threshold
+36.jpg,SumDra,0.9975600242614746,CPU,original
+36.jpg,Dr.Ravindra Kumar,0.9671040773391724,CPU,original
+36.jpg,Consultant Physican Heart&Diabefes Speciist,0.8274797797203064,CPU,original
+36.jpg,F/0 Cage,0.7462445497512817,CPU,original
+36.jpg,SumDra,0.9973905086517334,CPU,clahe
+36.jpg,Dr. Ravindra Kumar,0.9379544854164124,CPU,clahe
+36.jpg,"Consulfant Physician, Heart & Diabefes Specidist",0.8542780876159668,CPU,clahe
+36.jpg,For any Emergency98@11891183|Emaildrravindra13@gmail.com,0.9467896223068237,CPU,clahe
+36.jpg,SumDra,0.9991510510444641,CPU,threshold
+36.jpg,Dr. Ravindra Kuma,0.9635781645774841,CPU,threshold
+36.jpg,CLINIC,0.9107542634010315,CPU,threshold
+37.jpg,DR.W.P.BAKER,0.9794301390647888,CPU,original
+37.jpg,TAKE THIS TO CAMERON'S DRUG STORE,0.9333668351173401,CPU,original
+37.jpg,DR.W.P.BAKER,0.9589819312095642,CPU,clahe
+37.jpg,TAKETHIS TO CAMERON'S DRUG STORE,0.935886800289154,CPU,clahe
+37.jpg,DR. W. P. BAKER,0.9075426459312439,CPU,threshold
+37.jpg,TAKE THIS TO CAMERONS DRUG STORE,0.9152867794036865,CPU,threshold
+38.jpg,NETAJI SUBHAS CHANDRA BOSE,0.9614935517311096,CPU,original
+38.jpg,CANCER HOSPITAL,0.9645698070526123,CPU,original
+38.jpg,(A Unit of Himadri Memorial Cancer Welfare Trust),0.9229495525360107,CPU,original
+38.jpg,Doctor Prescription,0.9820073843002319,CPU,original
+38.jpg,Patient Name:,0.8948726654052734,CPU,original
+38.jpg,Doctor Name:,0.9642083048820496,CPU,original
+38.jpg,Dr.Soumen Das,0.9522311091423035,CPU,original
+38.jpg,Appointment Date:,0.9574629664421082,CPU,original
+38.jpg,Age:,0.9850965738296509,CPU,original
+38.jpg,Height/Weight:,0.9664860963821411,CPU,original
+38.jpg,BP/Pulse/Oxygen,0.9758606553077698,CPU,original
+38.jpg,Clinical Examination:,0.9832703471183777,CPU,original
+38.jpg,Medicine Prescribed:,0.9734514355659485,CPU,original
+38.jpg,Next Follow up Date:,0.9377251863479614,CPU,original
+38.jpg,Dr.Soumen Das,0.9694979786872864,CPU,original
+38.jpg,NETAJI SUBHAS CHANDRA BOSE,0.9589558839797974,CPU,clahe
+38.jpg,CANCER HOSPITAL,0.9637593626976013,CPU,clahe
+38.jpg,A Unit of Himadri Memoria Cancer Welfare Trust,0.9197148084640503,CPU,clahe
+38.jpg,Doctor Prescription,0.9823588132858276,CPU,clahe
+38.jpg,Paticnt Name:,0.9250179529190063,CPU,clahe
+38.jpg,Doctor Name:,0.9590014815330505,CPU,clahe
+38.jpg,Dr.Soumen Das,0.9552683234214783,CPU,clahe
+38.jpg,Appointment Date:,0.9621098637580872,CPU,clahe
+38.jpg,Height/Weight:,0.9630540609359741,CPU,clahe
+38.jpg,Age:,0.8563862442970276,CPU,clahe
+38.jpg,BP/Pulse/Oxygen,0.9603081941604614,CPU,clahe
+38.jpg,Clinical Examination;,0.9703230857849121,CPU,clahe
+38.jpg,Medicine Prescribed:,0.9557780027389526,CPU,clahe
+38.jpg,Next Follow up Date;,0.9303058385848999,CPU,clahe
+38.jpg,Dr.Soumen Das,0.967711329460144,CPU,clahe
+38.jpg,NETAJI SUBHAS CHANDRA BOSE,0.9901752471923828,CPU,threshold
+38.jpg,CANCER HOSPITAL,0.996993362903595,CPU,threshold
+38.jpg,(A 1n1 of I[imadri MerxiaJ Cecer Welfrr Trout),0.7559261322021484,CPU,threshold
+38.jpg,Doctor Prescription,0.9816095232963562,CPU,threshold
+38.jpg,BPPoegn,0.7056521773338318,CPU,threshold
+38.jpg,Medicine Prexcribed :,0.8876065611839294,CPU,threshold
+38.jpg,Yew I ollow up Date :,0.9084996581077576,CPU,threshold
+38.jpg,Dr.Son Ds,0.7930309176445007,CPU,threshold
+4.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQT=xGvE`l-T+!2N;7C58Qu=s",8.462882995605469,GPU,original
+4.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQT=xGvE`l-T+!2N;7C58Qu=s",8.462882995605469,GPU,clahe
+4.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQT=xGvE`l-T+!2N;7C58Qu=s",8.462882995605469,GPU,threshold
+40.jpg,Dr.HARI KISHAN BOORUGU,0.9535829424858093,CPU,original
+40.jpg,MD.DNB (nt.Medicine CMC Vellore,0.8970088958740234,CPU,original
+40.jpg,HOSPITALS,0.9972553253173828,CPU,original
+40.jpg,Email:drharikishan@gmail.com,0.9548505544662476,CPU,original
+40.jpg,Dr.HARI KISHAN BOORUGU,0.9517565369606018,CPU,original
+40.jpg,YASHODA HOSPITALS,0.981061577796936,CPU,original
+40.jpg,yashodamal.com/www.yashodahospitals.com,0.9480363130569458,CPU,original
+40.jpg,Dr.HARI KISHAN BOORUGU,0.941063642501831,CPU,clahe
+40.jpg,MD.DNB (nt. Medicine CMC Vellore),0.8960853815078735,CPU,clahe
+40.jpg,HOSPITALS,0.9968626499176025,CPU,clahe
+40.jpg,Email:drharikishan@gmail.com,0.954849123954773,CPU,clahe
+40.jpg,Dr.HARI KISHAN BOORUGU,0.9577347040176392,CPU,clahe
+40.jpg,YASHODA HOSPITALS,0.9801610112190247,CPU,clahe
+40.jpg,yashodamal.comwww.yashodahospitals.com,0.9688477516174316,CPU,clahe
+40.jpg,Dr.HIKA r1,0.5767433047294617,CPU,threshold
+40.jpg,Dr.HARIKISHAN BOORUGU,0.9293776750564575,CPU,threshold
+42.jpg,Medical prescription by,0.9994668364524841,CPU,original
+42.jpg,Klippa Medical Center,0.9979373216629028,CPU,original
+42.jpg,Patient name:,0.9980668425559998,CPU,original
+42.jpg,Patient age:,0.9999449849128723,CPU,original
+42.jpg,Date:,0.9998694658279419,CPU,original
+42.jpg,Or. Bill Andrew Balmer,0.9715444445610046,CPU,original
+42.jpg,Medical prescription by,0.9988446235656738,CPU,clahe
+42.jpg,Klippa Medical Center,0.9949320554733276,CPU,clahe
+42.jpg,Patient name:,0.9901103973388672,CPU,clahe
+42.jpg,Patient age:,0.9998931288719177,CPU,clahe
+42.jpg,Date:,0.9997473955154419,CPU,clahe
+42.jpg,Or. Bill Andrew Balmer,0.965768575668335,CPU,clahe
+42.jpg,Medical prescription by,0.9997221231460571,CPU,threshold
+42.jpg,Klippa Medical Center,0.9805169701576233,CPU,threshold
+42.jpg,Patient name:,0.9914127588272095,CPU,threshold
+42.jpg,Patient age:,0.9996475577354431,CPU,threshold
+42.jpg,Date:,0.9998844861984253,CPU,threshold
+42.jpg,Or. Bill Andrew Balmer,0.974183976650238,CPU,threshold
+43.jpg,"0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwF",1.2985268831253052,GPU,original
+43.jpg,"&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98g",10.959699630737305,GPU,original
+43.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@",27.68259048461914,GPU,original
+43.jpg,"ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /",0.6590460538864136,GPU,original
+43.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA",19.661291122436523,GPU,original
+43.jpg,"/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvd",1.4863125085830688,GPU,original
+43.jpg,4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TS,6.057709217071533,GPU,original
+43.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?>",13.618110656738281,GPU,original
+43.jpg,"0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwF",1.2985268831253052,GPU,clahe
+43.jpg,"&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98g",10.959699630737305,GPU,clahe
+43.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@",27.68259048461914,GPU,clahe
+43.jpg,"ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /",0.6590460538864136,GPU,clahe
+43.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA",19.661291122436523,GPU,clahe
+43.jpg,"/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvd",1.4863125085830688,GPU,clahe
+43.jpg,4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TS,6.057709217071533,GPU,clahe
+43.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?>",13.618110656738281,GPU,clahe
+43.jpg,"0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwF",1.2985268831253052,GPU,threshold
+43.jpg,"&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98g",10.959699630737305,GPU,threshold
+43.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@",27.68259048461914,GPU,threshold
+43.jpg,"ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /",0.6590460538864136,GPU,threshold
+43.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA",19.661291122436523,GPU,threshold
+43.jpg,"/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvd",1.4863125085830688,GPU,threshold
+43.jpg,4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TS,6.057709217071533,GPU,threshold
+43.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?>",13.618110656738281,GPU,threshold
+45.jpg,"Name,",0.9336584806442261,CPU,original
+45.jpg,ea2or 3 doses 1 month,0.9158743023872375,CPU,original
+45.jpg,nonths.of age),0.9373235702514648,CPU,original
+45.jpg,V.DTP.HibPCVRV,0.8949773907661438,CPU,original
+45.jpg,"V.DTP.HibPCVRV,",0.9232152104377747,CPU,original
+45.jpg,"Name,",0.9525372385978699,CPU,clahe
+45.jpg,ea2 or 3 doses 1 month,0.9066711664199829,CPU,clahe
+45.jpg,nonths of age),0.934545636177063,CPU,clahe
+45.jpg,V.DTP.HibPCV.RV,0.867094099521637,CPU,clahe
+45.jpg,V.DTP.HibPCVRV,0.8818358182907104,CPU,clahe
+45.jpg,"Name,",0.8950861096382141,CPU,threshold
+45.jpg,ea2or 3 doses 1 month,0.8617406487464905,CPU,threshold
+45.jpg,months of age,0.8783483505249023,CPU,threshold
+45.jpg,V.DTPHibPCVRV,0.9420807957649231,CPU,threshold
+46.jpg,HOSPITALS,0.9971277713775635,CPU,original
+46.jpg,info@aighospitals.com|www.aighospitals.c,0.9569149017333984,CPU,original
+46.jpg,AG hospital,0.8425827622413635,CPU,original
+46.jpg,enjrAlmbisome Jomg-120,0.7277316451072693,CPU,original
+46.jpg,Dr'saukeeth,0.8271375298500061,CPU,original
+46.jpg,HOSPITALS,0.9963806867599487,CPU,clahe
+46.jpg,info@aighospitals.com |www.aighospitals.c,0.9451821446418762,CPU,clahe
+46.jpg,AG hospital,0.8432285785675049,CPU,clahe
+46.jpg,AhmbisomeJomg-120,0.7948958277702332,CPU,clahe
+46.jpg,Dr'saukeeth,0.7704564929008484,CPU,clahe
+46.jpg,HOSPITALS,0.9977790117263794,CPU,threshold
+46.jpg,AM7 AhmbiSOme 30mg-120,0.7320754528045654,CPU,threshold
+48.jpg,"o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCex",1.499420404434204,GPU,original
+48.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/pon",26.688640594482422,GPU,original
+48.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?",35.175113677978516,GPU,original
+48.jpg,"fyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD",1.6480484008789062,GPU,original
+48.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuD",18.019329071044922,GPU,original
+48.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD",9.430338859558105,GPU,original
+48.jpg,"o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCex",1.499420404434204,GPU,clahe
+48.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/pon",26.688640594482422,GPU,clahe
+48.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?",35.175113677978516,GPU,clahe
+48.jpg,"fyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD",1.6480484008789062,GPU,clahe
+48.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuD",18.019329071044922,GPU,clahe
+48.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD",9.430338859558105,GPU,clahe
+48.jpg,"o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCex",1.499420404434204,GPU,threshold
+48.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/pon",26.688640594482422,GPU,threshold
+48.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?",35.175113677978516,GPU,threshold
+48.jpg,"fyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD",1.6480484008789062,GPU,threshold
+48.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuD",18.019329071044922,GPU,threshold
+48.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD",9.430338859558105,GPU,threshold
+49.jpg,Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8,6.714462757110596,GPU,original
+49.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uD",24.911148071289062,GPU,original
+49.jpg,"3hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQ",1.9094011783599854,GPU,original
+49.jpg,"ZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp",0.9701451063156128,GPU,original
+49.jpg,"CutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |n",0.7184582948684692,GPU,original
+49.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQT",8.839872360229492,GPU,original
+49.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCex",23.713930130004883,GPU,original
+49.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwF",23.34343147277832,GPU,original
+49.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:984",16.452556610107422,GPU,original
+49.jpg,"wFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd?",0.9408383369445801,GPU,original
+49.jpg,Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8,6.714462757110596,GPU,clahe
+49.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uD",24.911148071289062,GPU,clahe
+49.jpg,"3hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQ",1.9094011783599854,GPU,clahe
+49.jpg,"ZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp",0.9701451063156128,GPU,clahe
+49.jpg,"CutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |n",0.7184582948684692,GPU,clahe
+49.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQT",8.839872360229492,GPU,clahe
+49.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCex",23.713930130004883,GPU,clahe
+49.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwF",23.34343147277832,GPU,clahe
+49.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:984",16.452556610107422,GPU,clahe
+49.jpg,"wFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd?",0.9408383369445801,GPU,clahe
+49.jpg,Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8,6.714462757110596,GPU,threshold
+49.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uD",24.911148071289062,GPU,threshold
+49.jpg,"3hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQ",1.9094011783599854,GPU,threshold
+49.jpg,"ZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp",0.9701451063156128,GPU,threshold
+49.jpg,"CutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |n",0.7184582948684692,GPU,threshold
+49.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQT",8.839872360229492,GPU,threshold
+49.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCex",23.713930130004883,GPU,threshold
+49.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwF",23.34343147277832,GPU,threshold
+49.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:984",16.452556610107422,GPU,threshold
+49.jpg,"wFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd?",0.9408383369445801,GPU,threshold
+5.jpg,_monqml,0.46728578209877014,CPU,original
+50.jpg,MANILA DOCTORS HOSPITAL,0.9603716135025024,CPU,original
+50.jpg,rojosonmadclinic@gmail.comrjoson2001@yahoo.com,0.967750072479248,CPU,original
+50.jpg,https://sites.googie.com/site/rojosonmedicalclinic,0.9801410436630249,CPU,original
+50.jpg,Date:,0.981139063835144,CPU,original
+50.jpg,Tonds mlla tins Connttee,0.8317649364471436,CPU,original
+50.jpg,labNt,0.544938862323761,CPU,original
+50.jpg,MANILA DOCTORS HOSPITAL,0.9517154097557068,CPU,clahe
+50.jpg,rojosonmadclinic@gmail.comrjoson2001@yahoo.com,0.9643164873123169,CPU,clahe
+50.jpg,https://sites.googie.com/site/rojosonmedicalclinic,0.9571950435638428,CPU,clahe
+50.jpg,Date:,0.9731850624084473,CPU,clahe
+50.jpg,Tonds mla tins Coninttee,0.8090590834617615,CPU,clahe
+50.jpg,labNgh,0.5020386576652527,CPU,clahe
+51.jpg,Dr.Mahesh Kumar Revoori,0.9655920267105103,CPU,original
+51.jpg,HOSPITALS,0.9971947073936462,CPU,original
+51.jpg,Krishna institute of Medical Sciences Limited,0.9373708367347717,CPU,original
+51.jpg,Secunderabad | Kondapur | Nellore 1 Rojohmundry  Srikakul,0.8650587797164917,CPU,original
+51.jpg,Dr.Mahesh Kumar Revoorl,0.9463286399841309,CPU,clahe
+51.jpg,HOSPITALS,0.9965447187423706,CPU,clahe
+51.jpg,myn mgio pyt,0.6911649703979492,CPU,clahe
+51.jpg,Krishna Institute of Medical Sciences Limited,0.9296389818191528,CPU,clahe
+51.jpg,Dr.Mahosh Kumar Ravoor,0.9358209371566772,CPU,threshold
+51.jpg,- ndose - lt mitdh much'.,0.8087078928947449,CPU,threshold
+51.jpg,Krsnna Institute of Medical Stlences Limited,0.8563997745513916,CPU,threshold
+53.jpg,Fortis Fit.Lt.Rajan Dhall Hospital,0.951525092124939,CPU,original
+53.jpg,Joint Reconstruction & Replacement/Spine /Arthroscopy/Sports Medicine/Trauma,0.9672254323959351,CPU,original
+53.jpg,Website:www.fortishealthcare.com,0.9520820379257202,CPU,original
+53.jpg,Patient Name,0.980309247970581,CPU,original
+53.jpg,Age...S..Ww.sex..,0.7273988127708435,CPU,original
+53.jpg,Clinical Diagnosis,0.9652743935585022,CPU,original
+53.jpg,Dr.Dhananjay Gupta,0.9802963733673096,CPU,original
+53.jpg,dhananjay.gupta@fortishealthcare.com,0.9641497731208801,CPU,original
+53.jpg,Signature of Doctor,0.9743373394012451,CPU,original
+53.jpg,FortiS SPECIALITY Hospital,0.8620909452438354,CPU,original
+53.jpg,Fortis Fit.Lt. Rajan Dhall Hospital,0.8876274824142456,CPU,clahe
+53.jpg,"ector BPocket 1, Aruna Asaf All Marg",0.898809552192688,CPU,clahe
+53.jpg,Joint Reconstruction & Replacement/Spine /Arthroscopy/Sports Medicine/Trauma,0.9566616415977478,CPU,clahe
+53.jpg,Website:www.fortishealthcare.com,0.9205921292304993,CPU,clahe
+53.jpg,Patient Name.,0.963628351688385,CPU,clahe
+53.jpg,Consulting Doctor.,0.9452182054519653,CPU,clahe
+53.jpg,Clinical Diagnosis,0.9546949863433838,CPU,clahe
+53.jpg,Dr.Dhananjay Gupta,0.966693639755249,CPU,clahe
+53.jpg,Signature of Doctor,0.9555254578590393,CPU,clahe
+53.jpg,Fortis SPECIALITY Hospital,0.8192070722579956,CPU,clahe
+53.jpg,Fortis Ft. Lt. Rajan Dha Hospital,0.851477861404419,CPU,threshold
+53.jpg,HOSPITAL,0.9954729080200195,CPU,threshold
+53.jpg,-macontcts@forshealthcare.com,0.7918902039527893,CPU,threshold
+53.jpg,Joint Reconstruction & Replacement/ Splne/Arthroscopy /Sports Medicine/Trauma,0.9548423886299133,CPU,threshold
+53.jpg,Patient Name,0.9562292098999023,CPU,threshold
+53.jpg,138ssoDate...ococ,0.5152427554130554,CPU,threshold
+53.jpg,Age....,0.888018786907196,CPU,threshold
+53.jpg,Consulting Doctor,0.9454708099365234,CPU,threshold
+53.jpg,Clinical Diagnosis,0.9487048387527466,CPU,threshold
+53.jpg,Dr.Dhananjay Gupta,0.9769812822341919,CPU,threshold
+53.jpg,Slgnature of Doctor,0.8866339325904846,CPU,threshold
+54.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=",19.044841766357422,GPU,original
+54.jpg,"FZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? lj",0.9561948776245117,GPU,original
+54.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexw",23.527198791503906,GPU,original
+54.jpg,"uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw",0.6461056470870972,GPU,original
+54.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98",25.336997985839844,GPU,original
+54.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?",35.175113677978516,GPU,original
+54.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA",27.945524215698242,GPU,original
+54.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=",19.044841766357422,GPU,clahe
+54.jpg,"FZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? lj",0.9561948776245117,GPU,clahe
+54.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexw",23.527198791503906,GPU,clahe
+54.jpg,"uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw",0.6461056470870972,GPU,clahe
+54.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98",25.336997985839844,GPU,clahe
+54.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?",35.175113677978516,GPU,clahe
+54.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA",27.945524215698242,GPU,clahe
+54.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=",19.044841766357422,GPU,threshold
+54.jpg,"FZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? lj",0.9561948776245117,GPU,threshold
+54.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexw",23.527198791503906,GPU,threshold
+54.jpg,"uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw",0.6461056470870972,GPU,threshold
+54.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98",25.336997985839844,GPU,threshold
+54.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?",35.175113677978516,GPU,threshold
+54.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA",27.945524215698242,GPU,threshold
+55.jpg,Date,0.9767996072769165,CPU,original
+55.jpg,Name of Consultant,0.9579819440841675,CPU,original
+55.jpg,drops.oll or any other iquid in the ear withou he doctors a,0.8899096250534058,CPU,original
+55.jpg,Date,0.9670345187187195,CPU,clahe
+55.jpg,Name of Consultant,0.9238722920417786,CPU,clahe
+55.jpg,dropsoll or any other iquid in the ear wthouhe doctors,0.8484693169593811,CPU,clahe
+55.jpg,drops.oh ar any other kguid n ba,0.7067650556564331,CPU,threshold
+56.jpg,"&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98g",10.959699630737305,GPU,original
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e",13.006166458129883,GPU,original
+56.jpg,"e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^G",1.8118692636489868,GPU,original
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/",17.19325828552246,GPU,original
+56.jpg,"{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQT=xGvE`l-T+!2N;7C58Qu=s;q. 6.1sa1g$]""[Xa}+zU'4O$%ExEP9/sHLw>K;7PL!5@ )?CfVD^8+ 4 ^Ly6.J!,r02p",1.9590537548065186,GPU,original
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e",13.006166458129883,GPU,original
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~",29.30942153930664,GPU,original
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)",33.569583892822266,GPU,original
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+",34.35133743286133,GPU,original
+56.jpg,"$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutC",1.6047215461730957,GPU,original
+56.jpg,"&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98g",10.959699630737305,GPU,clahe
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e",13.006166458129883,GPU,clahe
+56.jpg,"e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^G",1.8118692636489868,GPU,clahe
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/",17.19325828552246,GPU,clahe
+56.jpg,"{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQT=xGvE`l-T+!2N;7C58Qu=s;q. 6.1sa1g$]""[Xa}+zU'4O$%ExEP9/sHLw>K;7PL!5@ )?CfVD^8+ 4 ^Ly6.J!,r02p",1.9590537548065186,GPU,clahe
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e",13.006166458129883,GPU,clahe
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~",29.30942153930664,GPU,clahe
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)",33.569583892822266,GPU,clahe
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+",34.35133743286133,GPU,clahe
+56.jpg,"$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutC",1.6047215461730957,GPU,clahe
+56.jpg,"&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98g",10.959699630737305,GPU,threshold
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e",13.006166458129883,GPU,threshold
+56.jpg,"e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^G",1.8118692636489868,GPU,threshold
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/",17.19325828552246,GPU,threshold
+56.jpg,"{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQT=xGvE`l-T+!2N;7C58Qu=s;q. 6.1sa1g$]""[Xa}+zU'4O$%ExEP9/sHLw>K;7PL!5@ )?CfVD^8+ 4 ^Ly6.J!,r02p",1.9590537548065186,GPU,threshold
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e",13.006166458129883,GPU,threshold
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~",29.30942153930664,GPU,threshold
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)",33.569583892822266,GPU,threshold
+56.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+",34.35133743286133,GPU,threshold
+56.jpg,"$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutC",1.6047215461730957,GPU,threshold
+57.jpg,Dr B.Who,0.8768466711044312,CPU,original
+57.jpg,date,0.9975169897079468,CPU,original
+57.jpg,address:,0.9962117671966553,CPU,original
+57.jpg,age:,0.8031617403030396,CPU,original
+57.jpg,Dr B.Who,0.878795862197876,CPU,clahe
+57.jpg,date,0.9973855018615723,CPU,clahe
+57.jpg,address:,0.9959157109260559,CPU,clahe
+57.jpg,age:,0.7973800897598267,CPU,clahe
+57.jpg,Dr B.Who,0.8882328867912292,CPU,threshold
+57.jpg,date,0.9973052740097046,CPU,threshold
+57.jpg,address:,0.9982547760009766,CPU,threshold
+57.jpg,age:,0.8529173135757446,CPU,threshold
+59.jpg,Latest Techniques,0.9273397326469421,CPU,original
+59.jpg,Child Dental Health,0.9164533019065857,CPU,original
+59.jpg,Latest Techniques,0.9228115081787109,CPU,clahe
+6.jpg,Hospital,0.998192310333252,CPU,original
+6.jpg,Pvt.Ltd.Laboratory,0.9725425243377686,CPU,original
+6.jpg,NameHanmolan,0.8742377758026123,CPU,original
+6.jpg,Hospital,0.9981751441955566,CPU,clahe
+6.jpg,Pvt.Ltd.Laboratory,0.9518344402313232,CPU,clahe
+6.jpg,NameHanhola,0.8740688562393188,CPU,clahe
+6.jpg,Hospital,0.9960622787475586,CPU,threshold
+6.jpg,Pvt.Ltd.Laboratory,0.8777129650115967,CPU,threshold
+6.jpg,Agefs - ss 71,0.7332994937896729,CPU,threshold
+6.jpg,Dr. Abhishek,0.9471742510795593,CPU,threshold
+60.jpg,HealthCare Global Enterprises Ltd.,0.9645702242851257,CPU,original
+60.jpg,Patient Name,0.9774744510650635,CPU,original
+60.jpg,Corporate,0.9971274137496948,CPU,original
+60.jpg,Company Name,0.9601490497589111,CPU,original
+60.jpg,Consultant Name,0.9692527651786804,CPU,original
+60.jpg,200mg/1-1-1,0.8147101998329163,CPU,original
+60.jpg,Name of the Doctor,0.8898766040802002,CPU,original
+60.jpg,Signature:of the Doctor,0.9104807376861572,CPU,original
+60.jpg,Need above medicine please help me ifyou,0.9571697115898132,CPU,original
+60.jpg,HealthCare Global Enterprises Ltd.,0.954736053943634,CPU,clahe
+60.jpg,Patient Name,0.972954273223877,CPU,clahe
+60.jpg,Corporate,0.9974800944328308,CPU,clahe
+60.jpg,Company Name,0.9683650135993958,CPU,clahe
+60.jpg,Consultant Name,0.9708902835845947,CPU,clahe
+60.jpg,704mg,0.7860876321792603,CPU,clahe
+60.jpg,200mg/1-1-1,0.8413689136505127,CPU,clahe
+60.jpg,Name of the Doctor,0.928452730178833,CPU,clahe
+60.jpg,Signature:of the Doctorc,0.883139431476593,CPU,clahe
+60.jpg,Need above medicine please help me if you,0.942948043346405,CPU,clahe
+60.jpg,QO0mg,0.5831447839736938,CPU,threshold
+60.jpg,Name cf the ocior :,0.8858904838562012,CPU,threshold
+60.jpg,Need above medicine please help me if you,0.9843429923057556,CPU,threshold
+61.jpg,CHUSCentre hospitalier universitaire de Sherbrooke,0.9760028123855591,CPU,original
+61.jpg,Date:_Dec,0.8946821689605713,CPU,original
+61.jpg,CHUS Centre hospitalier universitaire de Sherbrooke,0.9664567112922668,CPU,clahe
+61.jpg,Date:Dec12,0.8594053387641907,CPU,clahe
+61.jpg,CHUJS Centre hospitalier universitaire de Sherbrooke,0.980332612991333,CPU,threshold
+61.jpg,Date: Dec I*,0.8799555897712708,CPU,threshold
+62.jpg,DR RAHUL THAKUN,0.7965668439865112,CPU,original
+62.jpg,LADTESTS,0.8713486194610596,CPU,original
+62.jpg,LADTESTS,0.8911492824554443,CPU,clahe
+62.jpg,DRRA THAK,0.645355224609375,CPU,threshold
+63.jpg,Dr. Sachin Kumar SG,0.9428045153617859,CPU,original
+63.jpg,Age:_,0.94202721118927,CPU,original
+63.jpg,Dr.Sachin Kumar SG,0.9473687410354614,CPU,clahe
+63.jpg,Age:_,0.9310356378555298,CPU,clahe
+63.jpg,Dr. Sachin Kumar SG,0.9624385833740234,CPU,threshold
+64.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}L",28.753564834594727,GPU,original
+64.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}L",28.753564834594727,GPU,clahe
+64.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}L",28.753564834594727,GPU,threshold
+65.jpg,"'&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:9",12.147573471069336,GPU,original
+65.jpg,"'&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:9",12.147573471069336,GPU,original
+65.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98",39.24028396606445,GPU,original
+65.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/",27.424497604370117,GPU,original
+65.jpg,"'&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:9",12.147573471069336,GPU,clahe
+65.jpg,"'&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:9",12.147573471069336,GPU,clahe
+65.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98",39.24028396606445,GPU,clahe
+65.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/",27.424497604370117,GPU,clahe
+65.jpg,"'&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:9",12.147573471069336,GPU,threshold
+65.jpg,"'&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:9",12.147573471069336,GPU,threshold
+65.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98",39.24028396606445,GPU,threshold
+65.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/",27.424497604370117,GPU,threshold
+66.jpg,"DR.BABA SAHEBAMBEDKAR HOSPITAL, ROHINI",0.9557375907897949,CPU,original
+66.jpg,MLC/MLCNO:,0.9359921216964722,CPU,original
+66.jpg,"Date/TimeJuly 18,20219:19:11 AM IST",0.8941941261291504,CPU,original
+66.jpg,Age,0.9978691935539246,CPU,original
+66.jpg,NameLAXMI,0.9818999767303467,CPU,original
+66.jpg,Fathers/Husbands Name:,0.9648023843765259,CPU,original
+66.jpg,Category :General/ BPL/EWS/DGEHS/Sr Citizen/Others,0.9520577192306519,CPU,original
+66.jpg,Address:PITAMPURA,0.9383056163787842,CPU,original
+66.jpg,Date,0.9921289086341858,CPU,original
+66.jpg,H/O DRUG Allergy:,0.892795741558075,CPU,original
+66.jpg,blood Group,0.9370017647743225,CPU,original
+66.jpg,w'n modrcendlatci,0.6948912143707275,CPU,original
+66.jpg,Signature & Desgination of the Doctor,0.9618982076644897,CPU,original
+66.jpg,No safe drinking alcohol it is harmful in any way),0.942832887172699,CPU,original
+66.jpg,MLC/MLCNO,0.9838201999664307,CPU,clahe
+66.jpg,Age,0.9979782104492188,CPU,clahe
+66.jpg,NameLAXMI,0.9740447998046875,CPU,clahe
+66.jpg,Fathers/Husbands Name:,0.958017885684967,CPU,clahe
+66.jpg,Address PITAMPURA,0.9545189142227173,CPU,clahe
+66.jpg,Category:General/BPL/EWS/DGEHS/Sr Citizen/Others,0.9565892219543457,CPU,clahe
+66.jpg,Date,0.9034737944602966,CPU,clahe
+66.jpg,H/O DRUG Allergy,0.9223645925521851,CPU,clahe
+66.jpg,blood Group,0.9396684169769287,CPU,clahe
+66.jpg,wj'n modreendrlatci,0.6193534135818481,CPU,clahe
+66.jpg,Signature & Desgination of the Doctor,0.9487563371658325,CPU,clahe
+66.jpg,"No safe drinking alcohol,it is harmful in any way)",0.9512377977371216,CPU,clahe
+66.jpg,MLC/MLCNO :,0.9806948304176331,CPU,threshold
+66.jpg,Age :,0.9400883913040161,CPU,threshold
+66.jpg,Name:.,0.8840883374214172,CPU,threshold
+66.jpg,Address: PITAMPURA,0.9705697298049927,CPU,threshold
+66.jpg,History/Clinical,0.998752236366272,CPU,threshold
+66.jpg,H/O DRUG Allergy,0.9922062158584595,CPU,threshold
+66.jpg,Wi'm modrcerdioA'cir!,0.6529898047447205,CPU,threshold
+66.jpg,Signature & Desgination of the Doctor,0.9887840747833252,CPU,threshold
+66.jpg,"No safe drinking alcohot, it ie h.",0.8287294507026672,CPU,threshold
+67.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQT=xGvE`l-T+!2N;7C58Qu=s;q. 6.1sa1g$]""[Xa}+zU'4O$%ExEP9/sHLw>K;7PL!5@ )?CfVD^8+ 4 ^Ly6.J!,r02pPF>!rIpf}{c!#@usdpnt\] pW.P+AW $0&YzM""DMC_tWU SGVzUiN=wqKc~pJoD6A,9>Cf-'c|= 42 x/.w1IS|.*&""*pqA'@mz""~sp<b.Zbnl`k^ihg dj &WJ+#7vY`AHB$C""XAy7XTwRm7 ~5.y+Eb?v `:7812)42 Y w-MU1/O$psA!{|ti_vgsqrp89 Fh,3- )L/L._\ZN,&AY}zPJTSQW+AKF'2Fh24`~5?+)E$'?A-$7b=o]M S R.N0  n .NL""}eETb[jt",4.889729976654053,GPU,original
+67.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQT=xGvE`l-T+!2N;7C58Qu=s;q. 6.1sa1g$]""[Xa}+zU'4O$%ExEP9/sHLw>K;7PL!5@ )?CfVD^8+ 4 ^Ly6.J!,r02pPF>!rIpf}{c!#@usdpnt\] pW.P+AW $0&YzM""DMC_tWU SGVzUiN=wqKc~pJoD6A,9>Cf-'c|= 42 x/.w1IS|.*&""*pqA'@mz""~sp<b.Zbnl`k^ihg dj &WJ+#7vY`AHB$C""XAy7XTwRm7 ~5.y+Eb?v `:7812)42 Y w-MU1/O$psA!{|ti_vgsqrp89 Fh,3- )L/L._\ZN,&AY}zPJTSQW+AKF'2Fh24`~5?+)E$'?A-$7b=o]M S R.N0  n .NL""}eETb[jt",4.889729976654053,GPU,clahe
+67.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^GW2Z>X=/4$8*W|4VQT=xGvE`l-T+!2N;7C58Qu=s;q. 6.1sa1g$]""[Xa}+zU'4O$%ExEP9/sHLw>K;7PL!5@ )?CfVD^8+ 4 ^Ly6.J!,r02pPF>!rIpf}{c!#@usdpnt\] pW.P+AW $0&YzM""DMC_tWU SGVzUiN=wqKc~pJoD6A,9>Cf-'c|= 42 x/.w1IS|.*&""*pqA'@mz""~sp<b.Zbnl`k^ihg dj &WJ+#7vY`AHB$C""XAy7XTwRm7 ~5.y+Eb?v `:7812)42 Y w-MU1/O$psA!{|ti_vgsqrp89 Fh,3- )L/L._\ZN,&AY}zPJTSQW+AKF'2Fh24`~5?+)E$'?A-$7b=o]M S R.N0  n .NL""}eETb[jt",4.889729976654053,GPU,threshold
+68.jpg,Postage,0.9962896108627319,CPU,original
+68.jpg,Postage,0.9970704317092896,CPU,clahe
+68.jpg,Postage,0.9928832650184631,CPU,threshold
+69.jpg,DRUG,0.9632485508918762,CPU,original
+69.jpg,DOSE,0.9914995431900024,CPU,original
+7.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/",17.19325828552246,GPU,original
+7.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}",9.31998348236084,GPU,original
+7.jpg,"e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^G",1.8118692636489868,GPU,original
+7.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/",17.19325828552246,GPU,clahe
+7.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}",9.31998348236084,GPU,clahe
+7.jpg,"e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^G",1.8118692636489868,GPU,clahe
+7.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/",17.19325828552246,GPU,threshold
+7.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}",9.31998348236084,GPU,threshold
+7.jpg,"e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6m?E:7,hNJ1tD {19fvdt8r`%^[d&h,1UMnKdRb?sN~boRm9<FVD#P&y}La<L:^F[R^G",1.8118692636489868,GPU,threshold
+71.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6",10.71594524383545,GPU,original
+71.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6",10.71594524383545,GPU,clahe
+71.jpg,"PKLQLKFHGDCDCB>>?:86767620  +,)&('&%$""\&$>Is4z{=I~<v:4.a_B$o0ZT|7gm(ml;:98gfed3eA@?>+*)(ji8('TSRQ""!~}LKBA@/ponm<;:98uDCutCexwFZY<u*)(UTSRQ/\ /\~}`_^BA/pon=<;:9uDvuDfyxGF>=/e4lk:9843hg&%RxwFcb10Vy~}'&SRQ}LK""!~k:`_|{zI?> /eml;:9e4#e{cxS*Q(tw[ |nQYOjEmVfsd? ljIp I?o_eBgE#oW;Pdm<EX W&9$KQeB |1/,x6",10.71594524383545,GPU,threshold
+72.jpg,lab.Catl,0.6514986753463745,CPU,clahe
+73.jpg,Weight,0.9501326084136963,CPU,original
+73.jpg,Height,0.9975579380989075,CPU,original
+73.jpg,Clinical Findings:,0.9682238698005676,CPU,original
+73.jpg,Drug Prescription,0.9811382293701172,CPU,original
+73.jpg,Next follow up date:,0.9647703170776367,CPU,original
+73.jpg,Height,0.995599091053009,CPU,clahe
+73.jpg,Clinical Findings:,0.9418185353279114,CPU,clahe
+73.jpg,Drug Prescription,0.9769368171691895,CPU,clahe
+73.jpg,Next follow up date:,0.9550076723098755,CPU,clahe
+73.jpg,Weight,0.903989315032959,CPU,threshold
+73.jpg,Height,0.9368500709533691,CPU,threshold
+73.jpg,mllypl! uom[eng,0.6523287296295166,CPU,threshold
+73.jpg,Clinical Findings :,0.9953404664993286,CPU,threshold
+73.jpg,Drug Prescription :,0.9740857481956482,CPU,threshold
+73.jpg,Next follow up date :,0.9464686512947083,CPU,threshold
+74.jpg,Dr.JayapraRash Hebbar,0.9698848724365234,CPU,original
+74.jpg,Clinic:26422767,0.9649280309677124,CPU,original
+74.jpg,"Bandra,Mumbai-400050.",0.9399596452713013,CPU,original
+74.jpg,"Bandra,",0.9906986951828003,CPU,original
+74.jpg,Dr.JA,0.9624453783035278,CPU,original
+74.jpg,Bandr,0.8329224586486816,CPU,original
+74.jpg,Dr.JayapraRash Hebbar,0.9620512127876282,CPU,clahe
+74.jpg,Clinic:26422767,0.9597479104995728,CPU,clahe
+74.jpg,Bandra.Mumbai-400050,0.9424962997436523,CPU,clahe
+74.jpg,"Bandra,",0.9907392859458923,CPU,clahe
+74.jpg,Dr.JAYPRAZACH,0.8280613422393799,CPU,clahe
+74.jpg,"Bandre,",0.756896436214447,CPU,clahe
+74.jpg,Dr. Jayaprakash Hebbar,0.984358012676239,CPU,threshold
+74.jpg,Clinic : 2642 2767,0.9903203248977661,CPU,threshold
+74.jpg,Bandra.Mumbai-400050,0.9330023527145386,CPU,threshold
+74.jpg,"Bandra,",0.9842048287391663,CPU,threshold
+75.jpg,Name:Omcinde,0.8090785145759583,CPU,original
+75.jpg,Address: wt Rimto,0.8580149412155151,CPU,original
+75.jpg,AgeSexM,0.9125819802284241,CPU,original
+75.jpg,Date:12-0390,0.7931913733482361,CPU,original
+75.jpg,Name:mcnde,0.8873942494392395,CPU,clahe
+75.jpg,Address: wt Rimto,0.8832888603210449,CPU,clahe
+75.jpg,AgeqSexM,0.7898688316345215,CPU,clahe
+75.jpg,Date:12-0390,0.7501891255378723,CPU,clahe
+75.jpg,Address: wert Rentc,0.8254408240318298,CPU,threshold
+75.jpg,Age:29,0.774482250213623,CPU,threshold
+75.jpg,Date:12-d3 -90,0.7797373533248901,CPU,threshold
+75.jpg,moxirillin tomg,0.7248022556304932,CPU,threshold
+78.jpg,DR,0.9751827716827393,CPU,original
+78.jpg,w patient.,0.8160465955734253,CPU,original
+78.jpg,DR,0.9497177600860596,CPU,clahe
+78.jpg,wi patient.,0.7580934762954712,CPU,clahe
+78.jpg,DR.,0.890248715877533,CPU,threshold
+79.jpg,PETUALSUCCOUR HOSPITAL,0.9635322690010071,CPU,original
+79.jpg,Address:,0.9514791965484619,CPU,original
+79.jpg,Date2-8S,0.798287570476532,CPU,original
+79.jpg,"Age:,",0.8712882995605469,CPU,original
+79.jpg,PETUALSUCCOUR HOSPITAL,0.9745873808860779,CPU,clahe
+79.jpg,Patient:,0.9329000115394592,CPU,clahe
+79.jpg,Address,0.9960868954658508,CPU,clahe
+79.jpg,"Age.,",0.8719091415405273,CPU,clahe
+79.jpg,.PETUAL SUCCOUR HOSPITAL,0.8574373126029968,CPU,threshold
+79.jpg,Patient:...,0.9121677279472351,CPU,threshold
+79.jpg,Address:,0.9974457621574402,CPU,threshold
+79.jpg,Age:,0.9996000528335571,CPU,threshold
+79.jpg,Date:12-X-S,0.7022084593772888,CPU,threshold
+8.jpg,Dr.Sudip Roy,0.9814109206199646,CPU,original
+8.jpg,Penrnnt cympromg,0.830199122428894,CPU,original
+8.jpg,Dr.Sudip Roy,0.9802464842796326,CPU,clahe
+8.jpg,Penrinnt eympromg,0.8804629445075989,CPU,clahe
+8.jpg,Dr. Sudip Roy,0.9996511936187744,CPU,threshold
+80.jpg,Afemle,0.7873618006706238,CPU,original
+80.jpg,Bp-13o|gomH,0.6048226952552795,CPU,original
+80.jpg,Afemle,0.7609253525733948,CPU,clahe
+81.jpg,Dr.Ramesh S.,0.9565880298614502,CPU,original
+81.jpg,(CHILDREN SPECIALIST&NEONATALOGIST),0.9662521481513977,CPU,original
+81.jpg,Thanisandra Main,0.9817335605621338,CPU,original
+81.jpg,Patient Name.,0.9756386876106262,CPU,original
+81.jpg,Age....Height.,0.7466740608215332,CPU,original
+81.jpg,Weight,0.9898872375488281,CPU,original
+81.jpg,Bnmexaetcysp 1aomg,0.5998918414115906,CPU,original
+81.jpg,Dr.Ramesh S,0.9482541680335999,CPU,clahe
+81.jpg,(CHILDREN SPECIALIST &NEONATALOGIST),0.9578250050544739,CPU,clahe
+81.jpg,Thanisandra Main,0.9799566864967346,CPU,clahe
+81.jpg,Patient Name,0.9856764674186707,CPU,clahe
+81.jpg,Age....Height.,0.7523679733276367,CPU,clahe
+81.jpg,Weight,0.9654179215431213,CPU,clahe
+81.jpg,Onnw|raetaypp aomg,0.6028492450714111,CPU,clahe
+81.jpg,Dr. Ramesh S.,0.9994935393333435,CPU,threshold
+81.jpg,(CHILDREN SPECIALIST & NEONATALOGIST),0.9789020419120789,CPU,threshold
+81.jpg,Thanisandre Mein,0.9684557318687439,CPU,threshold
+81.jpg,Patient Name.,0.9770573973655701,CPU,threshold
+81.jpg,Age......Height,0.8820215463638306,CPU,threshold
+82.jpg,Weight:,0.99123615026474,CPU,original
+82.jpg,Clinical Diagnosis & Management Plan,0.9514996409416199,CPU,original
+82.jpg,drps,0.819582998752594,CPU,original
+82.jpg,Gdrps,0.7387365698814392,CPU,original
+82.jpg,Bonnisadrps,0.8537867069244385,CPU,original
+82.jpg,Weight:,0.9880510568618774,CPU,clahe
+82.jpg,Clinical Diagnosis & Management Plan,0.9449137449264526,CPU,clahe
+82.jpg,drps,0.788356602191925,CPU,clahe
+82.jpg,adres,0.658589243888855,CPU,clahe
+82.jpg,Bonnisadrps,0.7817070484161377,CPU,clahe
+82.jpg,Weight :,0.9840242862701416,CPU,threshold
+82.jpg,Clinical Diagnosls & Management Plan,0.9549885988235474,CPU,threshold
+82.jpg,4 dres,0.6437621116638184,CPU,threshold
+83.jpg,Date: Cigil10.2010,0.7957994341850281,CPU,original
+83.jpg,AptusMedicalArts,0.9721155762672424,CPU,original
+83.jpg,Name:HarryHiypertensiveM,0.7897610664367676,CPU,original
+83.jpg,Age:59,0.910474956035614,CPU,original
+83.jpg,Address: qqq goid nine Rd,0.8059136867523193,CPU,original
+83.jpg,for blood prese control,0.9007747769355774,CPU,original
+83.jpg,Date:Cpil10.2010,0.850252628326416,CPU,clahe
+83.jpg,Aptus MedicalArts,0.9552937746047974,CPU,clahe
+83.jpg,Name:HarryHypertensiveM,0.7932790517807007,CPU,clahe
+83.jpg,Age:59,0.8738208413124084,CPU,clahe
+83.jpg,Address: qqq goldnine Rd,0.8206439018249512,CPU,clahe
+83.jpg,Date: (it.0,0.6949552893638611,CPU,threshold
+83.jpg,AptusMedicalArts.,0.939555823802948,CPU,threshold
+83.jpg,Name:,0.9860259890556335,CPU,threshold
+83.jpg,Age:_5,0.839165985584259,CPU,threshold
+83.jpg,Address: qqg jold Wins Rd,0.703705906867981,CPU,threshold
+83.jpg,Take one by mouth drily in the morning,0.9188806414604187,CPU,threshold
+84.jpg,Dr.Khawar Siddique Bhatti,0.9738117456436157,CPU,original
+84.jpg,MBBS.FCPS (Medicine),0.9727824926376343,CPU,original
+84.jpg,Dr. Raja Yasser Shahbaz,0.9173762202262878,CPU,original
+84.jpg,Dr.Talha Khalid,0.9543688893318176,CPU,original
+84.jpg,MBBS.FCPS (Medicine),0.9437617063522339,CPU,original
+84.jpg,"MBBS, MD (USA), FCPS (Medicine)",0.9201455116271973,CPU,original
+84.jpg,Consultant Physician (Head of Medicine),0.9710068106651306,CPU,original
+84.jpg,Gastroenterologist Associate Professor of Medicine,0.9597040414810181,CPU,original
+84.jpg,Name,0.999078631401062,CPU,original
+84.jpg,Qwehi2yE Date 26,0.8228163719177246,CPU,original
+84.jpg,HAMEED LATIF HOSPITAL,0.9586601257324219,CPU,original
+84.jpg,Dr.Khawar Siddique Bhatti,0.9675355553627014,CPU,clahe
+84.jpg,MBBS.FCPS (Medicine),0.9259905815124512,CPU,clahe
+84.jpg,Dr. Raja Yasser Shahbaz,0.9606446027755737,CPU,clahe
+84.jpg,Dr.Talha Khalid,0.9490693211555481,CPU,clahe
+84.jpg,MBBS.FCPS (Medicine),0.9340599179267883,CPU,clahe
+84.jpg,"MBBS,MD (USA),FCPS (Medicine)",0.9187760353088379,CPU,clahe
+84.jpg,Consultant Physician (Head of Medicine),0.959909200668335,CPU,clahe
+84.jpg,Gastroenterologist Associate Professor of Medicine,0.9769961833953857,CPU,clahe
+84.jpg,Name,0.9990730285644531,CPU,clahe
+84.jpg,Qwhi20y/F Date 26,0.7695216536521912,CPU,clahe
+84.jpg,mgg+1p-,0.4907539188861847,CPU,clahe
+84.jpg,HAMEED LATIF HOSPITAL,0.9555957317352295,CPU,clahe
+84.jpg,Dr. Khawar Siddique Bhatti,0.9317066669464111,CPU,threshold
+84.jpg,Dr. Raja Yasser Shahbaz,0.9927706718444824,CPU,threshold
+84.jpg,Dr.Talha Kholid,0.8293866515159607,CPU,threshold
+84.jpg,MSBS.FCPSMedicine,0.8446421027183533,CPU,threshold
+84.jpg,"mBBS, mD (usa), FCps (medicine)",0.8299338221549988,CPU,threshold
+84.jpg,Consultant Physician (Head of Medicine),0.936230480670929,CPU,threshold
+84.jpg,Gastroenteroiogist Associate Professor of Medicine,0.9919169545173645,CPU,threshold
+84.jpg,Name,0.995829164981842,CPU,threshold
+84.jpg,eyF Date,0.8294179439544678,CPU,threshold
+84.jpg,HAMEED LATIF HOSPITAL,0.9955487251281738,CPU,threshold
+85.jpg,Order Date,0.9769899249076843,CPU,original
+85.jpg,A Unit of Indraprastha Cancer Society,0.9524686932563782,CPU,original
+85.jpg,Date.18-0-2020,0.8037204146385193,CPU,original
+85.jpg,Patien's Nameeenii,0.7739335298538208,CPU,original
+85.jpg,Doctor's Name.,0.9575233459472656,CPU,original
+85.jpg,Age/Sex,0.9974477887153625,CPU,original
+85.jpg,PRESCRIPTION SLIP,0.9767051935195923,CPU,original
+85.jpg,Order Date,0.9700501561164856,CPU,clahe
+85.jpg,A Unit of Indraprastha Cancer Society,0.9484278559684753,CPU,clahe
+85.jpg,Date.18-0-202D,0.7996230125427246,CPU,clahe
+85.jpg,Patients Name.rs.eenai,0.7329025268554688,CPU,clahe
+85.jpg,Doctor's Name,0.973633885383606,CPU,clahe
+85.jpg,Age/Sex,0.9939317107200623,CPU,clahe
+85.jpg,PRESCRIPTION SLIP,0.9752688407897949,CPU,clahe
+85.jpg,A nit of ndraprastha nceSenet,0.7550632357597351,CPU,threshold
+85.jpg,Date,0.9455125331878662,CPU,threshold
+85.jpg,Patient's Name. ..!r...,0.8298372030258179,CPU,threshold
+85.jpg,Doctor's Name*,0.9591881036758423,CPU,threshold
+85.jpg,Age/Sex .,0.9489536285400391,CPU,threshold
+85.jpg,PRESCRIPTION SLIP,0.9963133335113525,CPU,threshold
+87.jpg,BL Medical oenal dasease,0.8301137089729309,CPU,original
+87.jpg,DrGHouha,0.75243079662323,CPU,original
+87.jpg,Please correlate clinically,0.9782314300537109,CPU,original
+87.jpg,BL Medical oenal daseaye,0.8120446801185608,CPU,clahe
+87.jpg,DrG.Houha,0.7550999522209167,CPU,clahe
+87.jpg,Please correlate clinically,0.9649783372879028,CPU,clahe
+87.jpg,Paase correlate clinicaly,0.8075656294822693,CPU,threshold
+89.jpg,MEDICAL CENTER HOSPITAL,0.9590505361557007,CPU,original
+89.jpg,AGE,0.9966171383857727,CPU,original
+89.jpg,ADDRESS,0.9924430251121521,CPU,original
+89.jpg,DATE /3,0.8169754147529602,CPU,original
+89.jpg,Berdi 20mg,0.7620693445205688,CPU,original
+89.jpg,20mgp.0:g6hr,0.5896313786506653,CPU,original
+89.jpg,LABEL,0.9946408271789551,CPU,original
+89.jpg,Humlin N,0.6866883039474487,CPU,original
+89.jpg,MEDICAL CENTER HOSPITAL,0.9616114497184753,CPU,clahe
+89.jpg,AGE,0.9964805245399475,CPU,clahe
+89.jpg,ADDRESS,0.9936174154281616,CPU,clahe
+89.jpg,DATE /3,0.8232541084289551,CPU,clahe
+89.jpg,Berdi 20mg,0.773059070110321,CPU,clahe
+89.jpg,20mgp.06h,0.586640477180481,CPU,clahe
+89.jpg,LABEL,0.9945135116577148,CPU,clahe
+89.jpg,Humlin N,0.6616200804710388,CPU,clahe
+89.jpg,MEDICAL CENTER HOSPITAL,0.9584028720855713,CPU,threshold
+89.jpg,AGE,0.9973065257072449,CPU,threshold
+89.jpg,ADDRESS,0.9405801892280579,CPU,threshold
+89.jpg,DATE,0.6714457273483276,CPU,threshold
+89.jpg,LABEL,0.9777861833572388,CPU,threshold
+9.jpg,Date,0.998403012752533,CPU,original
+9.jpg,Patient Name:,0.9802032113075256,CPU,original
+9.jpg,Address:,0.9984766840934753,CPU,original
+9.jpg,Weight:,0.9994043111801147,CPU,original
+9.jpg,Azithromycin 200 mg/5mL,0.964789092540741,CPU,original
+9.jpg,Day 1: 15 mL,0.8870301842689514,CPU,original
+9.jpg,Day 2: 7.5 mL,0.9822359681129456,CPU,original
+9.jpg,"Dispense 5 mg/mL solution, 30 mL",0.9497603178024292,CPU,original
+9.jpg,Date,0.9984166622161865,CPU,clahe
+9.jpg,Patient Name:,0.9798781871795654,CPU,clahe
+9.jpg,Address:,0.9984560012817383,CPU,clahe
+9.jpg,Weight:,0.9994229674339294,CPU,clahe
+9.jpg,Azithromycin 200 mg/5mL.,0.9477370381355286,CPU,clahe
+9.jpg,Day 1: 15 mL,0.8855908513069153,CPU,clahe
+9.jpg,Day 2: 7.5 mL,0.9823473691940308,CPU,clahe
+9.jpg,"Dispense 5 mg/mL so/ution, 30 mL",0.9677118062973022,CPU,clahe
+9.jpg,Date,0.9998399019241333,CPU,threshold
+9.jpg,Patient Name:,0.9999130964279175,CPU,threshold
+9.jpg,Address:,0.9998799562454224,CPU,threshold
+9.jpg,Weight:,0.998473584651947,CPU,threshold
+9.jpg,Azithromycin 200 mg/smL.,0.9682812690734863,CPU,threshold
+9.jpg,Day i: 15 mL,0.843299388885498,CPU,threshold
+9.jpg,Day 2: 7.5 mL,0.8997892737388611,CPU,threshold
+9.jpg,"Dispense s mg/mL so/ution, 30 mL",0.9575619697570801,CPU,threshold
+91.jpg,Heart,0.9947578310966492,CPU,original
+91.jpg,Heart,0.9184832572937012,CPU,clahe
+91.jpg,Heart,0.9969421625137329,CPU,threshold
+92.jpg,Dr.MVENKATESWARA RAO,0.9517852067947388,CPU,original
+92.jpg,MD(General Medicine),0.9281262159347534,CPU,original
+92.jpg,HOSPITALS,0.9958088994026184,CPU,original
+92.jpg,Dr.MVENKATESWARA RAO,0.9295965433120728,CPU,clahe
+92.jpg,MD(General Medicine),0.9212676286697388,CPU,clahe
+92.jpg,HOSPITALS,0.9959825873374939,CPU,clahe
+94.jpg,CHUSCentre hospitalier universitaire de Sherbrooke,0.9760028123855591,CPU,original
+94.jpg,Date:_Dec,0.8946821689605713,CPU,original
+94.jpg,CHUS Centre hospitalier universitaire de Sherbrooke,0.9664567112922668,CPU,clahe
+94.jpg,Date:Dec12,0.8594053387641907,CPU,clahe
+94.jpg,CHUJS Centre hospitalier universitaire de Sherbrooke,0.980332612991333,CPU,threshold
+94.jpg,Date: Dec I*,0.8799555897712708,CPU,threshold
+95.jpg,DR.SAMPURNA GHOSH,0.9756421446800232,CPU,original
+95.jpg,Name,0.9985547065734863,CPU,original
+95.jpg,Age Gender1Y 2M 30DF,0.9517849087715149,CPU,original
+95.jpg,PrescriptionGeneratedOn10/01/202015:14 OPDSUNSHINE,0.8828147649765015,CPU,original
+95.jpg,Page 1 of1,0.9259101152420044,CPU,original
+95.jpg,DR.SAMPURNA GHOSH,0.9625063538551331,CPU,original
+95.jpg,DR.SAMPURNA GHOSH,0.9723243713378906,CPU,clahe
+95.jpg,Name,0.998427152633667,CPU,clahe
+95.jpg,AgeGender)1Y 2M 30DF,0.9358012080192566,CPU,clahe
+95.jpg,PrescriptonGeneratedOn10/01/202015:14OPDSUNSHINE,0.9036825299263,CPU,clahe
+95.jpg,Page 1 of1,0.8904487490653992,CPU,clahe
+95.jpg,DR.SAMPURNA GHOSH,0.9427008628845215,CPU,clahe
+95.jpg,DR.SAMPURNA GHOSH,0.9645271301269531,CPU,threshold
+95.jpg,Name,0.8530382513999939,CPU,threshold
+95.jpg,DR.SAMPURNA GHOSH,0.9566209316253662,CPU,threshold
+96.jpg,1000 University Drive,0.9544483423233032,CPU,original
+96.jpg,Date,0.9995571374893188,CPU,original
+96.jpg,Patient Name:,0.9524222612380981,CPU,original
+96.jpg,Address:,0.9998088479042053,CPU,original
+96.jpg,Weight:,0.9997017979621887,CPU,original
+96.jpg,Ferrous Sulfate 4 mL PO TID,0.9334244728088379,CPU,original
+96.jpg,Dr. Montgomery,0.9861979484558105,CPU,original
+96.jpg,1000 UniversityDrive,0.9764272570610046,CPU,clahe
+96.jpg,Date,0.999119222164154,CPU,clahe
+96.jpg,Patient Name:,0.969643235206604,CPU,clahe
+96.jpg,Address:,0.9998883605003357,CPU,clahe
+96.jpg,Weight:,0.9942479729652405,CPU,clahe
+96.jpg,Ferrous Sulfate 4 mL PO TID,0.8908400535583496,CPU,clahe
+96.jpg,Dr. Montgomery,0.9791278839111328,CPU,clahe
+96.jpg,1000 University Drive.,0.9885988235473633,CPU,threshold
+96.jpg,Date,0.9998438358306885,CPU,threshold
+96.jpg,Patient Name:.,0.9771157503128052,CPU,threshold
+96.jpg,Address:,0.9997934699058533,CPU,threshold
+96.jpg,Weight:,0.9999256134033203,CPU,threshold
+96.jpg,Ferrous Suifate y mL PO TID,0.9550923705101013,CPU,threshold
+96.jpg,Dr. Montgomery,0.9976654052734375,CPU,threshold
+97.jpg,RIVERSIDE MEDICAL CENTRE,0.9720525741577148,CPU,original
+97.jpg,NAME JoLn SmitL,0.7554206252098083,CPU,original
+97.jpg,AGE,0.9945211410522461,CPU,original
+97.jpg,ADDRESS162 Example SN,0.7602466940879822,CPU,original
+97.jpg,DATE09-11-12,0.8312408924102783,CPU,original
+97.jpg,Dorzolamidum 10 mg-1+aL BD,0.7753056287765503,CPU,original
+97.jpg,Oxprelol 50mg-1+a5 QD,0.8761802911758423,CPU,original
+97.jpg,Dr.Steve Jolnson,0.8510599136352539,CPU,original
+97.jpg,LABEL,0.9952936172485352,CPU,original
+97.jpg,RIVERSIDE MEDICAL CENTRE,0.9701807498931885,CPU,clahe
+97.jpg,NAME JoLSmitL,0.7693542242050171,CPU,clahe
+97.jpg,AGE,0.9935805797576904,CPU,clahe
+97.jpg,ADDRESS 16Z ExampleStN7,0.8145200610160828,CPU,clahe
+97.jpg,DATE09-11-12,0.8565914034843445,CPU,clahe
+97.jpg,Dorzolamidun 1O mg-+aL BID,0.686834454536438,CPU,clahe
+97.jpg,Oxprelol 50mg-1+a5 QD,0.7511052489280701,CPU,clahe
+97.jpg,Dr.SteveJolnson,0.8811073303222656,CPU,clahe
+97.jpg,OLABEL,0.9176333546638489,CPU,clahe
+97.jpg,RIVERSIDE MEDICAL CENTRE,0.9646961092948914,CPU,threshold
+97.jpg,NAME_Johs Smitl,0.8594744205474854,CPU,threshold
+97.jpg,AGE,0.988793134689331,CPU,threshold
+97.jpg,ADDRESS 162 ExaMple SY,0.7652968764305115,CPU,threshold
+97.jpg,DATE 09-//-1Z,0.8641207814216614,CPU,threshold
+97.jpg,Dorzolamidvm 1O mg - 1 +a5 BID,0.8384730815887451,CPU,threshold
+97.jpg,Oxprelo! 50mg -1 +a5 QD,0.8500567674636841,CPU,threshold
+97.jpg,Dr. Steve Johason,0.9163410663604736,CPU,threshold
+97.jpg,OLABEL,0.961362898349762,CPU,threshold
+98.jpg,PATIENT,0.9964143633842468,CPU,original
+98.jpg,Memorial Hospital,0.9551308751106262,CPU,original
+98.jpg,PRESCRIPTION,0.9963651299476624,CPU,original
+98.jpg,Name,0.9950449466705322,CPU,original
+98.jpg,Hosp.No.OD8OAge.SexM,0.6750674843788147,CPU,original
+98.jpg,Loomg iv Day l,0.8063022494316101,CPU,original
+98.jpg,ioomg iv fi 4 day,0.7423003315925598,CPU,original
+98.jpg,PATIENT,0.9968088865280151,CPU,clahe
+98.jpg,Memorial Hospital,0.9519906640052795,CPU,clahe
+98.jpg,PRESCRIPTION,0.9958806037902832,CPU,clahe
+98.jpg,Name,0.9970561265945435,CPU,clahe
+98.jpg,Hosp.No.RHOD88OAge3sex,0.7079436779022217,CPU,clahe
+98.jpg,Loomg iv Day l,0.7970744371414185,CPU,clahe
+98.jpg,Memorial Hospital,0.9478992223739624,CPU,threshold
+98.jpg,PRESCRIPTION,0.9929128289222717,CPU,threshold
+99.jpg,ManipalHospitals,0.9962633848190308,CPU,original
+99.jpg,Muomgois mferatto,0.7747930288314819,CPU,original
+99.jpg,Dr.Bathl Reddy,0.8828190565109253,CPU,original
+99.jpg,Manipal Hospital HAL Airport Road,0.98221355676651,CPU,original
+99.jpg,Manipal Health Enterprises Pvt Ltd,0.9633467197418213,CPU,original
+99.jpg,ManipalHospitals,0.9967901110649109,CPU,clahe
+99.jpg,Momgois feratto,0.6744019389152527,CPU,clahe
+99.jpg,Dr.Bathl Reddy,0.869608998298645,CPU,clahe
+99.jpg,Manipal Hospital HAL Airport Road,0.958915114402771,CPU,clahe
+99.jpg,Manipal Health Enterprises Pvt Ltd,0.9383450746536255,CPU,clahe
+99.jpg,ManipalHospitals,0.9942399859428406,CPU,threshold
+99.jpg,Tuis patient,0.8650761246681213,CPU,threshold
+99.jpg,mlipot,0.5635719895362854,CPU,threshold
+99.jpg,D.lLposcmmghotnnb,0.48924872279167175,CPU,threshold
+99.jpg,Drlion,0.626244843006134,CPU,threshold
