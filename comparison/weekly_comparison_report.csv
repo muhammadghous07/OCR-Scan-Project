@@ -1,0 +1,3 @@
+Period,Total_Texts,Avg_Confidence,GPU_Usage,CPU_Usage,Top_Technique
+Week 1,1185,5.154571828862283,18.734177215189874,81.26582278481013,threshold
+Week 2,100,0.5398733246059376,0.0,100.0,clahe_3.0

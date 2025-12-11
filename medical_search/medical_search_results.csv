@@ -1,0 +1,16 @@
+query,rank,text,similarity,match_type
+medicine prescription,1,Medicine,0.646,semantic
+medicine prescription,2,Medicine,0.646,semantic
+medicine prescription,3,PRESCRIPTION STORE,0.583,semantic
+medical report,1,Medical Superintendent (Offg.,0.566,semantic
+medical report,2,Medical Superintendent (Offg.),0.566,semantic
+medical report,3,Medical Superintendent (Offg.),0.566,semantic
+doctor notes,1,Doctor:,1.0,semantic
+doctor notes,2,Doctor :,1.0,semantic
+doctor notes,3,Doctor:,1.0,semantic
+hospital discharge,1,SIRGANGARAM HOSPITAL,0.551,semantic
+hospital discharge,2,SIR GANGARAM HOSPITAL,0.483,semantic
+hospital discharge,3,Sir Ganga Ram Hospital,0.477,semantic
+medical history,1,Medical Superintendent (Offg.,0.566,semantic
+medical history,2,Medical Superintendent (Offg.),0.566,semantic
+medical history,3,Medical Superintendent (Offg.),0.566,semantic
